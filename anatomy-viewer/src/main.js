@@ -138,15 +138,26 @@ const getData = (id) =>
 
 /* ---------- PHASE7 first impression: loader progress, intro turn, hint card ---------- */
 const ldBar = $('#ldBar');
+const ldText = $('#ldText'), ldStage = $('#ldStage'), ldRoot = $('#loading');
 const loadProg = (p) => { if (ldBar) ldBar.style.transform = `scaleX(${Math.max(0.04, Math.min(1, p))})`; };
+const STAGE = { body_muscles: 'Muscles', body_bones: 'Bones', body_attachments: 'Attachments', body_joints: 'Joints', body_organs: 'Organs', body_nv: 'Nerves and vessels', body_brain: 'Brain' };
+const ldActive = () => ldRoot && !ldRoot.classList.contains('done') && !ldRoot.classList.contains('failed');
 const fileProg = {};
 function setFileProg(f, v) {
   fileProg[f] = Math.max(fileProg[f] || 0, v);
-  loadProg(0.06 + 0.88 * Object.values(fileProg).reduce((a, b) => a + b, 0) / FILES.length);
+  const frac = Object.values(fileProg).reduce((a, b) => a + b, 0) / FILES.length;
+  loadProg(0.06 + 0.88 * frac);
+  if (!ldActive()) return;
+  if (ldText) ldText.textContent = `Loading anatomy ${Math.round(frac * 100)}%`;
+  const next = FILES.find((x) => (fileProg[x] || 0) < 1);
+  if (ldStage && next) ldStage.textContent = `${STAGE[next] || next}`;
 }
+// slow connection: tell people it is still working instead of leaving a frozen-looking bar
+setTimeout(() => { if (ldActive() && ldStage) ldStage.textContent = 'Still working. The 3D models are large, slow connections take longer.'; }, 8000);
 const loadFile = (ld, f) => ld
   .loadAsync(`${BASE}models/${f}.glb`, (ev) => setFileProg(f, ev.lengthComputable && ev.total ? (ev.loaded / ev.total) * 0.95 : 0))
-  .then((g) => { setFileProg(f, 1); return g; });
+  .then((g) => { setFileProg(f, 1); return g; })
+  .catch((e) => { throw new Error(`${f}.glb: ${(e && e.message) || e}`); });
 
 const SEEN_KEY = 'anatomy-explorer:intro-seen';
 const seenIntro = () => { try { return localStorage.getItem(SEEN_KEY) === '1'; } catch (e) { return false; } };
@@ -197,7 +208,9 @@ function introStart() {
 }
 
 async function init() {
-  const list = await (await fetch(`${BASE}data/index.json`)).json();
+  const res = await fetch(`${BASE}data/index.json`);
+  if (!res.ok) throw new Error(`data/index.json: HTTP ${res.status}`);
+  const list = await res.json();
   list.forEach((e) => { index[e.id] = e; byName[e.name] = e.id; });
 
   [2, 3, 4, 5, 6, 7].forEach((l) => { groups[l] = new THREE.Group(); opacity[l] = 1; scene.add(groups[l]); });

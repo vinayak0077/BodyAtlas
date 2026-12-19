@@ -65,6 +65,7 @@
       <div class="ld-wrap">
         <span class="ld-label" id="ldText">Loading anatomy</span>
         <div class="ld-track"><i id="ldBar"></i></div>
+        <p class="ld-stage" id="ldStage"></p>
         <p class="ld-err" id="ldErr" hidden></p>
         <button id="ldRetry" class="ld-btn" type="button" hidden>Reload</button>
       </div>
@@ -87,13 +88,19 @@
         var e = d.getElementById('ldErr');
         e.textContent = 'Could not load the models or data. Check that public/models has the body_*.glb files and public/data has index.json, then reload.\n\n' + m;
         e.hidden = false;
+        var s = d.getElementById('ldStage'); if (s) s.hidden = true;
         var b = d.getElementById('ldRetry'); b.hidden = false; b.onclick = function () { location.reload(); };
       };
       function early(err) { if (r.classList.contains('booting')) window.__loadFail(err); }
+      /* only our own files can fail the page: analytics beacons, extensions and ad-blocked
+         third-party scripts (e.g. Cloudflare's beacon in Brave) must never show the error screen */
+      function sameOrigin(u) {
+        try { return new URL(u, location.href).origin === location.origin; } catch (e) { return false; }
+      }
       window.addEventListener('error', function (ev) {
         var t = ev.target;
-        if (t && t.tagName === 'SCRIPT') early('Could not load ' + (t.src || 'a script'));
-        else if (ev.error) early(ev.error);
+        if (t && t.tagName === 'SCRIPT') { if (sameOrigin(t.src)) early('Could not load ' + t.src); }
+        else if (ev.error && (!ev.filename || sameOrigin(ev.filename))) early(ev.error);
       }, true);
       window.addEventListener('unhandledrejection', function (ev) { early(ev.reason); });
     })();
