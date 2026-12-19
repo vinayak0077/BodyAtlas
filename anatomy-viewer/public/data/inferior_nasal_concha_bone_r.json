@@ -1,0 +1,39 @@
+{
+  "id": "inferior_nasal_concha_bone_r",
+  "name": "Inferior nasal concha bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "inferior_nasal_concha_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Inferior nasal concha bone",
+  "description": "INFERIOR NASAL CONCHA\n\nThe inferior nasal concha (inferior turbinated bone or inferior turbinal/turbinate) is one of the three paired nasal conchae in the nose.",
+  "wiki_text": "It extends horizontally along the lateral wall of the nasal cavity and consists of a lamina of spongy bone, curled upon itself like a scroll, (turbinate meaning inverted cone).\n\nThe inferior nasal conchae are considered a pair of facial bones.\n\nAs the air passes through the turbinates, the air is churned against these mucosa-lined bones in order to receive warmth, moisture and cleansing.\n\nSuperior to inferior nasal concha are the middle nasal concha and superior nasal concha which both arise from the ethmoid bone, of the cranial portion of the skull.\n\nHence, these two are considered as a part of the cranial bones.\n\nIt has two surfaces, two borders, and two extremities.\n\n== Structure ==\n\n=== Surfaces ===\n\nThe medial surface is convex, perforated by numerous apertures, and traversed by longitudinal grooves for the lodgement of vessels.\n\nThe lateral surface is concave, and forms part of the inferior meatus.\n\n=== Borders ===\n\nIts upper border is thin, irregular, and connected to various bones along the lateral wall of the nasal cavity.\n\nIt may be divided into three portions: of these,\n\nthe anterior articulates with the conchal crest of the maxilla;\n\nthe posterior with the conchal crest of the palatine;\n\nthe middle portion presents three well-marked processes, which vary much in their size and form.\n\nOf these, the anterior or lacrimal process is small and pointed and is situated at the junction of the anterior fourth with the posterior three-fourths of the bone: it articulates, by its apex, with the descending process of the lacrimal bone, and, by its margins, with the groove on the back of the frontal process of the maxilla, and thus assists in forming the canal for the nasolacrimal duct.\n\nBehind this process a broad, thin plate, the ethmoidal process, ascends to join the uncinate process of the ethmoid; from its lower border a thin lamina, the maxillary process, curves downward and lateralward; it articulates with the maxilla and forms a part of the medial wall of the maxillary sinus.\n\nThe inferior border is free, thick, and cellular in structure, more especially in the middle of the bone.\n\n=== Extremities ===\n\nBoth extremities are more or less pointed, the posterior being the more tapering.\n\n=== Development ===\n\nThe inferior nasal concha is ossified from a single center, which appears about the fifth month of fetal life in the lateral wall of the cartilaginous nasal capsule.\n\nhttps://en.wikipedia.org/wiki/Inferior_nasal_concha",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

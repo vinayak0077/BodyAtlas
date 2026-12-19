@@ -1,0 +1,32 @@
+{
+ "id": "bv_splenic_artery",
+ "name": "Splenic artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_splenic_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Splenic artery",
+ "description": "SPLENIC ARTERY\n\nThe splenic artery or lienal artery is the blood vessel that supplies oxygenated blood to the spleen.",
+ "wiki_text": "It branches from the celiac artery, and follows a course superior to the pancreas.\n\nIt is known for its tortuous path to the spleen.\n\n== Structure ==\n\nThe splenic artery gives off branches to the stomach and pancreas before reaching the spleen.\n\nNote that the branches of the splenic artery do not reach all the way to the lower part of the greater curvature of the stomach.\n\nInstead, that region is supplied by the right gastroepiploic artery, a branch of the gastroduodenal artery.\n\nThe two gastroepiploic arteries anastomose with each other at that point.\n\n=== Relations ===\n\nThe splenic artery passes between the layers of the lienorenal ligament.\n\nAlong its course, it is accompanied by a similarly named vein, the splenic vein, which drains into the hepatic portal vein.\n\n== Clinical significance ==\n\nSplenic artery aneurysms are rare,[1] but still the third most common abdominal aneurysm, after aneurysms of the abdominal aorta and iliac arteries.\n\nThey may occur in pregnant women in the third trimester and rupture carries a maternal mortality of greater than 50% and a fetal mortality of 70 to 90%.\n\nRisk factors include smoking and hypertension.\n\nFor the treatment of patients who represent a high surgical risk, percutaneous endovascular treatment may be considered.\n\nhttps://en.wikipedia.org/wiki/Splenic_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

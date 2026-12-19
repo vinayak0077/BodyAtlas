@@ -1,0 +1,45 @@
+{
+  "id": "subclavius_muscle_r",
+  "name": "Subclavius muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "subclavius_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of thorax",
+    "Thoracic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Subclavius muscle",
+  "description": "The subclavius is a small triangular muscle, placed between the clavicle and the first rib.\n\nAlong with the pectoralis major and pectoralis minor muscles, the subclavius muscle makes up the anterior axioappendicular muscles, also known as anterior wall of the axilla.",
+  "wiki_text": "== Structure ==\n\nIt arises by a short, thick tendon from the first rib and its cartilage at their junction, in front of the costoclavicular ligament.\n\nThe fleshy fibers proceed obliquely superolaterally, to be inserted into the groove on the under surface of the clavicle.\n\n=== Innervation ===\n\nThe nerve to subclavius (or subclavian nerve) innervates the muscle.\n\nThis arises from the junction of the fifth and sixth cervical nerves, from the superior/upper trunk of the brachial plexus.\n\n=== Variation ===\n\nInsertion into coracoid process instead of clavicle or into both clavicle and coracoid process.\n\nSternoscapular fasciculus to the upper border of scapula.\n\nSternoclavicularis from manubrium to clavicle between pectoralis major and coracoclavicular fascia.\n\nRarely, the subclavius may be missing entirely.\n\n== Function ==\n\nIt depresses the lateral clavicle, acts to stabilize the clavicle while the shoulder moves the arm.\n\nIt also raises the first rib while lowering the clavicle during breathing.\n\nThe subclavius protects the underlying brachial plexus and subclavian vessels from a broken clavicle - the most frequently broken long bone\n\nhttps://en.wikipedia.org/wiki/Subclavius_muscle",
+  "origin": [
+    "Clavicle"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "subclavius_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "clavicle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

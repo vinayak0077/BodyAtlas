@@ -1,0 +1,32 @@
+{
+ "id": "nv_vestibular_nerve_r",
+ "name": "Vestibular nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_vestibular_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Vestibular nerve",
+ "description": "VESTIBULAR NERVE\n\nThe vestibular nerve is one of the two branches of the vestibulocochlear nerve (the cochlear nerve being the other).",
+ "wiki_text": "In humans the vestibular nerve transmits sensory information transmitted by vestibular hair cells located in the two otolith organs (the utricle and the saccule) and the three semicircular canals via the vestibular ganglion of Scarpa.\n\nInformation from the otolith organs reflects gravity and linear accelerations of the head.\n\nInformation from the semicircular canals reflects rotational movement of the head.\n\nBoth are necessary for the sensation of body position and gaze stability in relation to a moving environment.\nAxons of the vestibular nerve synapse in the vestibular nucleus are found on the lateral floor and wall of the fourth ventricle in the pons and medulla.\nIt arises from bipolar cells in the vestibular ganglion which is situated in the upper part of the outer end of the internal auditory meatus.\nStructure\nThe peripheral fibers divide into three branches (some sources list two):\nthe superior branch passes through the foramina in the area vestibularis superior and ends in the utricle and in the osseous ampullae of the superior and lateral semicircular ducts;\nthe fibers of the inferior branch traverse the foramina in the area vestibularis inferior and end in the saccule;\nthe posterior branch runs through the foramen singulare and supplies the ampulla of the posterior semicircular duct.\n\n== Function ==\n\nThe primary role of the vestibular nerve is to transform vestibular information (related to balance) into an egocentric frame of reference based on the position of the head in relation to the body.\n\nThe vestibular nerve dynamically updates the frame of reference of motor movement based on the orientation of the head in relation to the body.\n\nAs an example, when standing upright and facing forward, if you wished to tilt your head to the right you would need to perform a slight leftward motor movement (shifting more of your weight to your left side) to maintain balance.\n\nWhile the head is still in motion, the response magnitude of alteration to motor coordinates is significantly reduced when compared to when the head is fixated in one position.\n\n== Clinical significance ==\n\n=== Damage ===\n\nDue to its role in transforming motor coordinates, the vestibular nerve implicitly plays a role in maintaining stable blood pressure during movement, maintaining balance control, spatial memory and spatial navigation.\n\nThe most common causes of damage to the vestibular nerve are exposure to ototoxic antibiotics, Ménière's disease, encephalitis and some rare autoimmune disorders.\n\nTypically, patients with a damaged nerve suffer from acute attacks of vertigo accompanied by nausea/vomiting, inability to maintain posture and horizontal nystagmus.\n\n=== Rehabilitation ===\n\nRapid compensation to damage of the vestibular nerve occurs within seven to ten days of receiving the damage.\n\nA small percentage of patients with damage to the vestibular nerve experience recurrent symptoms.\n\nThese patients have not been able to undergo vestibular compensation and are left with long-term attacks of vertigo.\n\nBy administering betahistine to the damaged nerve over a long period of time, the process of vestibular compensation can be accelerated to alleviate symptoms.\n\nPatients can also learn strategies to recover their balance through physical therapy.\n\nhttps://en.wikipedia.org/wiki/Vestibular_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

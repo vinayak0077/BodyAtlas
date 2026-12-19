@@ -1,0 +1,53 @@
+{
+  "id": "sternocleidomastoid_muscle_r",
+  "name": "Sternocleidomastoid muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "sternocleidomastoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Sternocleidomastoid muscle",
+  "description": "The sternocleidomastoid muscle is one of the largest and most superficial cervical muscles.\n\nThe primary actions of the muscle are rotation of the head to the opposite side and flexion of the neck.",
+  "wiki_text": "The sternocleidomastoid is innervated by the accessory nerve.\n\nIt is given the name sternocleidomastoid because it originates at the manubrium of the sternum (sterno-) and the clavicle (cleido-) and has an insertion at the mastoid process of the temporal bone of the skull.\n\n== Structure ==\n\nThe sternocleidomastoid muscle originates from two locations: the manubrium of the sternum and the clavicle.\n\nIt travels obliquely across the side of the neck and inserts at the mastoid process of the temporal bone of the skull by a thin aponeurosis.\n\nThe sternocleidomastoid is thick and narrow at its centre, and broader and thinner at either end.\n\nThe sternal head is a round fasciculus, tendinous in front, fleshy behind, arising from the upper part of the front of the manubrium sterni.\n\nIt travels superiorly, laterally, and posteriorly.\n\nThe clavicular head is composed of fleshy and aponeurotic fibers, arises from the upper, frontal surface of the medial third of the clavicle; it is directed almost vertically upward.\n\nThe two heads are separated from one another at their origins by a triangular interval (lesser supraclavicular fossa) but gradually blend, below the middle of the neck, into a thick, rounded muscle which is inserted, by a strong tendon, into the lateral surface of the mastoid process, from its apex to its superior border, and by a thin aponeurosis into the lateral half of the superior nuchal line of the occipital bone.\n\n=== Nerve supply ===\n\nThe sternocleidomastoid is innervated by accessory nerve of the same side.\n\nIt supplies only motor fibres.\n\nThe cervical plexus supplies sensation, including proprioception, from the ventral primary rami of C2 and C3.\n\n=== Variation ===\n\nThe clavicular origin of the sternocleidomastoid varies greatly: in some cases the clavicular head may be as narrow as the sternal; in others it may be as much as 7.5 millimetres (0.30 in) in breadth.\n\nWhen the clavicular origin is broad, it is occasionally subdivided into several slips, separated by narrow intervals.\n\nMore rarely, the adjoining margins of the sternocleidomastoid and trapezius are in contact.\n\nThis would leave no posterior triangle.\n\nThe supraclavicularis muscle arises from the manubrium behind the sternocleidomastoid and passes behind the sternocleidomastoid to the upper surface of the clavicle.\n\n== Function ==\n\nThe function of this muscle is to rotate the head to the opposite side or obliquely rotate the head.\n\nIt also flexes the neck.\n\nWhen both sides of the muscle act together, it flexes the neck and extends the head.\n\nWhen one side acts alone, it causes the head to rotate to the opposite side and flexes laterally to the same side (ipsilaterally).\n\nIt also acts as an accessory muscle of respiration, along with the scalene muscles of the neck.\n\n=== Contraction ===\n\nThe signaling process to contract or relax the sternocleidomastoid begins in Cranial Nerve XI, the accessory nerve.\n\nThe accessory nerve nucleus is in the anterior horn of the spinal cord around C1-C3, where lower motor neuron fibers mark its origin.\n\nThe fibers from the accessory nerve nucleus travel upward to enter the cranium via the foramen magnum.\n\nThe internal carotid artery to reach both the sternocleidomastoid muscles and the trapezius.\n\nAfter a signal reaches the accessory nerve nucleus in the anterior horn of the spinal cord, the signal is conveyed to motor endplates on the muscle fibers located at the clavicle.\n\nAcetylcholine (ACH) is released from vesicles and is sent over the synaptic cleft to receptors on the postsynaptic bulb.\n\nThe ACH causes the resting potential to increase above -55mV, thus initiating an action potential which travels along the muscle fiber.\n\nAlong the muscle fibers are t-tubule openings which facilitate the spread of the action potential into the muscle fibers.\n\nThe t-tubule meets with the sarcoplasmic reticulum at locations throughout the muscle fiber, at these locations the sarcoplasmic reticulum releases calcium ions that results in the movement of troponin and tropomyosin on thin filaments.\n\nThe movement of troponin and tropomyosin is key in facilitating the myosin head to move along the thin filament, resulting in a contraction of the sternocleidomastoid muscle.\n\n=== Anatomical landmark ===\n\nThe sternocleidomastoid is within the investing fascia of the neck, along with the trapezius muscle, with which it shares its nerve supply (the accessory nerve).\n\nIt is thick and thus serves as a primary landmark of the neck, as it divides the neck into anterior and posterior cervical triangles (in front and behind the muscle, respectively) which helps define the location of structures, such as the lymph nodes for the head and neck.Many important structures relate to the sternocleidomastoid, including the common carotid artery, accessory nerve, and brachial plexus.\n\n== Clinical significance ==\n\nExamination of the sternocleidomastoid muscle forms part of the examination of the cranial nerves.\n\nIt can be felt on each side of the neck when a person moves their head to the opposite side.The triangle formed by the clavicle and the sternal and clavicular heads of the sternocleidomastoid muscle is used as a landmark in identifying the correct location for central venous catheterization.Contraction of the muscle gives rise to a condition called torticollis or wry neck, and this can have a number of causes.\n\nTorticollis gives the appearance of a tilted head on the side involved.\n\nTreatment involves physiotherapy exercises to stretch the involved muscle and strengthen the muscle on the opposite side of the neck.\n\nCongenital torticollis can have an unknown cause or result from birth trauma that gives rise to a mass or tumor that can be palpated within the muscle.\n\n== History ==\n\n=== Etymology ===\n\nIt is given the name sternocleidomastoid because it originates at the manubrium of the sternum (sterno-) and the clavicle (cleido-), and has an insertion at the mastoid process of the temporal bone of the skull.\n\nhttps://en.wikipedia.org/wiki/Sternocleidomastoid_muscle",
+  "origin": [
+    "Clavicle",
+    "Manubrium of sternum"
+  ],
+  "insertion": [
+    "Temporal bone"
+  ],
+  "origin_markers": [
+    "sternocleidomastoid_muscle__origin_r",
+    "sternocleidomastoid_muscle__origin1_r"
+  ],
+  "insertion_markers": [
+    "sternocleidomastoid_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "clavicle_r",
+    "manubrium_of_sternum_u",
+    "temporal_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

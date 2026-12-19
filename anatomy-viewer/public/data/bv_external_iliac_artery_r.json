@@ -1,0 +1,32 @@
+{
+ "id": "bv_external_iliac_artery_r",
+ "name": "External iliac artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_external_iliac_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "External iliac artery",
+ "description": "EXTERNAL ILIAC ARTERY\n\nThe external iliac arteries are two major arteries which bifurcate off the common iliac arteries anterior to the sacroiliac joint of the pelvis.",
+ "wiki_text": "== Structure ==\n\nThe external iliac artery arises from the bifurcation of the common iliac artery.\n\nThey proceed anterior and inferior along the medial border of the psoas major muscles.\n\nThey exit the pelvic girdle posterior and inferior to the inguinal ligament.\n\nThis occurs about one third laterally from the insertion point of the inguinal ligament on the pubic tubercle.\n\nAt this point they are referred to as the femoral arteries.\n\n=== Branches ===\n\n== Function ==\n\nThe external iliac artery provides the main blood supply to the legs.\n\nIt passes down along the brim of the pelvis and gives off two large branches - the \"inferior epigastric artery\" and a \"deep circumflex artery.\"\n\nThese vessels supply blood to the muscles and skin in the lower abdominal wall.\n\nThe external iliac artery passes beneath the inguinal ligament in the lower part of the abdomen and becomes the femoral artery.\n\n== Clinical significance ==\n\nThe external iliac artery is usually the artery used to attach the renal artery to the recipient of a kidney transplant.\n\nhttps://en.wikipedia.org/wiki/External_iliac_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

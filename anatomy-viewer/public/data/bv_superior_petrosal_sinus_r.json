@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_petrosal_sinus_r",
+ "name": "Superior petrosal sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_petrosal_sinus_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior petrosal sinus",
+ "description": "SUPERIOR PETROSAL SINUS\n\nThe superior petrosal sinus is one of the dural venous sinuses located beneath the brain.",
+ "wiki_text": "It receives blood from the cavernous sinus and passes backward and laterally to drain into the transverse sinus.\n\nThe sinus receives superior petrosal veins, some cerebellar veins, some inferior cerebral veins, and veins from the tympanic cavity.\n\nThey may be affected by arteriovenous malformation or arteriovenous fistula, usually treated with surgery.\n\n== Structure ==\n\nThe superior petrosal sinus is located beneath the brain.\n\nIt originates from the cavernous sinus.\n\nIt passes backward and laterally to drain into the transverse sinus.\n\nThe sinus runs in the attached margin of the tentorium cerebelli, in a groove in the petrous part of the temporal bone formed by the sinus itself - the superior petrosal sulcus.\n\n== Function ==\n\nThe superior petrosal sinus drains many veins of the brain, including superior petrosal veins, some cerebellar veins, some inferior cerebral veins, and veins from the tympanic cavity.\n\n== Clinical significance ==\n\nThe superior petrosal sinus may be affected by an arteriovenous malformation or arteriovenous fistula.\n\nMost do not resolve by themselves.\n\nThey may be treated with endovascular surgery or open surgery.\n\nhttps://en.wikipedia.org/wiki/Superior_petrosal_sinus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

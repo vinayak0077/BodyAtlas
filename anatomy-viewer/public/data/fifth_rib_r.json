@@ -1,0 +1,46 @@
+{
+  "id": "fifth_rib_r",
+  "name": "Fifth rib",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Thoracic skeleton",
+  "file": "body_bones.glb",
+  "node": "fifth_rib_r",
+  "group": null,
+  "hierarchy": [
+    "True ribs",
+    "Ribs",
+    "Bones of thorax",
+    "Thoracic skeleton"
+  ],
+  "text_from": "Fifth rib",
+  "description": "== Structure of the rib cage ==\n\nRibs are described based on their location and connection with the sternum.",
+  "wiki_text": "All ribs are attached posteriorly to the thoracic vertebrae and are numbered accordingly one to twelve.\n\nRibs that articulate directly with the sternum are called true ribs, whereas those that do not articulate directly are termed false ribs.\n\n=== Attachment of the rib cage ===\n\nThe terms true ribs and false ribs describe rib pairs that are directly or indirectly attached to the sternum.\n\nThe first seven rib pairs known as the fixed or vertebrosternal ribs are the true ribs (Latin: costae verae) as they connect directly to the sternum; the next five pairs (eighth to twelfth) are the false ribs (Latin: costae spuriae).\n\n=== Parts of rib (general) ===\n\nEach rib consists of a head, neck, and a shaft.\n\nAll ribs are attached posteriorly to the thoracic vertebrae.\n\nThey are numbered to match the vertebrae they attach to – one to twelve, from top (T1) to bottom.\n\nThe head of the rib is the end part closest to the vertebra with which it articulates.\n\nIt is marked by a kidney-shaped articular surface which is divided by a horizontal crest into two articulating regions.\n\nThe upper region articulates with the inferior costal facet on the vertebra above, and the larger region articulates with the superior costal facet on the vertebra with the same number.\n\nThe transverse process of a thoracic vertebra also articulates at the transverse costal facet with the tubercle of the rib of the same number.\n\nThe crest gives attachment to the intra-articular ligament.The neck of the rib is the flattened part that extends laterally from the head.\n\nThe neck is about 3 cm long.\n\nIts anterior surface is flat and smooth, whilst its posterior is perforated by numerous foramina and its surface rough, to give attachment to the ligament of the neck.\n\nIts upper border presents a rough crest (crista colli costae) for the attachment of the anterior costotransverse ligament; its lower border is rounded.\n\nOn the posterior surface at the neck, is an eminence—the tubercle that consists of an articular and a non-articular portion.\n\nThe articular portion is the lower and more medial of the two and presents a small, oval surface for articulation with the transverse costal facet on the end of the transverse process of the lower of the two vertebrae to which the head is connected.\n\nThe non-articular portion is a rough elevation and affords attachment to the ligament of the tubercle.\n\nThe tubercle is much more prominent in the upper ribs than in the lower ribs.\n\nThe angle of a rib (costal angle) may both refer to the bending part of it, and a prominent line in this area, a little in front of the tubercle.\n\nThis line is directed downward and laterally; this gives attachment to a tendon of the iliocostalis muscle.\n\nAt this point, the rib is bent in two directions, and at the same time twisted on its long axis.\n\nThe distance between the angle and the tubercle is progressively greater from the second to the tenth ribs.\n\nThe area between the angle and the tubercle is rounded, rough, and irregular, and serves for the attachment of the longissimus dorsi muscle.\n\nhttps://en.wikipedia.org/wiki/Rib_cage",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "external_abdominal_oblique_muscle_r",
+    "levatores_longi_costarum_r",
+    "pectoralis_minor_muscle_r",
+    "serratus_anterior_muscle_r",
+    "serratus_posterior_superior_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

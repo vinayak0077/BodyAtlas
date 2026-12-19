@@ -1,0 +1,32 @@
+{
+ "id": "bv_internal_pudendal_artery_r",
+ "name": "Internal pudendal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_internal_pudendal_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Internal pudendal artery",
+ "description": "INTERNAL PUDENDAL ARTERY\n\nThe internal pudendal artery is one of the three pudendal arteries that branches off the internal iliac artery.",
+ "wiki_text": "It provides blood to the external genitalia.\n\n== Structure ==\n\nThe internal pudendal artery is the terminal branch of the anterior trunk of the internal iliac artery.\n\nIt is smaller in the female than in the male.\n\n=== Path ===\n\nIt arises from the anterior division of internal iliac artery.\n\nIt runs on the lateral pelvic wall.\n\nIt exits the pelvic cavity through the greater sciatic foramen, inferior to the piriformis muscle, to enter the gluteal region.\nIt then curves around the sacrospinous ligament to enter the perineum through the lesser sciatic foramen.\nIt travels through the pudendal canal with the internal pudendal veins and the pudendal nerve.\n\n=== Branches ===\n\nThe internal pudendal artery gives off the following branches:\n\nThe deep artery of clitoris is a branch of the internal pudendal artery and supplies the clitoral crura.\n\nAnother branch of the internal pudendal artery is the dorsal artery of clitoris.\nSome sources consider the urethral artery a direct branch of the internal pudendal artery, while others consider it a branch of the perineal artery.In males, the internal pudendal artery also gives rise to the perforating arteries of the penis.\n\n=== Variation ===\n\nAround 70% of men have an accessory internal pudendal artery.\n\nThis usually does not originate from the internal iliac artery, instead originating from the external iliac artery, the obturator artery, or the vesical arteries.\n\n== Function ==\n\nThe internal pudendal artery supplies blood to the external genitalia.\n\n== Clinical significance ==\n\nIn women, the internal pudendal artery may be damaged during childbirth.\n\nThis may cause a haematoma, which usually resolves without treatment, but may form an infected abscess.\n\nhttps://en.wikipedia.org/wiki/Internal_pudendal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

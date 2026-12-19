@@ -1,0 +1,32 @@
+{
+ "id": "nv_superior_trunk_of_brachial_plexus_l",
+ "name": "Superior trunk of brachial plexus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_superior_trunk_of_brachial_plexus_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior trunk of brachial plexus",
+ "description": "SUPERIOR TRUNK OF BRACHIAL PLEXUS\n\nThe upper (superior) trunk is part of the brachial plexus.",
+ "wiki_text": "It is formed by joining of the ventral rami of the fifth (C5) and sixth (C6) cervical nerves.\n\nThe upper trunk divides into an anterior and posterior division.\n\nThe branches of the upper trunk from proximal to distal are:\n\n-Subclavian nerve (C5-C6)\n    -Suprascapular nerve (C5-C6)\n    -Anterior division of upper trunk (C5-C6, forms part of lateral cord)\n    -Posterior division of upper trunk (C5-C6, forms part of posterior cord)\n\nThe axillary, radial, musculocutaneous and median nerves all contain axons derived from the upper trunk.\n\nhttps://en.wikipedia.org/wiki/Upper_trunk",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

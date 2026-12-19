@@ -1,0 +1,57 @@
+{
+  "id": "flexor_digitorum_brevis_r",
+  "name": "Flexor digitorum brevis",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "flexor_digitorum_brevis_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of foot",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Flexor digitorum brevis",
+  "description": "The flexor digitorum brevis is a muscle which lies in the middle of the sole of the foot, immediately above the central part of the plantar aponeurosis, with which it is firmly united.\n\nIts deep surface is separated from the lateral plantar vessels and nerves by a thin layer of fascia.",
+  "wiki_text": "== Structure ==\n\nIt arises by a narrow tendon, from the medial process of the tuberosity of the calcaneus, from the central part of the plantar aponeurosis, and from the intermuscular septa between it and the adjacent muscles.\n\nIt passes forward, and divides into four tendons, one for each of the four lesser toes.\n\nOpposite the bases of the first phalanges, each tendon divides into two slips, to allow of the passage of the corresponding tendon of the flexor digitorum longus; the two portions of the tendon then unite and form a grooved channel for the reception of the accompanying long Flexor tendon.\n\nFinally, it divides a second time, and is inserted into the sides of the second phalanx about its middle.\n\nThe mode of division of the tendons of the flexor digitorum brevis, and of their insertion into the phalanges, is analogous to that of the tendons of the flexor digitorum superficialis in the hand.\n\n=== Innervation ===\n\nInnervation is by the medial plantar nerve.\n\n=== Variation ===\n\nSlip to the little toe may occasionally be absent, where it may be replaced by a small fusiform muscle arising from the long flexor tendon or from the quadratus plantæ.\n\nhttps://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle",
+  "origin": [
+    "Calcaneus"
+  ],
+  "insertion": [
+    "Middle phalanx of fifth finger of foot",
+    "Middle phalanx of second finger of foot",
+    "Middle phalanx of third finger of foot"
+  ],
+  "origin_markers": [
+    "flexor_digitorum_brevis__origin_r"
+  ],
+  "insertion_markers": [
+    "flexor_digitorum_brevis__insertion_r",
+    "flexor_digitorum_brevis__insertion1_r",
+    "flexor_digitorum_brevis__insertion2_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "calcaneus_r",
+    "middle_phalanx_of_fifth_finger_of_foot_r",
+    "middle_phalanx_of_second_finger_of_foot_r",
+    "middle_phalanx_of_third_finger_of_foot_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_common_plantar_digital_branches_of_lateral_plantar_nerve_r",
+ "name": "Common plantar digital branches of lateral plantar nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_common_plantar_digital_branches_of_lateral_plantar_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Common plantar digital branches of lateral plantar nerve",
+ "description": "COMMON PLANTAR DIGITAL BRANCHES OF LATERAL PLANTAR NERVE\n\nTwo branches, of which one goes to the fifth toe, the other to the space between the fourth and fifth toe.",
+ "wiki_text": "The first gives a branch to the flexor digiti minimi of foot.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

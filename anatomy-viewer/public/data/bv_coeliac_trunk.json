@@ -1,0 +1,32 @@
+{
+ "id": "bv_coeliac_trunk",
+ "name": "Coeliac trunk",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_coeliac_trunk",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Coeliac trunk",
+ "description": "COELIAC TRUNK\n\nThe coeliac () artery, also known as the coeliac trunk, or truncus coeliacus, is the first major branch of the abdominal aorta.",
+ "wiki_text": "It is about 1.25 cm in length.\n\nBranching from the aorta at thoracic vertebra 12 (T12) in humans, it is one of three anterior/ midline branches of the abdominal aorta (the others are the superior and inferior mesenteric arteries).\n\n== Structure ==\n\nThe celiac artery is the first major branch of the descending abdominal aorta, branching at a 90° angle.\n\nThis occurs just below the crus of the diaphragm.\n\nThis is around the first lumbar vertebra.There are three main divisions of the celiac artery, and each in turn has its own named branches:\n\nThe celiac artery may also give rise to the inferior phrenic arteries.\n\n== Function ==\n\nThe celiac artery supplies oxygenated blood to the liver, stomach, abdominal esophagus, spleen, and the superior half of both the duodenum and the pancreas.\n\nThese structures correspond to the embryonic foregut. (Similarly, the superior mesenteric artery and inferior mesenteric artery feed structures arising from the embryonic midgut and hindgut respectively.\n\nNote that these three anterior branches of the abdominal aorta are distinct and cannot substitute for one another, although there are limited connections between their terminal branches.)\n\nThe celiac artery is an essential source of blood, since the interconnections with the other major arteries of the gut are not sufficient to sustain adequate perfusion.\n\nThus it cannot be safely ligated in a living person, and obstruction of the celiac artery will lead to necrosis of the structures it supplies.\n\n=== Drainage ===\n\nThe celiac artery is the only major artery that nourishes the abdominal digestive organs that does not have a similarly named vein.\n\nMost blood returning from the digestive organs (including from the area of distribution of the celiac artery) is diverted to the liver via the portal venous system for further processing and detoxification in the liver before returning to the systemic circulation via the hepatic veins.\n\nIn contrast to the drainage of midgut and hindgut structures by the superior mesenteric vein and inferior mesenteric vein respectively, venous return from the coeliac artery is through either the splenic vein emptying into the hepatic portal vein or via smaller tributaries of the portal venous system.\n\n== Clinical significance ==\n\nAneurysms in the celiac artery account for around 4% of visceral artery aneurysms.\n\nThis may cause abdominal pain.The celiac artery is vulnerable to compression from the crus of the diaphragm during ventilation where it originates from the abdominal aorta.\n\nThis is known as median arcuate ligament syndrome.\n\nThis may present no symptoms, but can cause pain due to restricted blood flow to the superior mesenteric artery.\n\nhttps://en.wikipedia.org/wiki/Celiac_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

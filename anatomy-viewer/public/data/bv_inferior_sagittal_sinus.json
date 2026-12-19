@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_sagittal_sinus",
+ "name": "Inferior sagittal sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_sagittal_sinus",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior sagittal sinus",
+ "description": "INFERIOR SAGITTAL SINUS\n\nThe inferior sagittal sinus (also known as inferior longitudinal sinus), within the human head, is an area beneath the brain which allows blood to drain outwards posteriorly from the center of the head.",
+ "wiki_text": "It drains (from the center of the brain) to the straight sinus (at the back of the head), which connects to the transverse sinuses.\n\nSee diagram (at right): labeled in the brain as \"SIN.\n\nSAGITTALIS INF.\" (for Latin: sinus sagittalis inferior).\nThe inferior sagittal sinus courses along the inferior border of the falx cerebri, superior to the corpus callosum.\nIt receives blood from the deep and medial aspects of the cerebral hemispheres and drains into the straight sinus.\n\nhttps://en.wikipedia.org/wiki/Inferior_sagittal_sinus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

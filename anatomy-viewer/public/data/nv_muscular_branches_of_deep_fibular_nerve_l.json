@@ -1,0 +1,32 @@
+{
+ "id": "nv_muscular_branches_of_deep_fibular_nerve_l",
+ "name": "Muscular branches of deep fibular nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_muscular_branches_of_deep_fibular_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Muscular branches of deep fibular nerve",
+ "description": "MUSCULAR BRANCHES OF DEEP FIBULAR NERVE\n\nBranches of the deep fibular nerve for the",
+ "wiki_text": "-Tibialis anterior muscle, \n-Extensor hallucis brevis, \n-Extensor hallucis longus,\n-Extensor digitorum brevis,\n-Extensor digitorum longus.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

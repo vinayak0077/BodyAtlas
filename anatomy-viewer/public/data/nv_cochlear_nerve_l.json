@@ -1,0 +1,32 @@
+{
+ "id": "nv_cochlear_nerve_l",
+ "name": "Cochlear nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_cochlear_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Cochlear nerve",
+ "description": "COCHLEAR NERVE\n\nThe cochlear nerve (also auditory nerve or acoustic nerve) is one of two parts of the vestibulocochlear nerve, a cranial nerve present in amniotes, the other part being the vestibular nerve.",
+ "wiki_text": "The cochlear nerve carries auditory sensory information from the cochlea of the inner ear directly to the brain.\n\nThe other portion of the vestibulocochlear nerve is the vestibular nerve, which carries spatial orientation information to the brain from the semicircular canals, also known as semicircular ducts.\n\n== Anatomy and connections ==\n\nIn terms of anatomy, an auditory nerve fiber is either bipolar or unipolar, with its distal projection being called the peripheral process, and its proximal projection being called the axon; these two projections are also known as the \"peripheral axon\" and the \"central axon\", respectively.\n\nThe peripheral process is sometimes referred to as a dendrite, although that term is somewhat inaccurate.\n\nUnlike the typical dendrite, the peripheral process generates and conducts action potentials, which then \"jump\" across the cell body (or soma) and continue to propagate along the central axon.\n\nIn this respect, auditory nerve fibers are somewhat unusual in that action potentials pass through the soma.\n\nBoth the peripheral process and the axon are myelinated.\nIn humans, there are on average 30,000 nerve fibers within the cochlear nerve.\n\nThe number of fibers varies significantly across species; the domestic cat, for example, has an average of 50,000 fibers.\n\nThe peripheral axons of auditory nerve fibers form synaptic connections with the hair cells of the cochlea via ribbon synapses using the neurotransmitter glutamate.\n\nThe central axons form synaptic connections with cells in the cochlear nucleus of the brainstem.\nThe cell bodies of the cochlear nerve lie within the cochlea and collectively form the spiral ganglion, named for the spiral shape it shares with the cochlea.\n\nThese central axons exit the cochlea at its base and form a nerve trunk, which, in humans, is approximately one inch long.\n\nThis travels in parallel with the vestibular nerves through the internal auditory canal, through which it connects to the brainstem.\n\nThere, its fibers synapse with the cell bodies of the cochlear nucleus.\n\n== Types of neurons ==\n\nIn mammals, cochlear nerve fibers are classified as either type I or type II.\n\nType I neurons make up 90-95% of the neurons and innervate the inner hair cells.\n\nThey have relatively large diameters, are bipolar, and are myelinated.\n\nEach type I axon innervates only a single inner hair cell, but each inner hair cell is innervated by up to 30 such nerve fibers, depending on species and location within the cochlea.\nType II neurons make up the remaining 5-10% of the neurons and innervate the outer hair cells.\n\nThey have relatively small diameters, are unipolar, and are unmyelinated.\n\n== Cochlear nuclear complex ==\n\nIn mammals, the axons from each cochlear nerve terminate in the cochlear nuclear complex that is ipsilaterally located in the medulla of the brainstem.\n\nThe cochlear nucleus is the first 'relay station' of the central auditory system and receives mainly ipsilateral afferent input.\nThe three major components of the cochlear nuclear complex are (see figure below):\n\nthe dorsal cochlear nucleus (DCN)\nthe anteroventral cochlear nucleus (AVCN)\nthe posteroventral cochlear nucleus (PVCN)Each of the three cochlear nuclei are tonotopically organized.\n\nThe axons from the low-frequency region of the cochlea project to the ventral portion of the dorsal cochlear nucleus and the ventrolateral portions of the anteroventral cochlear nucleus.\n\nThe axons from the high-frequency region project to the dorsal portion of the anteroventral cochlear nucleus and the uppermost dorsal portions of the dorsal cochlear nucleus.\n\nThe axons from the intermediate frequency region project to intermediate targets, such that tonotopy is preserved between the cochlea and the cochlear nuclei.\n\nhttps://en.wikipedia.org/wiki/Cochlear_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

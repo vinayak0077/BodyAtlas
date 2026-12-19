@@ -1,0 +1,32 @@
+{
+ "id": "nv_saphenous_nerve_r",
+ "name": "Saphenous nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_saphenous_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Saphenous nerve",
+ "description": "SAPHENOUS NERVE\n\nThe saphenous nerve (long or internal saphenous nerve) is the largest cutaneous branch of the femoral nerve.",
+ "wiki_text": "It is a strictly sensory nerve, and has no motor function.\n\n== Structure ==\n\nIt is purely a sensory nerve.The saphenous nerve is the largest and terminal branch of the femoral nerve.\n\nShortly after the femoral nerve passes under the inguinal ligament, it splits into anterior and posterior divisions by the passage of the lateral femoral circumflex artery (a branch of the profunda femoris artery).\n\nThe posterior division then gives off the saphenous nerve as it converges with the femoral artery where it passes beneath the sartorius muscle.\n\nThe saphenous nerve lies in front of the femoral artery, behind the aponeurotic covering of the adductor canal, as far as the opening in the lower part of the adductor magnus muscle.\n\nThere it diverges from the artery, and emerges from behind the lower edge of the aponeurotic covering of the canal.\n\nIt descends vertically along the medial side of the knee behind the sartorius muscle, pierces the fascia lata, between the tendons of the sartorius muscle and gracilis muscle.\n\nIt becomes subcutaneous around 10 cm above the medial epicondyle of the femur.The nerve then passes along the tibial side of the leg, accompanied by the great saphenous vein.\n\nIt descends behind the medial border of the tibia, and, at the lower third of the leg, divides into two branches:\n\none continues its course along the margin of the tibia, and ends at the ankle.\n\nthe other passes in front of the ankle, and is distributed to the skin on the medial side of the foot, as far as the ball of the great toe, communicating with the medial branch of the superficial peroneal nerve.\n\n== Function ==\n\nThe saphenous nerve, about the middle of the thigh, gives off a branch which joins the subsartorial plexus.\n\nAt the medial side of the knee it gives off a large infrapatellar branch, which pierces the sartorius muscle and fascia lata.\n\nIt is distributed to the skin in front of the patella.Below the knee, the branches of the saphenous nerve (medial crural cutaneous branches) are distributed to the skin of the front and medial side of the leg, communicating with the cutaneous branches of the femoral, or with filaments from the obturator nerve.\n\n== Clinical significance ==\n\nProcedures such as saphenous vein cutdown or orthopedic surgery that includes incisions or dissection over the distal tibia or medial malleolus can result in damage to the saphenous nerve, resulting in loss of cutaneous sensation in the medial leg.\n\nThis is due to the intimate path that the saphenous nerve and the great saphenous vein travel.\n\nThe saphenous nerve is also often damaged during vein harvest for bypass surgery and during trocar placement during knee arthroscopy.\n\nThere appears to be occasional meaningful individual variation in the pathway of this nerve, such that the illustration of it done for Gray's Anatomy, for example, likely represents an unusual rather than usual course.\n\nThe saphenous nerve can experience entrapment syndrome from exercises involving the quadriceps or from prolonged walking or standing.\n\nIt is characterized by a burning sensation in most patients.\n\nPain often occurs at night, long after the physical exercise which induced it has stopped, and may be aggravated by climbing stairs.\n\nUsually, in this case, motor function of the lower leg will not be impaired.\n\nThis is a key distinction between saphenous nerve neuropathy and lower back radiculopathy.\n\nSaphenous nerve neuropathy only demonstrates sensory alterations, while lumbar radiculopathy will affect the motor, sensory, and deep tendon reflexes of the lower leg.\n\nhttps://en.wikipedia.org/wiki/Saphenous_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

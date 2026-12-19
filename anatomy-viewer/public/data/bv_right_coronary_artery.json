@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_coronary_artery",
+ "name": "Right coronary artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_coronary_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right coronary artery",
+ "description": "RIGHT CORONARY ARTERY\n\nIn the blood supply of the heart, the right coronary artery (RCA) is an artery originating above the right cusp of the aortic valve, at the right aortic sinus in the heart.",
+ "wiki_text": "It travels down the right coronary sulcus, towards the crux of the heart.\n\nIt supplies the right side of the heart, and the interventricular septum.\n\n== Structure ==\n\nThe right coronary artery originates above the right aortic sinus above the aortic valve.\n\nIt passes through the right coronary sulcus (right atrioventricular groove), towards the crux of the heart.\n\nIt gives off many branches, including the posterior interventricular artery, the right marginal artery, the conus artery, and the sinoatrial nodal artery.\n\n=== Segments ===\n\nProximal: starting at RCA origin, spanning half the distance to the acute margin\nMiddle: from proximal segment to the acute margin\nDistal: from middle segment to origination point of the posterior interventricular artery, where the posterior interventricular sulcus meets the atrioventricular groove on the base of the heart.\n\n=== Variations ===\n\nIn approximately 80% of patients (Right Dominant), the RCA gives off the posterior descending artery (PDA).\n\nIn the other 20%, of cases (Left Dominant or Codominant), the PDA is given off by the left circumflex artery or is supplied by both the right coronary artery and the left circumflex.\n\nThe PDA supplies the inferior wall, ventricular septum, and the posteromedial papillary muscle.\nThe RCA also supplies the SA nodal artery in 60% of people.\n\nThe other 40% of the time, the SA nodal artery is supplied by the left circumflex artery.\nAlthough rare, several anomalous courses of the right coronary artery have been described including origin from the left aortic sinus.\n\n== Function ==\n\nThe right coronary artery supplies oxygenated blood to the right atrium, the right ventricle, and the posterior third and inferior end of the interventricular septum.\n\nIt may also supply 25% to 35% of the left ventricle (LV).There is significant overlap of supply of the coronary arteries.\n\nThe right coronary artery is dominant over the left coronary artery 50% of the time, equal to it 20% of the time, and less significant than it 30% of the time.\n\nhttps://en.wikipedia.org/wiki/Right_coronary_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

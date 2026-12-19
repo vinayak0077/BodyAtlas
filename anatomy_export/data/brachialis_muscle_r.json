@@ -1,0 +1,51 @@
+{
+  "id": "brachialis_muscle_r",
+  "name": "Brachialis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "upper limb",
+  "file": "arm_muscles_deep.glb",
+  "node": "brachialis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior compartment of arm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Brachialis muscle",
+  "description": "The brachialis (brachialis anticus) Also known as the Teichmann muscle, is a muscle in the upper arm that flexes the elbow.\n\nIt lies deeper than the biceps brachii, and makes up part of the floor of the region known as the cubital fossa (elbow pit).",
+  "wiki_text": "The brachialis is the prime mover of elbow flexion generating about 50% more power than the biceps.\n\n== Structure ==\n\nThe brachialis originates from the anterior surface of the distal half of the humerus, near the insertion of the deltoid muscle, which it embraces by two angular processes.\n\nIts origin extends below to within 2.5 cm of the margin of the articular surface of the humerus at the elbow joint.\n\nIts fibers converge to a thick tendon, which is inserted into the tuberosity of the ulna and the rough depression on the anterior surface of the coronoid process of the ulna.\n\n=== Blood supply ===\n\nThe brachialis is supplied by the Muscular branches of brachial artery and the recurrent radial artery.\n\n=== Nerve supply ===\n\nThe brachialis muscle is innervated by the musculocutaneous nerve, which runs on its superficial surface, between it and the biceps brachii.\n\nHowever, in 70-80% of people, the muscle has double innervation with the radial nerve (C5-T1).\n\nThe divide between the two innervations is at the insertion of the deltoid.\n\n=== Variation ===\n\nThe muscle is occasionally doubled; additional muscle slips to the supinator, pronator teres, biceps brachii, lacertus fibrosus, or radius are more rarely found.\n\n== Function ==\n\nThe brachialis flexes the arm at the elbow joint.\n\nUnlike the biceps, the brachialis does not insert on the radius, and does not participate in pronation and supination of the forearm.\n\n== History ==\n\n=== Etymology ===\n\nThe brachialis muscle In classical Latin bracchialis means of or belonging to the arm, and is derived from classical Latin bracchium,\"arm\".\n\nThe expression musculus brachialis is used in the current official anatomic nomenco Terminologia Anatomica.\n\nhttps://en.wikipedia.org/wiki/Brachialis_muscle",
+  "origin": [
+    "Humerus"
+  ],
+  "insertion": [
+    "Ulna"
+  ],
+  "origin_markers": [
+    "brachialis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "brachialis_muscle__insertion_r"
+  ],
+  "function": "Bends the elbow whichever way the forearm is turned, so it is the main elbow flexor.",
+  "nerve_supply": "Musculocutaneous nerve (C5-C6), with a small share from the radial nerve.",
+  "blood_supply": "Brachial artery and the radial recurrent artery.",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humerus_r",
+    "ulna_r"
+  ],
+  "what_you_feel": "Hard to feel because it lies under the biceps. It can be felt bulging at the side of the biceps in the lower upper arm when you bend the elbow.",
+  "clinical_notes": "Because it works with the forearm in any position, it keeps bending the elbow even when the biceps is weak.",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

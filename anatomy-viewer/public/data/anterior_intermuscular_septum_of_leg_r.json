@@ -1,0 +1,38 @@
+{
+  "id": "anterior_intermuscular_septum_of_leg_r",
+  "name": "Anterior intermuscular septum of leg",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "anterior_intermuscular_septum_of_leg_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of lower limb",
+    "Fasciae"
+  ],
+  "text_from": "Anterior intermuscular septum of leg",
+  "description": "The anterior intermuscular septum of leg or anterior crural intermuscular septum is a band of fascia which separates the lateral from the anterior compartment of leg.\n\nThe deep fascia of leg gives off from its deep surface, on the lateral side of the leg, two strong intermuscular septa, the anterior and posterior peroneal septa, which enclose the peroneus longus and brevis, and separate them from the muscles of the anterior and posterior crural regions, and several more slender processes which enclose the individual muscles in each region.",
+  "wiki_text": "https://en.wikipedia.org/wiki/Anterior_intermuscular_septum_of_leg",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

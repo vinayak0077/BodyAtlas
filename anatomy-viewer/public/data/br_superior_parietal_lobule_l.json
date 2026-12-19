@@ -1,0 +1,39 @@
+{
+ "id": "br_superior_parietal_lobule_l",
+ "name": "Superior parietal lobule",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_superior_parietal_lobule_l",
+ "group": "Parietal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Parietal lobe"
+ ],
+ "text_from": "Superior parietal lobule",
+ "description": "SUPERIOR PARIETAL LOBULE\n\nThe superior parietal lobule is bounded in front by the upper part of the postcentral sulcus, but is usually connected with the postcentral gyrus above the end of the sulcus.",
+ "wiki_text": "The superior parietal lobule contains Brodmann's areas 5 and 7.\n\nBehind it is the lateral part of the parietooccipital fissure, around the end of which it is joined to the occipital lobe by a curved gyrus, the arcus parietooccipitalis.\n\nBelow, it is separated from the inferior parietal lobule by the horizontal portion of the intraparietal sulcus.\n\nThe superior parietal lobule is involved with spatial orientation, and receives a great deal of visual input as well as sensory input from one's hand.\n\nIt is also involved with other functions of the parietal lobe in general.\n\nThere are major white matter pathway connections with the superior parietal lobule such as the Cingulum, SLF I, superior parietal lobule connections of the Medial longitudinal fasciculus and other newly described superior parietal white matter connections.\n\nDamage to the superior parietal lobule can cause contralateral astereognosis and hemispatial neglect.\n\nIt is also associated with deficits on tests involving the manipulation and rearrangement of information in working memory, but not on working memory tests requiring only rehearsal and retrieval processes.\n\nhttps://en.wikipedia.org/wiki/Superior_parietal_lobule",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

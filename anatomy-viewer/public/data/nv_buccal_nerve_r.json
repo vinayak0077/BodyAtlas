@@ -1,0 +1,32 @@
+{
+ "id": "nv_buccal_nerve_r",
+ "name": "Buccal nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_buccal_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Buccal nerve",
+ "description": "BUCCAL NERVE\n\nThe buccal nerve (long buccal nerve) is a nerve in the face.",
+ "wiki_text": "It is a branch of the mandibular nerve (which is itself a branch of the trigeminal nerve) and transmits sensory information from skin over the buccal membrane (in general, the cheek) and from the second and third molar teeth.\n\nNot to be confused with the buccal branch of the facial nerve which transmits motor information to the buccinator muscle.\n\n== Structure ==\n\nThe buccal nerve courses between the two heads of the lateral pterygoid muscle, underneath the tendon of the temporalis muscle.\n\nIt then runs under the masseter muscle, anterior to the ramus of the mandible.\n\nIt connects with the buccal branches of the facial nerve on the surface of the buccinator muscle.\n\nIt gives off many significant branches.\n\n=== Relations ===\n\nThe facial nerve (CN VII) also has buccal branches, which carry motor innervation to the buccinator muscle, a muscle of facial expression.\n\nThis follows from the trigeminal (V3) supplying all muscles of mastication and the facial (VII) supplying all muscles of facial expression.\n\n== Function ==\n\nSmall branches of the buccal nerve innervate the lateral pterygoid muscle.\n\nIt also gives sensory branches to the cheek.\n\n== Clinical significance ==\n\n=== Anesthesia ===\n\nBuccal nerve block (long buccal nerve block) is indicated for procedures involving the mucosa adjacent to the posterior molar teeth, such as the placement of a rubber dam clamp.\n\nThe injection site is distal and buccal to the third molar, with the needle penetrating 1-2mm as the nerve lies directly below the mucosa.\n\nA buccal nerve block is carried out after an inferior alveolar nerve block for specific procedures, such as extraction of mandibular molar teeth.\n\n=== Surgical damage ===\n\nThe buccal nerve may be damaged by surgical incisions near the external oblique ridge of the mandible.\n\nhttps://en.wikipedia.org/wiki/Buccal_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

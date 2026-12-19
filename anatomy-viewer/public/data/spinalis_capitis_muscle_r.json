@@ -1,0 +1,51 @@
+{
+  "id": "spinalis_capitis_muscle_r",
+  "name": "Spinalis capitis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "spinalis_capitis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Spinalis muscles",
+    "Erector spinae",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Spinalis capitis muscle",
+  "description": "Spinalis capitis (biventer cervicis) is usually inseparably connected with the semispinalis capitis.\n\nSpinalis capitis is not well characterized in modern anatomy textbooks and atlases, and is often omitted from anatomical illustration.",
+  "wiki_text": "However, it can be identified as fibers that extend from the spinous processes of TV1 and CV7 to the cranium, often blending with semispinalis capitis.\n\nhttps://en.wikipedia.org/wiki/Spinalis",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Occipital bone"
+  ],
+  "origin_markers": [
+    "erector_spinae__origin_r"
+  ],
+  "insertion_markers": [
+    "spinalis_capitis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r",
+    "occipital_bone_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

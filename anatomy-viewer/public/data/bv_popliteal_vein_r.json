@@ -1,0 +1,32 @@
+{
+ "id": "bv_popliteal_vein_r",
+ "name": "Popliteal vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_popliteal_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Popliteal vein",
+ "description": "POPLITEAL VEIN\n\nThe popliteal vein is a vein of the lower limb.",
+ "wiki_text": "It is formed from the anterior tibial vein and the posterior tibial vein.\n\nIt travels medial to the popliteal artery, and becomes the femoral vein.\n\nIt drains blood from the leg.\n\nIt can be assessed using medical ultrasound.\n\nIt can be affected by popliteal vein entrapment.\n\n== Structure ==\n\nThe popliteal vein is formed by the junction of the venae comitantes of the anterior tibial vein and the posterior tibial vein at the lower border of the popliteus muscle.\n\nIt travels on the medial side of the popliteal artery.\n\nIt is superficial to the popliteal artery.\n\nAs it ascends through the fossa, it crosses behind the popliteal artery so that it comes to lie on its lateral side.\n\nIt passes through the adductor hiatus (the opening in the adductor magnus muscle) to become the femoral vein.\n\n=== Tributaries ===\n\nThe tributaries of the popliteal vein include:\n\nVeins that correspond to branches given off by the popliteal artery (see popliteal artery).\nthe small saphenous vein, which perforates the deep fascia and passes between the two heads of the gastrocnemius muscle to end in the popliteal vein.\nthe fibular veins.\n\n=== Variation ===\n\nThe popliteal vein may be doubled in up to 35% of people.\n\n== Function ==\n\nThe popliteal vein drains blood from the leg.\n\n== Clinical significance ==\n\nThe popliteal vein can be visualised using medical ultrasound, including Doppler ultrasonography.\n\nIt may be affected by a thrombus.\n\n=== Popliteal vein entrapment ===\n\nThe popliteal vein may become trapped.\n\nThis reduces the flow of blood out of the leg, causing oedema, pain, and venous ulcers.\n\nEntrapment is usually caused by gastrocnemius muscle.\n\nVenography (using an x-ray) or magnetic resonance imaging can investigate it.\n\nSurgery can be used to remove tissue creating pressure.\n\n== References ==\n\nhttps://en.wikipedia.org/wiki/Popliteal_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

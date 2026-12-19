@@ -1,0 +1,38 @@
+{
+ "id": "br_optic_tract_r",
+ "name": "Optic tract",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_optic_tract_r",
+ "group": "Diencephalon",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Diencephalon"
+ ],
+ "text_from": "Optic tract",
+ "description": "OPTIC TRACT\n\nThe optic tract (from the Latin tractus opticus) is a part of the visual system in the brain.",
+ "wiki_text": "It is a continuation of the optic nerve that relays information from the optic chiasm to the ipsilateral lateral geniculate nucleus (LGN), pretectal nuclei, and superior colliculus.\n\nIt is composed of two individual tracts, the left optic tract and the right optic tract, each of which conveys visual information exclusive to its respective contralateral half of the visual field.\n\nEach of these tracts is derived from a combination of temporal and nasal retinal fibers from each eye that corresponds to one half of the visual field.\n\nIn more specific terms, the optic tract contains fibers from the ipsilateral temporal hemiretina and contralateral nasal hemiretina.\n\n== Visual system ==\n\nThe optic tract carries retinal information relating to the whole visual field.\n\nSpecifically, the left optic tract corresponds to the right visual field, while the right optic tract corresponds to the left visual field.\n\nTo form the right visual field, temporal retinal fibers from the left eye and nasal retinal fibers from the right eye form the left optic tract, and to form the left visual field, temporal retinal fibers from the right eye and nasal retinal fibers from the left eye form the right optic tract.\n\n== Autonomics ==\n\nSeveral autonomic ocular motor responses are consensual.\n\nThe optic tract is primarily responsible for relaying visual information to the LGN, but it is also peripherally responsible for transducing these bilateral autonomic reflexes, including the pupillary light reflex and pupillary dark reflex.\n\n=== Pupillary light reflex ===\n\nThe pupillary light reflex is an autonomic reflex that controls pupil diameter to accommodate for increases in illumination as perceived by the retina.\n\nHigher light intensity causes pupil constriction, and the increase of light stimulation of one eye will cause pupillary constriction of both eyes.\n\nThe neural circuitry of the pupillary light reflex includes the optic tract which joins the optic nerve to the brachium of the superior colliculus.\n\n=== Pupillary dark reflex ===\n\nSimilarly to the pupillary light reflex, the pupillary dark reflex is an autonomic reflex that controls pupil diameter to accommodate for decreases in illumination as perceived by the retina.\n\nLower light intensity causes pupil dilation, and the decrease of light stimulation of one eye will cause pupillary dilation of both eyes.\n\nSimilarly, the neural circuitry of the pupillary dark reflex includes the optic tract which joins the optic nerve to the hypothalamus.\n\n== Damage and pathologies ==\n\n=== Lesions ===\n\nLesions in the optic tract correspond to visual field loss on the left or right half of the vertical midline, also known as homonymous hemianopsia.\n\nA lesion in the left optic tract will cause right-sided homonymous hemianopsia, while a lesion in the right optic tract will cause left-sided homonymous hemianopsia.\n\nStroke, congenital defects, tumors, infection, and surgery are all possible causes of optic tract damage.\n\nPeripheral prism expanders and vision restitution therapy are often employed in patients with visual field loss resultant of permanent optic tract damage.\n\n=== Split-brain ===\n\nIn certain split-brain patients who have undergone a corpus callosotomy to treat severe epilepsy, the information from one optic tract does not get transmitted to both hemispheres.\n\nFor instance, a split-brain patient shown an image in the left visual field will be unable to vocally name what has been seen as the speech-control center is in the left hemisphere of the brain.\n\n=== Pupillary reflexes ===\n\nPupillary reflexes, particularly the pupillary light reflex, are a powerful diagnostic tool often employed in clinical and emergency medical practice.\n\nA lack of equal consensual pupillary constriction to a light stimulus, especially a Marcus Gunn pupil, can be indicative of optic nerve damage, brainstem death, or optic tract damage in between.\n\nhttps://en.wikipedia.org/wiki/Optic_tract",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

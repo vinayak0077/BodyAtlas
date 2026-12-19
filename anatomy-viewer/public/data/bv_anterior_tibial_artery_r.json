@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_tibial_artery_r",
+ "name": "Anterior tibial artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_tibial_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior tibial artery",
+ "description": "ANTERIOR TIBIAL ARTERY\n\nThe anterior tibial artery is an artery of the leg.",
+ "wiki_text": "It carries blood to the anterior compartment of the leg and dorsal surface of the foot, from the popliteal artery.\n\n== Structure ==\n\n=== Course ===\n\nThe anterior tibial artery is a branch of the popliteal artery.\n\nIt originates at the distal end of the popliteus muscle posterior to the tibia.\n\nThe artery typically passes anterior to the popliteus muscle prior to passing between the tibia and fibula through an oval opening at the superior aspect of the interosseus membrane.\n\nThe artery then descends between the tibialis anterior and extensor digitorum longus muscles.\nIt is accompanied by the anterior tibial vein, and the deep peroneal nerve, along its course.\nIt crosses the anterior aspect of the ankle joint, at which point it becomes the dorsalis pedis artery.\n\n=== Branches ===\n\nThe branches of the anterior tibial artery are:\n\nposterior tibial recurrent artery\nanterior tibial recurrent artery\nmuscular branches\nanterior medial malleolar artery\nanterior lateral malleolar artery\ndorsalis pedis artery\n\n== Clinical significance ==\n\nAs the artery passes medial to the fibular neck, it becomes vulnerable to damage during a tibial osteotomy.\n\n== Reference ==\n\nhttps://en.wikipedia.org/wiki/Anterior_tibial_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

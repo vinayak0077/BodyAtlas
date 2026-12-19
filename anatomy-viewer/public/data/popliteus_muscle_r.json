@@ -1,0 +1,52 @@
+{
+  "id": "popliteus_muscle_r",
+  "name": "Popliteus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "popliteus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Deep part of posterior compartment of leg",
+    "Posterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "Popliteus muscle",
+  "description": "The popliteus muscle in the leg is used for unlocking the knees when walking, by laterally rotating the femur on the tibia during the closed chain portion of the gait cycle (one with the foot in contact with the ground).\n\nIn open chain movements (when the involved limb is not in contact with the ground), the popliteus muscle medially rotates the tibia on the femur.",
+  "wiki_text": "It is also used when sitting down and standing up.\n\nIt is the only muscle in the posterior (back) compartment of the lower leg that acts just on the knee and not on the ankle.\n\nThe gastrocnemius muscle acts on both joints.\n\n== Structure ==\n\nThe popliteus muscle originates from the lateral surface of the lateral condyle of the femur by a rounded tendon.\n\nIts fibers pass downward and medially.\n\nIt inserts onto the posterior surface of tibia, above the soleal line.\n\nThe muscle arises within the capsule of knee joint and its tendon separates the lateral meniscus from the lateral ligament of the joint.\n\n=== Nerve supply ===\n\nThe popliteus muscle is supplied by the tibial nerve, from spinal roots L5 and S1.\n\n=== Variation ===\n\nThere is sometimes an additional head from the sesamoid bone in the lateral (outer) head of the gastrocnemius muscle.\n\nRarely an additional inconstant muscle; the popliteus minor is seen.\n\nIt originates from the femur on the inner side of the plantaris muscle and inserts into the posterior ligament of the knee-joint.\n\nPeroneotibialis, 14% of population.\n\nOrigin is inner side of the head of the fibula, insertion into the upper end of the oblique line of the tibia, it lies beneath the popliteus.Another variant, the cyamella, is a small sesamoid bone embedded in the tendon of the popliteus muscle.\n\nIt is rarely seen in humans, but has been described more often in other primates and certain other animals.\n\n== Function ==\n\nThe popliteus assists in flexing the leg upon the thigh; when the leg is flexed, it will rotate the tibia inward.\n\nIt is especially called into action at the beginning of the act of bending the knee, in as much as it produces the slight inward rotation of the tibia, which is essential in the early stage of this movement.When the knee is in full extension, the femur slightly medially rotates on the tibia to lock the knee joint in place.\n\nPopliteus is often referred to as the \"Key\" to unlocking the knee since it begins knee flexion by laterally rotating the femur on the tibia.Popliteus is also attached to the lateral meniscus in the knee and draws it posteriorly during knee flexion to prevent crushing the meniscus between the tibia and femur as the knee flexes.\n\nhttps://en.wikipedia.org/wiki/Popliteus_muscle",
+  "origin": [
+    "Femur"
+  ],
+  "insertion": [
+    "Tibia"
+  ],
+  "origin_markers": [
+    "popliteus_muscle__origin_r",
+    "popliteus_muscle__origin_r2"
+  ],
+  "insertion_markers": [
+    "popliteus_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r",
+    "tibia_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

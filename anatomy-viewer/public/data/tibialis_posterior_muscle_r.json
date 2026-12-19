@@ -1,0 +1,46 @@
+{
+  "id": "tibialis_posterior_muscle_r",
+  "name": "Tibialis posterior muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "tibialis_posterior_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Deep part of posterior compartment of leg",
+    "Posterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "Tibialis posterior muscle",
+  "description": "The tibialis posterior muscle is the most central of all the leg muscles, and is located in the deep posterior compartment of the leg.\n\nIt is the key stabilizing muscle of the lower leg.",
+  "wiki_text": "== Structure ==\n\nThe tibialis posterior muscle originates on the inner posterior border of the fibula laterally.\n\nIt is also attached to the interosseous membrane medially, which attaches to the tibia and fibula.\n\nThe tendon of the tibialis posterior muscle (sometimes called the posterior tibial tendon) descends posterior to the medial malleolus.\n\nIt terminates by dividing into plantar, main, and recurrent components.\n\nThe main portion inserts into the tuberosity of the navicular bone.\n\nThe smaller portion inserts into the plantar surface of the medial cuneiform.\n\nThe plantar portion inserts into the bases of the second, third and fourth metatarsals, the intermediate and lateral cuneiforms and the cuboid.\n\nThe recurrent portion inserts into the sustentaculum tali of the calcaneus.\n\nBlood is supplied to the muscle by the posterior tibial artery.\n\n=== Nerve supply ===\n\nThe tibialis posterior muscle is suppled by the tibial nerve.\n\n== Function ==\n\nThe tibialis posterior muscle is a key muscle for stabilization of the lower leg.\n\nIt also contracts to produce inversion of the foot, and assists in the plantarflexion of the foot at the ankle.\n\nThe tibialis posterior has a major role in supporting the medial arch of the foot.\n\nDysfunction of the tibialis posterior, including rupture of the tibialis posterior tendon, can lead to flat feet in adults, as well as a valgus deformity due to unopposed eversion when inversion is lost.\n\n== Clinical significance ==\n\nInjury to the distal tendon of the tibialis posterior muscle is rare.\n\nIt may be caused during exercise.\n\nIt usually presents with pain on the medial side of the ankle.\n\nThis may be treated with dry needling acupuncture.\n\nhttps://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+  "origin": [
+    "Tibia"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "tibialis_posterior_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "tibia_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

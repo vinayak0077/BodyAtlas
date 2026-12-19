@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_vena_cava",
+ "name": "Superior vena cava",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_vena_cava",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior vena cava",
+ "description": "SUPERIOR VENA CAVA\n\nThe superior vena cava (SVC) is the superior of the two venae cavae, the great venous trunks that return deoxygenated blood from the systemic circulation to the right atrium of the heart.",
+ "wiki_text": "It is a large-diameter (24 mm) short length vein that receives venous return from the upper half of the body, above the diaphragm.\n\nVenous return from the lower half, below the diaphragm, flows through the inferior vena cava.\n\nThe SVC is located in the anterior right superior mediastinum.\n\nIt is the typical site of central venous access via a central venous catheter or a peripherally inserted central catheter.\n\nMentions of \"the cava\" without further specification usually refer to the SVC.\n\n== Structure ==\n\nThe superior vena cava is formed by the left and right brachiocephalic or innominate veins, which receive blood from the upper limbs, eyes and neck, behind the lower border of the first right costal cartilage.\n\nIt passes vertically downwards behind first intercostal space and receives azygos vein just before it pierces the fibrous pericardium opposite right second costal cartilage and its lower part is intrapericardial.\n\nAnd then, it ends in the upper and posterior part of the sinus venarum of the right atrium, at the upper right front portion of the heart.\n\nIt is also known as the cranial vena cava in other animals.\n\nNo valve divides the superior vena cava from the right atrium.\nThe superior vena cava is made up of three layers, starting with the innermost endothelial tunica intima.\n\nThe middle layer is the tunica media, composed of smooth muscle tissue, and the outermost and thickest layer is the tunica adventitia, composed of collagen and elastic connective tissue that allow for flexibility.\n\nThe tunica adventitia contains three zones, with the middle zone consisting of few smooth muscle fibers; this differs from the longitudinal bundles of smooth muscle found in the same zone of the inferior vena cava.\n\n=== Anatomical variation ===\n\nThe most common anatomical variation is a persistent left superior vena cava.\n\nIn persons with a persistent left superior vena cava, the right superior vena cava may be normal, small or absent, with or without an anterior communicating vein.\n\nThis variation is present in less than 0.5% of the general population, but in up to 10% in patients with congenital heart disease.\n\n== Clinical significance ==\n\nSuperior vena cava obstruction refers to a partial or complete obstruction of the superior vena cava, typically in the context of cancer such as a cancer of the lung, metastatic cancer, or lymphoma.\n\nObstruction can lead to enlarged veins in the head and neck, and may also cause breathlessness, cough, chest pain, and difficulty swallowing.\n\nPemberton's sign may be positive.\n\nTumours causing obstruction may be treated with chemotherapy and/or radiotherapy to reduce their effects, and corticosteroids may also be given.In tricuspid valve regurgitation, these pulsations are very strong.No valve divides the superior vena cava from the right atrium.\n\nAs a result, the (right) atrial and (right) ventricular contractions are conducted up into the internal jugular vein and, through the sternocleidomastoid muscle, can be seen as the jugular venous pressure.\n\nhttps://en.wikipedia.org/wiki/Superior_vena_cava",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

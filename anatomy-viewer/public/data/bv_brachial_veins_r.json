@@ -1,0 +1,32 @@
+{
+ "id": "bv_brachial_veins_r",
+ "name": "Brachial veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_brachial_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Brachial veins",
+ "description": "BRACHIAL VEINS\n\nIn human anatomy, the brachial veins are venae comitantes of the brachial artery in the arm proper.",
+ "wiki_text": "Because they are deep to muscle, they are considered deep veins.\n\nTheir course is that of the brachial artery (in reverse): they begin where radial veins and ulnar veins join (corresponding to the bifurcation of the brachial artery).\n\nThey end at the inferior border of the teres major muscle.\n\nAt this point, the brachial veins join the basilic vein to form the axillary vein.\nThe brachial veins also have small tributaries that drain the muscles of the upper arm, such as biceps brachii muscle and triceps brachii muscle.\n\n== Additional Images ==\n\nhttps://en.wikipedia.org/wiki/Brachial_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,38 @@
+{
+  "id": "medial_intermuscular_septum_of_arm_r",
+  "name": "Medial intermuscular septum of arm",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "medial_intermuscular_septum_of_arm_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of upper limb",
+    "Fasciae"
+  ],
+  "text_from": "Medial intermuscular septum of arm",
+  "description": "The medial intermuscular septum, is thicker than the lateral intermuscular septum.\n\nIt extends from the lower part of the crest of the lesser tubercle of the humerus below the teres major, and passes along the medial supracondylar ridge to the medial epicondyle; it is blended with the tendon of the coracobrachialis, and gives attachment to the triceps brachii behind and the brachialis in front.",
+  "wiki_text": "It is perforated by the ulnar nerve, the superior ulnar collateral artery, and the posterior branch of the inferior ulnar collateral artery.\n\nhttps://en.wikipedia.org/wiki/Fascial_compartments_of_arm",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

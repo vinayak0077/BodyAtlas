@@ -1,0 +1,74 @@
+{
+  "id": "serratus_anterior_muscle_r",
+  "name": "Serratus anterior muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "serratus_anterior_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of thorax",
+    "Thoracic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Serratus anterior muscle",
+  "description": "The serratus anterior is a muscle that originates on the surface of the 1st to 8th ribs at the side of the chest and inserts along the entire anterior length of the medial border of the scapula.\n\nThe serratus anterior acts to pull the scapula forward around the thorax.",
+  "wiki_text": "The muscle is named from Latin: serrare = to saw, referring to the shape, anterior = on the front side of the body.\n\n== Structure ==\n\nSerratus anterior normally originates by nine or ten muscle slips – branches from either the first to ninth ribs or the first to eighth ribs.\n\nBecause two slips usually arise from the second rib, the number of slips is greater than the number of ribs from which they originate.\n\nThe muscle is inserted along the medial border of the scapula between the superior and inferior angles along with being inserted along the thoracic vertebrae.\n\nThe muscle is divided into three named parts depending on their points of insertions:\n\n-the serratus anterior superior is inserted near the superior angle\n\n-the serratus anterior intermediate is inserted along the medial border\n\n-the serratus anterior inferior is inserted near the inferior angle.\n\n=== Relations ===\n\nThe serratus anterior lies deep to the subscapularis, from which it is separated by the subscapularis (supraserratus) bursa.\n\nIt is separated from the rib by the scapulothoracic (infraserratus) bursa.\n\n=== Innervation ===\n\nThe serratus anterior is innervated by the long thoracic nerve, a branch of the brachial plexus.\n\nThe long thoracic nerve travels inferiorly on the surface of the serratus anterior muscle.\n\n== Function ==\n\nAll three parts described above pull the scapula forward around the thorax, which is essential for anteversion of the arm.\n\nAs such, the muscle is an antagonist to the rhomboids.\n\nHowever, when the inferior and superior parts act together, they keep the scapula pressed against the thorax together with the rhomboids and therefore these parts also act as synergists to the rhomboids.\n\nThe inferior part can pull the lower end of the scapula laterally and forward and thus rotates the scapula to make elevation of the arm possible.\n\nAdditionally, all three parts can lift the ribs when the shoulder girdle is fixed, and thus assist in respiration.\n\nThe serratus anterior is occasionally called the \"big swing muscle\" or \"boxer's muscle\" because it is largely responsible for the protraction of the scapula — that is, the pulling of the scapula forward and around the rib cage that occurs when someone throws a punch.\n\nThe serratus anterior also plays an important role in the upward rotation of the scapula, such as when lifting a weight overhead.\n\nIt performs this in sync with the upper and lower fibers of the trapezius.\n\n== Clinical significance ==\n\nThe long thoracic nerve that supplies the serratus anterior muscle is vulnerable during certain types of surgery (for example, during lymph node clearance from the axilla for breast cancer).\n\nDamage to this nerve is the most common cause of winged scapula.\n\n== Other animals ==\n\nThe muscles of the shoulder can be categorized into three topographic units: the scapulohumeral, axiohumeral, and axioscapular groups.\n\nSerratus anterior forms part of the latter group together with rhomboid major, rhomboid minor, levator scapulae, and trapezius.\n\nThe trapezius evolved separately, but the other three muscles in this group evolved from the first eight or ten ribs and the transverse processes of the cervical vertebrae (homologous to the ribs).\n\nFunctional demands have resulted in the evolution of individual muscles from the basal unit formed by the serratus anterior.\n\nIn primitive life forms, the main function of the axioscapular group is to control the movements of the vertebral border of the scapula: fibers concerned with the dorsal movement of scapula evolved into the rhomboids, those with ventral motion into serratus anterior, and those with cranial movements into levator scapulae.\n\nThe evolution of the serratus anterior itself has resulted in (1) grouping of its distal and proximal fibers, (2) size reduction of its intermediate fibers, and (3) the insertion of its dominant superior and inferior parts onto the superior and inferior angles of the scapula.\n\nIn primates, the thoracic cage is wide and the scapula is rotated onto its posterior side to have the glenoid cavity face laterally.\n\nAdditionally, the clavicle takes care of medial forces.\n\nIn cursorial mammals (for example the horse and other quadrupeds), the scapula is hanging vertically on the side of the thorax and the clavicle is absent.\n\nTherefore, in climbing animals, the serratus anterior supports the scapula against the reaction forces of the free limb and exerts high bending forces on the ribs.\n\nTo sustain these forces, the ribs have a pronounced curvature and are supported by the clavicle.\n\nIn cursorial animals, the thorax is hanging between the scapulae at the serratus anterior and pectoralis muscles.\n\nhttps://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [
+    "Eighth rib",
+    "Fifth rib",
+    "First rib",
+    "Fourth rib",
+    "Ninth rib",
+    "Second rib",
+    "Seventh rib",
+    "Sixth rib",
+    "Third rib"
+  ],
+  "origin_markers": [
+    "serratus_anterior_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "serratus_anterior_muscle__insertion4_r",
+    "serratus_anterior_muscle__insertion7_r",
+    "serratus_anterior_muscle__insertion1_r",
+    "serratus_anterior_muscle__insertion2_r",
+    "serratus_anterior_muscle__insertion3_r",
+    "serratus_anterior_muscle__insertion6_r",
+    "serratus_anterior_muscle__insertion8_r",
+    "serratus_anterior_muscle__insertion_r",
+    "serratus_anterior_muscle__insertion5_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "eighth_rib_r",
+    "fifth_rib_r",
+    "first_rib_r",
+    "fourth_rib_r",
+    "ninth_rib_r",
+    "scapula_r",
+    "second_rib_r",
+    "seventh_rib_r",
+    "sixth_rib_r",
+    "third_rib_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

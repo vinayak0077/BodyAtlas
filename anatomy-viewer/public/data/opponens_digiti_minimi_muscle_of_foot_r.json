@@ -1,0 +1,46 @@
+{
+  "id": "opponens_digiti_minimi_muscle_of_foot_r",
+  "name": "(Opponens digiti minimi muscle of foot)",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "opponens_digiti_minimi_muscle_of_foot_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of foot",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "(Opponens digiti minimi muscle of foot)",
+  "description": "The Flexor digiti minimi brevis (Flexor brevis minimi digiti, Flexor digiti quinti brevis) lies under the metatarsal bone on the little toe, and resembles one of the Interossei.\n\nIt arises from the base of the fifth metatarsal bone, and from the sheath of the Fibularis longus; its tendon is inserted into the lateral side of the base of the first phalanx of the fifth toe.",
+  "wiki_text": "Occasionally a few of the deeper fibers are inserted into the lateral part of the distal half of the fifth metatarsal bone; these are described by some as a distinct muscle, the opponens digiti quinti.\n\nhttps://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_foot",
+  "origin": [
+    "Fifth metatarsal bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "opponens_digiti_minimi_muscle_of_foot__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fifth_metatarsal_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

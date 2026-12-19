@@ -1,0 +1,39 @@
+{
+ "id": "br_postcentral_gyrus_r",
+ "name": "Postcentral gyrus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_postcentral_gyrus_r",
+ "group": "Parietal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Parietal lobe"
+ ],
+ "text_from": "Postcentral gyrus",
+ "description": "POSTCENTRAL GYRUS\n\nThe postcentral gyrus is a prominent gyrus in the lateral parietal lobe of the human brain.",
+ "wiki_text": "It is the location of the primary somatosensory cortex, the main sensory receptive area for the sense of touch.\n\nLike other sensory areas, there is a map of sensory space in this location, called the sensory homunculus.\n\nThe primary somatosensory cortex was initially defined from surface stimulation studies of Wilder Penfield, and parallel surface potential studies of Bard, Woolsey, and Marshall.\n\nAlthough initially defined to be roughly the same as Brodmann areas 3, 1 and 2, more recent work by Kaas has suggested that for homogeny with other sensory fields only area 3 should be referred to as \"primary somatosensory cortex\", as it receives the bulk of the thalamocortical projections from the sensory input fields.\n\n== Structure ==\n\nThe lateral postcentral gyrus is bounded by:\n\n-medial longitudinal fissure medially (to the middle)\n-central sulcus rostrally (in front)\n-postcentral sulcus caudally (in back)\n-lateral sulcus inferiorly (underneath)The postcentral gyrus includes Brodmann areas 1, 2, and 3.\n\nBrodmann area 1 occupies the apex of the postcentral gyrus.\n\nhttps://en.wikipedia.org/wiki/Postcentral_gyrus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

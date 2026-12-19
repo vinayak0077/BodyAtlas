@@ -1,0 +1,32 @@
+{
+ "id": "bv_deep_external_pudendal_artery_l",
+ "name": "Deep external pudendal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_deep_external_pudendal_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep external pudendal artery",
+ "description": "DEEP EXTERNAL PUDENDAL ARTERY\n\nThe deep external pudendal artery (deep external pudic artery), is one of the pudendal arteries that is more deeply seated than the superficial external pudendal artery, passes medially across the pectineus and the adductor longus muscles; it is covered by the fascia lata, which it pierces at the medial side of the thigh, and is distributed, in the male, to the integument of the scrotum and perineum, in the female to the labia majora; its branches anastomose with the scrotal or labial branches of the perineal artery.",
+ "wiki_text": "== Additional Images ==\n\nhttps://en.wikipedia.org/wiki/Deep_external_pudendal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

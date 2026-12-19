@@ -1,0 +1,39 @@
+{
+ "id": "br_opercular_part_of_inferior_frontal_gyrus_r",
+ "name": "Opercular part of inferior frontal gyrus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_opercular_part_of_inferior_frontal_gyrus_r",
+ "group": "Frontal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Frontal lobe"
+ ],
+ "text_from": "Opercular part of inferior frontal gyrus",
+ "description": "OPERCULAR PART OF INFERIOR FRONTAL GYRUS\n\nThe inferior frontal gyrus is highly convoluted and has three cytoarchitecturally diverse regions.",
+ "wiki_text": "The three subdivisions are an opercular part, a triangular part, and an orbital part.\n\nThese divisions are marked by two rami arising from the lateral sulcus.\n\nThe ascending ramus separates the opercular and triangular parts.\n\nThe anterior (horizontal) ramus separates the triangular and orbital parts.\n\nOpercular part of inferior frontal gyrus (pars opercularis), (cortex posterior to the ascending ramus of the lateral sulcus), is the part of frontal lobe that overlies the insular cortex and may be associated with recognizing a tone of voice in spoken native languages.\n\nThis expands on previous work indicating that comprehension of inflectional morpheme processing is associated with the inferior frontal gyrus.\n\nCytoarchitecturally the opercular part of the inferior frontal gyrus is known as Brodmann area 44 (BA44).",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

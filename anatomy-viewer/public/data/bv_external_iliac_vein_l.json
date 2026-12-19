@@ -1,0 +1,32 @@
+{
+ "id": "bv_external_iliac_vein_l",
+ "name": "External iliac vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_external_iliac_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "External iliac vein",
+ "description": "EXTERNAL ILIAC VEIN\n\nThe external iliac veins are large veins that connect the femoral veins to the common iliac veins.",
+ "wiki_text": "Their origin is at the inferior margin of the inguinal ligaments and they terminate when they join the internal iliac veins (to form the common iliac veins).\nBoth external iliac veins are accompanied along their course by external iliac arteries.\n\n== Structure ==\n\nA continuation of the femoral vein, the external iliac vein starts at the level of the inguinal ligament.\n\nIt runs beside its corresponding artery and along the brim of the lesser pelvis to unite with the internal iliac vein anterior to the sacroiliac joint where it forms the common iliac vein.The left external iliac vein remains medial to the artery along its whole path.\n\nThe right external iliac vein is medial to the artery, but as it ascends, it runs posterior to it.The external iliac vein is crossed by the ureter and internal iliac artery which both extend towards the middle.\n\nIn males it is crossed by the vas deferens and in females the round ligament and ovarian vessels cross it.\n\nPsoas major lies to its side, except where the artery intervenes.The external iliac vein may have one valve, but often has no valves.In addition to pubic veins, the main tributaries of the external iliac veins are the inferior epigastric veins and the deep circumflex iliac vein.\n\n== Clinical significance and history ==\n\nIn 1967, Cockett noted anatomical variations which predisposed to compression of the external iliac vein, amongst other veins.\n\nAlthough less common than May-Thurner syndrome, it is being progressively documented due to modern imaging methods.\n\nCompression of the left external iliac vein by the right common iliac artery or left hypogastric artery can occur as it crosses over the vein into the pelvis.\n\nThe right external iliac vein can similarly be compressed.\n\nSuch compressions may contribute to deep vein thrombosis.Failure to develop or agenesis of the external iliac vein has been described in association with Klippel–Trenaunay syndrome\n\nhttps://en.wikipedia.org/wiki/External_iliac_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

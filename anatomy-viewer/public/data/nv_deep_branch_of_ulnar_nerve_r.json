@@ -1,0 +1,32 @@
+{
+ "id": "nv_deep_branch_of_ulnar_nerve_r",
+ "name": "Deep branch of ulnar nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_deep_branch_of_ulnar_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep branch of ulnar nerve",
+ "description": "DEEP BRANCH OF ULNAR NERVE\n\nThe deep branch of the ulnar nerve is a terminal, primarily motor branch of the ulnar nerve.",
+ "wiki_text": "It is accompanied by the deep palmar branch of ulnar artery.\n\nStructure\n\nIt passes between the abductor digiti minimi and the flexor digiti minimi brevis.\n\nIt then perforates the opponens digiti minimi and follows the course of the deep palmar arch beneath the flexor tendons.\n\nAs the deep ulnar nerve passes across the palm, it lies in a fibrous tunnel formed between the hook of the hamate and the pisiform (Guyon's canal).\n\nFunction\n\nAt its origin it innervates the hypothenar muscles.\n\nAs it crosses the deep part of the hand, it innervates all the interosseous muscles and the third and fourth lumbricals.\n\nIt ends by innervating the adductor pollicis and the medial (deep) head of the flexor pollicis brevis.\n\nIt also sends articular filaments to the wrist-joint (following Hilton's law)",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

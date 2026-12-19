@@ -1,0 +1,32 @@
+{
+ "id": "bv_costocervical_trunk_l",
+ "name": "Costocervical trunk",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_costocervical_trunk_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Costocervical trunk",
+ "description": "COSTOCERVICAL TRUNK\n\nThe costocervical trunk arises from the upper and back part of the second part of subclavian artery, behind the scalenus anterior on the right side, and medial to that muscle on the left side.\nPassing backward, it splits into the deep cervical artery and the supreme intercostal artery (highest intercostal artery), which descends behind the pleura in front of the necks of the first and second ribs, and anastomoses with the first aortic intercostal (3rd posterior intercostal artery).\nAs it crosses the neck of the first rib it lies medial to the anterior division of the first thoracic nerve, and lateral to the first thoracic ganglion of the sympathetic trunk.\nIn the first intercostal space, it gives off a branch which is distributed in a manner similar to the distribution of the aortic intercostals.\nThe branch for the second intercostal space usually joins with one from the highest aortic intercostal artery.\nThis branch is not constant, but is more commonly found on the right side; when absent, its place is supplied by an intercostal branch from the aorta.\nEach intercostal gives off a posterior branch which goes to the posterior vertebral muscles, and sends a small spinal branch through the corresponding intervertebral foramen to the medulla spinalis and its membranes.",
+ "wiki_text": "== Branches ==\n\nDeep cervical artery\nsupreme intercostal artery\n\n== External links ==\n\nhttps://en.wikipedia.org/wiki/Costocervical_trunk",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

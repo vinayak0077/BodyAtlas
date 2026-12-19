@@ -1,0 +1,32 @@
+{
+ "id": "glenoid_labrum_r",
+ "name": "Glenoid labrum",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "glenoid_labrum_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Glenoid labrum",
+ "description": "GLENOID LABRUM\n\nThe glenoid labrum (glenoid ligament) is a fibrocartilaginous structure (not a fibrocartilage as previously thought) rim attached around the margin of the glenoid cavity in the shoulder blade.",
+ "wiki_text": "The shoulder joint is considered a ball and socket joint.\n\nHowever, in bony terms the 'socket' (the glenoid fossa of the scapula) is quite shallow and small, covering at most only a third of the 'ball' (the head of the humerus).\n\nThe socket is deepened by the glenoid labrum, stabilizing the shoulder joint.The labrum is triangular in section; the base is fixed to the circumference of the cavity, while the free edge is thin and sharp.\nIt is continuous above with the tendon of the long head of the biceps brachii, which gives off two fascicles to blend with the fibrous tissue of the labrum.\n\n== Structure ==\n\n== Clinical significance ==\n\n=== Injury ===\n\nTearing of the labrum can occur from either acute trauma or repetitive shoulder motion such as in the sports of swimming, baseball and football.\n\nAcute trauma may be from dislocation of the shoulder, direct blows to the shoulder, and other accidents of the sort.\n\nTears are classified as either superior or inferior in regards to where the tear is in the glenoid cavity.\n\nA SLAP lesion (superior labrum, anterior to posterior) is a tear where the glenoid labrum meets the tendon of the long head of the biceps muscle.\n\nSymptoms include increased pain with overhead activity, popping or grinding, loss of strength, and trouble localizing a specific point of pain.\n\nBecause a SLAP lesion involves the biceps, pain and weakness may also be felt when performing elbow flexion with resistance.\n\n=== Diagnosis ===\n\nClinicians can use any combination of the following manual tests to assist in determining if a labral tear has occurred; Jobe Relocation, O'Brien, Anterior Apprehension, Bicipital Groove Tenderness, Crank, Speed, and Yergason tests.\n\nAs a general rule, abnormal pain experienced during any of these tests will indicate a positive result, or a tear of the glenoid labrum.\n\nAll of the tests take advantage of the fact that the labrum meets the tendon of the long head of the biceps muscle, and thus will normally produce pain in the region if a tear is present.\n\nAdditionally, clinicians may order an MRI (Magnetic Resonance Imaging) or CT (Computed Tomography) scan to be conducted utilizing contrast injections to highlight where tears may be present.\n\nHowever, due to inherent variability between humans, manual tests, when possible, are more accurate in determining the presence of a labral tear.\n\n=== Treatment ===\n\nDetachment of the glenoid labrum often requires surgery to reattach it to the glenoid fossa.\n\nArthroscopic surgical techniques can also be used for more minor detachments.\n\nhttps://en.wikipedia.org/wiki/Glenoid_labrum",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

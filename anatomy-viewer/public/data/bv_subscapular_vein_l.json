@@ -1,0 +1,32 @@
+{
+ "id": "bv_subscapular_vein_l",
+ "name": "Subscapular vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_subscapular_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Subscapular vein",
+ "description": "SUBSCAPULAR VEIN\n\nThe subscapular vein follows the subscapular artery.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

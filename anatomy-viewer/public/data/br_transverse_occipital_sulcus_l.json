@@ -1,0 +1,39 @@
+{
+ "id": "br_transverse_occipital_sulcus_l",
+ "name": "Transverse occipital sulcus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_transverse_occipital_sulcus_l",
+ "group": "Occipital lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Occipital lobe"
+ ],
+ "text_from": "Transverse occipital sulcus",
+ "description": "TRANSVERSE OCCIPITAL SULCUS\n\nThe transverse occipital sulcus is a structure in the occipital lobe.",
+ "wiki_text": "The transverse occipital sulcus is continuous with the posterior end of the occipital ramus of the intraparietal sulcus, and runs across the upper part of the lobe, a short distance behind the parietooccipital fissure.\n\nhttps://en.wikipedia.org/wiki/Transverse_occipital_sulcus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

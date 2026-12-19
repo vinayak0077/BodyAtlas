@@ -1,0 +1,40 @@
+{
+  "id": "middle_pharyngeal_constrictor_r",
+  "name": "Middle pharyngeal constrictor",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "middle_pharyngeal_constrictor_r",
+  "group": null,
+  "hierarchy": [
+    "Pharyngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Middle pharyngeal constrictor",
+  "description": "MIDDLE PHARYNGEAL CONSTRICTOR (MUSCLE)\n\nThe middle pharyngeal constrictor is a fan-shaped muscle located in the neck.",
+  "wiki_text": "It is one of three pharyngeal constrictors.\n\nSimilarly to the superior and inferior pharyngeal constrictor muscles, the middle pharyngeal constrictor is innervated by a branch of the vagus nerve through the pharyngeal plexus.\n\nThe middle pharyngeal constrictor is smaller than the inferior pharyngeal constrictor muscle.\n\n== Structure ==\n\nThe middle pharyngeal constrictor arises from the whole length of the upper border of the greater cornu of the hyoid bone, from the lesser cornu, and from the stylohyoid ligament.\n\nThe fibers diverge from their origin: the lower ones descend beneath the constrictor inferior, the middle fibers pass transversely, and the upper fibers ascend and overlap the constrictor superior.\n\nIt is inserted into the posterior median fibrous raphe, blending in the middle line with the muscle of the opposite side.\n\n== Function ==\n\nAs soon as the bolus of food is received in the pharynx, the elevator muscles relax, the pharynx descends, and the constrictors contract upon the bolus, and convey it downward into the esophagus.\n\nThey also have respiratory mechanical effects.\n\nhttps://en.wikipedia.org/wiki/Middle_pharyngeal_constrictor_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

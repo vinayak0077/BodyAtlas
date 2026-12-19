@@ -1,0 +1,32 @@
+{
+ "id": "paratracheal_cervical_nodes",
+ "name": "Paratracheal cervical nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "paratracheal_cervical_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Paratracheal cervical nodes",
+ "description": "PARATRACHEAL CERVICAL NODES\n\nThe right and left paratracheal nodes (or paratracheal chains) are groups of lymph nodes located laterally to the trachea; unlike the pretracheal nodes that are located in front of it.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Paratracheal_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

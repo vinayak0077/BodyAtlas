@@ -1,0 +1,32 @@
+{
+ "id": "supraspinous_ligament",
+ "name": "Supraspinous ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "supraspinous_ligament",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Supraspinous ligament",
+ "description": "SUPRASPINOUS LIGAMENT\n\nThe supraspinous ligament, also known as the supraspinal ligament, is a ligament found along the vertebral column.",
+ "wiki_text": "== Structure ==\n\nThe supraspinous ligament connects the tips of the spinous processes from the seventh cervical vertebra to the sacrum.\n\nAbove the seventh cervical vertebra, the supraspinous ligament is continuous with the nuchal ligament.: 45\n\nBetween the spinous processes it is continuous with the interspinous ligaments.\n\nIt is thicker and broader in the lumbar than in the thoracic region, and intimately blended, in both situations, with the neighboring fascia.\n\nThe most superficial fibers of this ligament extend over three or four vertebrae; those more deeply seated pass between two or three vertebrae while the deepest connect the spinous processes of neighboring vertebrae.\n\n=== Development ===\n\n== Function ==\n\nThe supraspinous ligament, along with the posterior longitudinal ligament, interspinous ligaments and ligamentum flavum, help to limit hyperflexion of the vertebral column.\n\n== Clinical significance ==\n\nLesions to the supraspinous ligament may result in palpable thickening.\n\nUltrasound is effective for detecting lesions.\n\nA strain injury can also damage the supraspinous ligament.\n\nThe supraspinous ligament creates resistance during midline epidural anaesthetics when the needle is being inserted.\n\nThis increased resistance needs to be taken into account, and is one of the first subcutaneous tissues.\n\nhttps://en.wikipedia.org/wiki/Supraspinous_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

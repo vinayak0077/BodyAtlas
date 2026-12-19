@@ -1,0 +1,32 @@
+{
+ "id": "bv_callosomarginal_artery_r",
+ "name": "Callosomarginal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_callosomarginal_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Callosomarginal artery",
+ "description": "CALLOSOMARGINAL ARTERY\n\nA2 extends from the AComm to the bifurcation forming the pericallosal and callosomarginal arteries.",
+ "wiki_text": "The recurrent artery of Heubner (distal medial striate artery), which irrigates the internal capsule, usually arises at the beginning of this segment near the AComm.\n\nTwo branches arise from this segment:\n\n-Orbitofrontal artery (medial frontal basal): \n        Arises a small distance away from the AComm\n\n-Frontopolar artery (polar frontal): \n        Arises after the orbitofrontal, close to the curvature of A2 over the corpus callosum. It can also originate from the callosal marginal.\n\nhttps://en.wikipedia.org/wiki/Anterior_cerebral_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

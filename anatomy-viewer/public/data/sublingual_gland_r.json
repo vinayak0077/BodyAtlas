@@ -1,0 +1,32 @@
+{
+ "id": "sublingual_gland_r",
+ "name": "Sublingual gland",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "sublingual_gland_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Sublingual gland",
+ "description": "SUBLINGUAL GLAND\n\nThe paired sublingual glands are major salivary glands in the mouth.",
+ "wiki_text": "They are the smallest, most diffuse, and the only unencapsulated major salivary glands.\n\nThey provide only 3-5% of the total salivary volume.\n\nThere are also two other types of salivary glands; they are submandibular and parotid glands.\n\n== Structure ==\n\nThey lie anterior and superior to the submandibular gland and inferior and lateral to the tongue, as well as beneath the mucous membrane of the floor of the mouth.\n\nThey are bounded laterally by the bone of the mandible and inferolaterally by the mylohyoid muscle.\n\nThe glands can be felt behind each mandibular canine.\n\nPlacing one index finger within the mouth and the fingertips of the opposite hand outside it, the compressed gland is manually palpated between the inner and outer fingers.\nThe sublingual glands are drained by 8-20 excretory ducts called the ducts of Rivinus.\n\nThe largest of all, the sublingual duct (of Bartholin) joins the submandibular duct to drain through the sublingual caruncle.\n\nThe sublingual caruncle is a small papilla near the midline of the floor of the mouth on each side of the lingual frenum.\n\nMost of the remaining small sublingual ducts (of Rivinus) open separate into the mouth on an elevated crest of mucous membrane, the plica sublingualis (aka sublingual fold), formed by the gland and located on either side of the frenulum linguae.\n\n=== Microanatomy ===\n\nThe sublingual gland consists mostly of mucous acini capped with serous demilunes and is therefore categorized as a mixed mucous gland with a mucous product predominating.\n\nStriated and intercalated ducts are also present.\n\n=== Blood supply ===\n\nThe gland receives its blood supply from the sublingual and submental arteries.\n\nLymph from the sublingual salivary gland drains into the submandibular lymph nodes.\n\n=== Nerve supply ===\n\nThe chorda tympani nerve (from the facial nerve via the submandibular ganglion) is secretomotor and provides parasympathetic supply to the sublingual glands.\n\nThe path of the nerve is as follows: junction between pons and medulla, through internal acoustic meatus and facial canal to chorda tympani, through middle ear cavity, out petrotympanic fissure to join the lingual nerve, travels with lingual nerve to synapse at the submandibular ganglion, then postganglionic fibers travels to the sublingual gland.\n\n=== Development ===\n\nThe sublingual salivary glands appear in the eighth week of prenatal development, two weeks later than the other two major salivary glands.\n\nThey develop from epithelial buds in the sulcus surrounding the sublingual folds on the floor of the mouth, lateral to the developing submandibular gland.\n\nThese buds branch and form into cords that canalize to form the sublingual ducts associated with the gland.\n\nThe rounded terminal ends of the cords form acini.\n\n== Clinical significance ==\n\nRanulas are the most common pathologic lesion associated with the sublingual glands.\n\nhttps://en.wikipedia.org/wiki/Sublingual_gland",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

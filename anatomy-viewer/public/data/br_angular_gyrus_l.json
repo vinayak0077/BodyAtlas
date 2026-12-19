@@ -1,0 +1,39 @@
+{
+ "id": "br_angular_gyrus_l",
+ "name": "Angular gyrus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_angular_gyrus_l",
+ "group": "Parietal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Parietal lobe"
+ ],
+ "text_from": "Angular gyrus",
+ "description": "ANGULAR GYRUS\n\nThe angular gyrus is a region of the brain lying mainly in the anterolateral region of parietal lobe, that lies near the superior edge of the temporal lobe, and immediately posterior to the supramarginal gyrus.",
+ "wiki_text": "Its significance is in transferring visual information to Wernicke's area, in order to make meaning out of visually perceived words.\n\nIt is also involved in a number of processes related to language, number processing and spatial cognition, memory retrieval, attention, and theory of mind.\n\nIt is Brodmann area 39 of the human brain.\n\n== Anatomy ==\n\nLeft and right angular gyri are connected by the dorsal splenium and isthmus of the corpus callosum.\n\nBoth gyri lie between the four lobes.\n\n== Function ==\n\nThe angular gyrus is the part of the brain associated with complex language functions (i.e. reading, writing and interpretation of what is written).\n\nLesion to this part of the brain shows symptoms of the Gerstmann syndrome: \n    effects include finger agnosia, alexia (inability to read), acalculia (inability to use arithmetic operations), agraphia (inability to copy), and left-right confusion.\n\n=== Language ===\n\nGeschwind proposed that written word is translated to internal monologue via the angular gyrus.\n\nRamachandran, and Edward Hubbard published a paper in 2003 in which they speculated that the angular gyrus is at least partially responsible for understanding metaphors.\n\nThey stated:\n    There may be neurological disorders that disturb metaphor and synaesthesia.\n\nThis has not been studied in detail but we have seen disturbances in the Bouba/Kiki effect (Ramachandran & Hubbard, 2001a) as well as with proverbs in patients with angular gyrus lesions.\n\nIt would be interesting to see whether they have deficits in other types of synaesthetic metaphor, e.g. 'sharp cheese' or 'loud shirt'.\n\nThere are also hints that patients with right hemisphere lesions show problems with metaphor.\n\nIt is possible that their deficits are mainly with spatial metaphors, such as 'He stepped down as director'.\n\nThe fact that the angular gyrus is proportionately much larger in hominids than other primates, and its strategic location at the crossroads of areas specialized for processing touch, hearing and vision, leads Ramachandran to believe that it is critical both to conceptual metaphors and to cross-modal abstractions more generally.\n\nHowever, recent research challenges this theory.\n\nResearch by Krish Sathian (Emory University) using functional magnetic resonance imaging (fMRI) suggests that the angular gyrus does not play a role in creating conceptual metaphors.\n\nSathian theorizes that conceptual metaphors activate the texture-selective somatosensory cortex in the parietal operculum.\n\nBrownsett and Wise highlight the role of the left angular gyrus in both speaking and writing.\n\n=== Arithmetic and spatial cognition ===\n\nSince 1919, brain injuries to the angular gyrus have been known to often cause arithmetic deficits.\n\nFunctional imaging has shown that while other parts of the parietal lobe bilaterally are involved in approximate calculations due to its link with spatiovisual abilities, the left angular gyrus together with left Inferior frontal gyrus are involved in exact calculation due to verbal arithmetic fact retrieval.\n\nWhen activation in the left angular gyrus is greater, a person's arithmetic skills are also more competent.\n\n=== Attention ===\n\nThe right angular gyrus has been associated with spatiovisual attention toward salient features.\n\nIt may allocate attention by employing a bottom-up strategy which draws on the area's ability to attend to retrieved memories.\n\nFor example, the angular gyrus plays a critical role in distinguishing left from right by integrating the conceptual understanding of the language term \"left\" or \"right\" with its location in space.\n\nFurthermore, the angular gyrus has been associated with orienting in three dimensional space, not because it interprets space, but because it may control attention shifts in space.\n\n=== Other functions ===\n\n==== Default mode network ====\n\nThe angular gyrus is part of the default mode network, a network of brain regions activated during multi-modal activities that are independent of external stimuli.\n\n==== Awareness ====\n\nThe angular gyrus reacts differently to intended and consequential movement.\n\nThis suggests that the angular gyrus monitors the self's intended movements and uses the added information to compute differently, as it does for consequential movements.\n\nBy recording the discrepancy, the angular gyrus maintains an awareness of the self.\n\n==== Memory retrieval ====\n\nActivation of the angular gyrus shows that not only does it mediate memory retrieval, but it also notes contradictions between what is expected from the retrieval, and what is unusual.\n\nThe angular gyrus can access both content and episodic memories and is useful in inferring from these the intentions of human characters.\n\nFurthermore, the angular gyrus may use a feedback strategy to ascertain whether a retrieval is expected or unusual.\n\n==== Out-of-body experiences ====\n\nRecent experiments have demonstrated the possibility that stimulation of the right angular gyrus is the cause of out-of-body experiences.\n\nStimulation of the left angular gyrus in one experiment caused a woman to perceive a shadowy person lurking behind her.\n\nThe shadowy figure is actually a perceived double of the self.\n\nAnother such experiment gave the test subject the sensation of being on the ceiling.\n\nThis is attributed to a discrepancy in the actual position of the body, and the mind's perceived location of the body.\n\n== Clinical significance ==\n\nDamage to the angular gyrus manifests as Gerstmann syndrome.\n\nDamage may impair one or more of the below functions.\n\n-Dysgraphia/agraphia: deficiency in the ability to write\n-Dyscalculia/acalculia: difficulty in learning or comprehending mathematics\n-Finger agnosia: inability to distinguish the fingers on the hand\n-Left-right disorientation\n\nhttps://en.wikipedia.org/wiki/Angular_gyrus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

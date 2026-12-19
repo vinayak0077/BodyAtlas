@@ -1,0 +1,32 @@
+{
+ "id": "bv_sigmoid_sinus_r",
+ "name": "Sigmoid sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_sigmoid_sinus_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Sigmoid sinus",
+ "description": "SIGMOID SINUS\n\nThe sigmoid sinuses (sigma- or s-shaped hollow curve), also known as the pars sigmoid, are venous sinuses within the skull that receive blood from posterior dural venous sinus veins.",
+ "wiki_text": "== Structure ==\n\nThe sigmoid sinus is a dural venous sinus situated within the dura mater.\n\nThe sigmoid sinus receives blood from the transverse sinuses, which track the posterior wall of the cranial cavity, travels inferiorly along the parietal bone, temporal bone and occipital bone, and converges with the inferior petrosal sinuses to form the internal jugular vein. : 795–6 Each sigmoid sinus begins beneath the temporal bone and follows a tortuous course to the jugular foramen, at which point the sinus becomes continuous with the internal jugular vein.\n\n== Function ==\n\nThe sigmoid sinus receives blood from the transverse sinuses, which receive blood from the posterior aspect of the skull.\n\nAlong its course, the sigmoid sinus also receives blood from the cerebral veins, cerebellar veins, diploic veins, and emissary veins. : 795\n\nhttps://en.wikipedia.org/wiki/Sigmoid_sinus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,55 @@
+{
+  "id": "oblique_head_of_adductor_hallucis_r",
+  "name": "Oblique head of adductor hallucis",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "oblique_head_of_adductor_hallucis_r",
+  "group": "Adductor hallucis",
+  "hierarchy": [
+    "Adductor hallucis",
+    "Muscles of foot",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "Oblique head of adductor hallucis",
+  "description": "The oblique head is a large, thick, fleshy mass, crossing the foot obliquely and occupying the hollow space under the first, second, third and fourth metatarsal bones.\n\nIt arises from the bases of the second, third, and fourth metatarsal bones, and from the sheath of the tendon of the Peroneus longus, and is inserted, together with the lateral portion of the Flexor hallucis brevis, into the lateral side of the base of the first phalanx of the great toe.",
+  "wiki_text": "",
+  "origin": [
+    "Cuboid bone",
+    "Fourth metatarsal bone"
+  ],
+  "insertion": [
+    "Sesamoid bones of foot"
+  ],
+  "origin_markers": [
+    "oblique_head_of_adductor_hallucis__origin1_r",
+    "oblique_head_of_adductor_hallucis__origin_r"
+  ],
+  "insertion_markers": [
+    "oblique_head_of_adductor_hallucis__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "cuboid_bone_r",
+    "fourth_metatarsal_bone_r",
+    "sesamoid_bones_of_foot_r",
+    "transverse_head_of_adductor_hallucis_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

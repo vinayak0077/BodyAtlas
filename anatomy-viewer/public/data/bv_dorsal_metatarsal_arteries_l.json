@@ -1,0 +1,32 @@
+{
+ "id": "bv_dorsal_metatarsal_arteries_l",
+ "name": "Dorsal metatarsal arteries",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_dorsal_metatarsal_arteries_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal metatarsal arteries",
+ "description": "DORSAL METATARSAL ARTERIES\n\nThe arcuate artery of the foot gives off the second, third, and fourth dorsal metatarsal arteries, which run forward upon the corresponding Interossei dorsales; in the clefts between the toes, each divides into two dorsal digital branches for the adjoining toes.\nAt the proximal parts of the interosseous spaces these vessels receive the posterior perforating branches from the plantar arch, and at the distal parts of the spaces they are joined by the anterior perforating branches, from the plantar metatarsal arteries.\nThe fourth dorsal metatarsal artery gives off a branch which supplies the lateral side of the fifth toe.\nThe first dorsal metatarsal artery runs forward on the first Interosseous dorsalis.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_metatarsal_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

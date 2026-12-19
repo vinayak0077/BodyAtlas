@@ -1,0 +1,32 @@
+{
+ "id": "bv_coronary_sinus",
+ "name": "Coronary sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_coronary_sinus",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Coronary sinus",
+ "description": "CORONARY SINUS\n\nThe coronary sinus is a collection of veins joined together to form a large vessel that collects blood from the heart muscle (myocardium).",
+ "wiki_text": "It delivers less-oxygenated blood to the right atrium, as do the superior and inferior venae cavae.\n\nIt is present in all mammals, including humans.\nThe name comes from the Latin corona, meaning crown, since this vessel forms a partial circle around the heart.\n\nThe coronary sinus drains into the right atrium, at the coronary sinus orifice, an opening between the inferior vena cava and the right atrioventricular orifice or tricuspid valve.\n\nIt returns blood from the heart muscle, and is protected by a semicircular fold of the lining membrane of the auricle, the valve of coronary sinus (or valve of Thebesius).\n\nThe sinus, before entering the atrium, is considerably dilated - nearly to the size of the end of the little finger.\n\nIts wall is partly muscular, and at its junction with the great cardiac vein is somewhat constricted and furnished with a valve, known as the valve of Vieussens consisting of two unequal segments.\n\n== Structure ==\n\nThe coronary sinus starts at the junction of the great cardiac vein and the oblique vein of the left atrium.\n\nThe end of the great cardiac vein and the coronary sinus is marked by the Vieussens valve.The coronary sinus runs transversely in the left atrioventricular groove on the posterior side of the heart.\n\nIt is the distal portion of the great cardiac vein feeding into the right atrium.\nThe valve of the coronary sinus is on the posterior, inferior surface of the heart, medial to the inferior vena cava opening, just superior to the septal leaflet of the tricuspid valve.\n\nThe coronary sinus valve is also known as the Thebesian valve.\n\nTributaries :\nGreat cardiac vein;\nMiddle cardiac vein;\nSmall cardiac vein;\nPosterior vein of left ventricle;\nOblique vein of left atrium\n\n== Function ==\n\nThe coronary sinus receives blood mainly from the small, middle, great and oblique cardiac veins.\n\nIt also receives blood from the left marginal vein and the left posterior ventricular vein.\n\nIt drains into the right atrium.\nThe anterior cardiac veins do not drain into the coronary sinus but drain directly into the right atrium.\n\nSome small veins known as Thebesian veins drain directly into any of the four chambers of the heart.\n\n== Clinical significance ==\n\nElectrodes can be inserted into and through the coronary sinus to study the electrophysiology of the heart.\n\nThis includes for a coronary sinus electrogram.\n\nhttps://en.wikipedia.org/wiki/Coronary_sinus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

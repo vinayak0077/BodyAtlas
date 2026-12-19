@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_gastro_omental_vein",
+ "name": "Right gastro-omental vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_gastro_omental_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right gastro-omental vein",
+ "description": "RIGHT GASTRO-OMENTAL VEIN\n\nThe right gastro-omental vein is a blood vessel that drains blood from the greater curvature and left part of the body of the stomach into the superior mesenteric vein.",
+ "wiki_text": "It runs from left to right along the greater curvature of the stomach between the two layers of the greater omentum, along with the right gastroepiploic artery.\n\nAs a tributary of the superior mesenteric vein, it is a part of the hepatic portal system.\n\nhttps://en.wikipedia.org/wiki/Right_gastroepiploic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

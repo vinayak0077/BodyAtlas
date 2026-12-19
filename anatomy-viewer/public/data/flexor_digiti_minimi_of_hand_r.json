@@ -1,0 +1,51 @@
+{
+  "id": "flexor_digiti_minimi_of_hand_r",
+  "name": "Flexor digiti minimi of hand",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "flexor_digiti_minimi_of_hand_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of hand",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Flexor digiti minimi of hand",
+  "description": "The flexor digiti minimi brevis is a hypothenar muscle in the hand that flexes the little finger (digit V) at the metacarpophalangeal joint.\n\nIt lies lateral to the abductor digiti minimi when the hand is in anatomical position.",
+  "wiki_text": "== Structure ==\n\nThe flexor digiti minimi brevis arises from the hamulus of the hamate bone and the palmar surface of the flexor retinaculum of the hand.\n\nIt is inserted into the medial side of the base of the proximal phalanx of digit V.\n\nIt is separated from the abductor digiti minimi, at its origin, by the deep branches of the ulnar artery and the ulnar nerve.\n\nThe flexor digiti minimi brevis is sometimes not present; in these cases, the abductor digiti minimi is usually larger than normal.\n\nThe flexor digiti minimi brevis is one of three muscles in the hypothenar muscle group.\n\nThese three muscles form the fleshy mass at the base of the little finger, and are solely concerned with the movement of digit V.\n\nThe other two muscles that make up the hypothenar muscle group are the abductor digiti minimi and the opponens digiti minimi.\n\nIn anatomical position from medial to lateral is the abductor digiti minimi, flexor digiti minimi brevis, and opponens digiti minimi.\n\n== Innervation ==\n\nThe flexor digiti minimi brevis, like other hypothenar muscles, is innervated by the deep branch of the ulnar nerve.\n\nThe ulnar nerve arises from the spinal nerve levels C8-T1.\n\nThe spinal roots of C8 and T1 then merge to form the lower trunk, anterior division, medial cord, and finally produce the ulnar nerve.\n\nThe ulnar nerve has a superficial and deep branch, but it is the deep branch that innervates the flexor digiti minimi brevis.\n\n== Actions ==\n\nThe flexor digiti minimi brevis flexes the little finger at the metacarpophalangeal joint.\n\n== Etymology ==\n\nThe name of this muscle is Latin for the 'short flexor of the little finger'.\n\nNote that brevis is usually included to differentiate it from a longus muscle of the same name.\n\nThe flexor digiti minimi longus, however, is not found in the typical human, but instead is a rare anatomical variation.\n\nhttps://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_(hand)",
+  "origin": [
+    "Hamate bone"
+  ],
+  "insertion": [
+    "Proximal phalanx of fifth finger of hand"
+  ],
+  "origin_markers": [
+    "flexor_digiti_minimi_of_hand__origin_r"
+  ],
+  "insertion_markers": [
+    "flexor_digiti_minimi_of_hand__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hamate_bone_r",
+    "proximal_phalanx_of_fifth_finger_of_hand_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nuchal_ligament",
+ "name": "Nuchal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "nuchal_ligament",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Nuchal ligament",
+ "description": "NUCHAL LIGAMENT\n\nThe nuchal ligament is a ligament at the back of the neck that is continuous with the supraspinous ligament.",
+ "wiki_text": "== Structure ==\n\nThe nuchal ligament extends from the external occipital protuberance on the skull and median nuchal line to the spinous process of the seventh cervical vertebra in the lower part of the neck.\n\nFrom the anterior border of the nuchal ligament, a fibrous lamina is given off.\n\nThis is attached to the posterior tubercle of the atlas, and to the spinous processes of the cervical vertebrae, and forms a septum between the muscles on either side of the neck.\n\nThe trapezius and splenius capitis muscle attach to the nuchal ligament.\n\n== Function ==\n\nIt is a tendon-like structure that has developed independently in humans and other animals well adapted for running.\n\nIn some four-legged animals, particularly ungulates, the nuchal ligament serves to sustain the weight of the head.\n\n== Clinical significance ==\n\nIn Chiari malformation treatment, decompression and duraplasty with a harvested nuchal ligament showed similar outcomes to pericranial and artificial grafts.\n\n== Other animals ==\n\nIn sheep and cattle it is known as the paxwax.\n\nIt relieves the animal of the weight of its head.\n\nDried paxwax is commonly packaged and sold as a dog treat.In most other mammals, including the great apes, the nuchal ligament is absent or present only as a thin fascia.\n\nAs it is required for running, not all animals have one.\n\nAll dogs (and all living Canidae - wolves, foxes, and wild dogs) possess a similar ligament connecting the spinous process of their first thoracic (or chest) vertebrae to the back of the axis bone (second cervical or neck bone), which supports the weight of the head without active muscle exertion, thus saving energy.\n\nThis ligament is analogous in function (but different in exact structural detail) to the nuchal ligament found in ungulates.\n\nThis ligament allows dogs to carry their heads while running long distances, such as while following scent trails with their nose to the ground, without expending much energy.\n\nIn horses, the parasite Culicoides can spread onchocerca cervicalis by living in the nuchal ligament, causing dermatitis.\n\nhttps://en.wikipedia.org/wiki/Nuchal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

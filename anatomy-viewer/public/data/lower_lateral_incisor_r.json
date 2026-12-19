@@ -1,0 +1,39 @@
+{
+  "id": "lower_lateral_incisor_r",
+  "name": "Lower lateral incisor",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "lower_lateral_incisor_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior teeth",
+    "Teeth",
+    "Skeletal system"
+  ],
+  "text_from": "Lower lateral incisor",
+  "description": "INCISOR\n\nIncisors (from Latin incidere, \"to cut\") are the front teeth present in most mammals.",
+  "wiki_text": "They are located in the premaxilla above and on the mandible below.\n\nHumans have a total of eight (two on each side, top and bottom).\n\nOpossums have 18, whereas armadillos have none.\n\n== Structure ==\n\nAdult humans normally have eight incisors, two of each type.\n\nThe types of incisor are:\n\nmaxillary central incisor (upper jaw, closest to the center of the lips)\n\nmaxillary lateral incisor (upper jaw, beside the maxillary central incisor)\n\nmandibular central incisor (lower jaw, closest to the center of the lips)\n\nmandibular lateral incisor (lower jaw, beside the mandibular central incisor)Children with a full set of deciduous teeth (primary teeth) also have eight incisors, named the same way as in permanent teeth.\n\nYoung children may have from zero to eight incisors depending on the stage of their tooth eruption and tooth development.\n\nTypically, the mandibular central incisors erupt first, followed by the maxillary central incisors, the mandibular lateral incisors and finally the maxillary laterals.\n\nThe rest of the primary dentition erupts after the incisors.Apart from the first molars, the incisors are also the first permanent teeth to erupt, following the same order as the primary teeth, among themselves.\n\n=== Other animals ===\n\nAmong other animals, the number varies from species to species.\n\nOpossums have 18, whereas armadillos have none.\n\nCats, dogs, foxes, pigs, and horses have twelve.\n\nRodents have four.\n\nRabbits and hares (lagomorphs) were once considered rodents, but are distinguished by having six—one small pair, called \"peg teeth\", is located directly behind the most anterior pair.\n\nIncisors are used to bite off tough foods, such as red meat.\n\nCattle (cows, bulls, etc.) have none on top but a total of six on the bottom.\n\n== Function ==\n\nIn cats, the incisors are small; biting off meat is done with the canines and the carnassials.\n\nIn elephants, the upper incisors are modified into curved tusks (unlike with Narwhals, where it is a canine that develops into a straight and twisted tusk).\n\nThe incisors of rodents grow throughout life and are worn by gnawing.\n\nIn humans, the incisors serve to cut off pieces of food, as well as in the grip of other food items.\n\nhttps://en.wikipedia.org/wiki/Incisor",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

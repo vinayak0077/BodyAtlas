@@ -1,0 +1,32 @@
+{
+ "id": "medial_meniscus_r",
+ "name": "Medial meniscus",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "medial_meniscus_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Medial meniscus",
+ "description": "MEDIAL MENISCUS\n\nThe medial meniscus is a fibrocartilage semicircular band that spans the knee joint medially, located between the medial condyle of the femur and the medial condyle of the tibia.",
+ "wiki_text": "It is also referred to as the internal semilunar fibrocartilage.\n\nThe medial meniscus has more of a crescent shape while the lateral meniscus is more circular.\n\nThe anterior aspects of both menisci are connected by the transverse ligament.\n\nIt is a common site of injury, especially if the knee is twisted.\n\n== Structure ==\n\nThe meniscus attaches to the tibia via coronary ligaments.\nIts anterior end, thin and pointed, is attached to the anterior intercondyloid fossa of the tibia, in front of the anterior cruciate ligament;\nIts posterior end is fixed to the posterior intercondyloid fossa of the tibia, between the attachments of the lateral meniscus and the posterior cruciate ligament.\nIt is fused with the tibial collateral ligament which makes it far less mobile than the lateral meniscus.\n\nThe points of attachment are relatively widely separated and, because the meniscus is wider posteriorly than anteriorly, the anterior crus is considerably thinner than the posterior crus.\n\nThe greatest displacement of the meniscus is caused by external rotation, while internal rotation relaxes it.During rotational movements of the tibia (with the knee flexed 90 degrees), the medial meniscus remains relatively fixed while the lateral part of the lateral meniscus is displaced across the tibial condyle below.\n\n== Function ==\n\nThe medial meniscus separates the tibia and femur to decrease the contact area between the bones, and serves as a shock absorber reducing the peak contact force experienced.\n\nIt also reduces friction between the two bones to allow smooth movement in the knee and distribute load during movement.\n\n== Clinical significance ==\n\n=== Injury ===\n\nAcute injury to the medial meniscus frequently accompanies an injury to the ACL (anterior cruciate ligament) or MCL (medial collateral ligament).\n\nA person occasionally injures the medial meniscus without harming the ligaments.\n\nHealing of the medial meniscus is generally not possible unless the patient is very young, usually <15 years old.\n\nDamage to the outer third of the meniscus has the best healing potential because of the blood supply, but the inner two thirds of the medial meniscus has a limited blood supply and thus limited healing ability.\n\nLarge tears to the meniscus may require surgical repair or removal.\n\nIn terms of a meniscus tear, the doctor can categorize the injury in a plethora of ways.\n\nFor example, a tear on the outer edge of the meniscus has great chance of healing.\n\nDoctors call this site the “red zone” because this outer portion of the meniscus is highly vascularized; therefore, it receives the amount of nutrients and support needed for a successful recovery.\n\nConversely, the inner two-thirds of the meniscus are called the “white zone.” This portion of the meniscus is not highly vascularized; it receives its nourishment from only the synovial fluid via diffusion.\n\nConsidering these facts, doctors consider different treatments to different kinds of tears:If the meniscus has to be removed (menisectomy) because of injury (either because it cannot heal or because the damage is too severe), the patient has an increased risk of developing osteoarthritis in the knee later in life.\n\nIf the meniscus is removed and there is no arthritis, there are now meniscus transplant options if the patient is young and has normal alignment.More chronic injury occurs with osteoarthritis, made worse by obesity and high-impact activity.\n\nThe medial meniscus and the medial compartment are more commonly affected than the lateral compartment.\n\n=== Books ===\n\nPlatzer, Werner (2004).\n\nColor Atlas of Human Anatomy, Vol. 1: Locomotor System (5th ed.).\n\nThieme.\n\nISBN 3-13-533305-1.\nThieme Atlas of Anatomy: General Anatomy and Musculoskeletal System.\n\nThieme. 2006.\n\nISBN 1-58890-419-9.\nBlahd and Freddie (2010). \"Meniscus Repair\".\n\nHealthwise Staff.\nBrindle, T; Nyland, J; Johnson, D.\n\nL. (2001). \"The meniscus: Review of basic principles with application to surgery and rehabilitation\".\n\nJournal of Athletic Training. 36 (2): 160–9.\n\nPMC 155528.\n\nPMID 16558666.\n\nhttps://en.wikipedia.org/wiki/Medial_meniscus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

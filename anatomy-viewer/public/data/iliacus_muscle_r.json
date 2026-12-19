@@ -1,0 +1,51 @@
+{
+  "id": "iliacus_muscle_r",
+  "name": "Iliacus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "iliacus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Iliopsoas muscle",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Iliacus muscle",
+  "description": "The iliacus is a flat, triangular muscle which fills the iliac fossa.\n\nIt forms the lateral portion of iliopsoas, providing flexion of the thigh and lower limb at the acetabulofemoral joint.",
+  "wiki_text": "== Structure ==\n\nThe iliacus arises from the iliac fossa on the interior side of the hip bone, and also from the region of the anterior inferior iliac spine (AIIS).\n\nIt joins the psoas major to form the Iliopsoas.\n\nIt proceeds across the iliopubic eminence through the muscular lacuna to its insertion on the lesser trochanter of the femur.\n\nIts fibers are often inserted in front of those of the psoas major and extend distally over the lesser trochanter.\n\n=== Nerve supply ===\n\nThe iliopsoas is innervated by the femoral nerve and direct branches from the lumbar plexus.\n\n== Function ==\n\nIn open-chain exercises, as part of the iliopsoas, the iliacus is important for lifting (flexing) the femur forward (e.g. front scale).\n\nIn closed-chain exercises, the iliopsoas bends the trunk forward and can lift the trunk from a lying posture (e.g. sit-ups, back scale) because the psoas major crosses several vertebral joints and the sacroiliac joint.\n\nFrom its origin in the lesser pelvis the iliacus acts exclusively on the hip joint.\n\nhttps://en.wikipedia.org/wiki/Iliacus_muscle",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Femur"
+  ],
+  "origin_markers": [
+    "iliacus_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "iliopsoas_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r",
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_medial_brachial_cutaneous_nerve_r",
+ "name": "Medial brachial cutaneous nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_medial_brachial_cutaneous_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Medial brachial cutaneous nerve",
+ "description": "MEDIAL BRACHIAL CUTANEOUS NERVE\n\nThe medial brachial cutaneous nerve (lesser internal cutaneous nerve; medial cutaneous nerve of arm) is distributed to the skin on the medial brachial side of the arm.",
+ "wiki_text": "== Anatomy ==\n\nIt is the smallest branch of the brachial plexus, and arising from the medial cord receives its fibers from the eighth cervical and first thoracic nerves.\n\nIt passes through the axilla, at first lying behind, and then medial to the axillary vein, and communicates with the intercostobrachial nerve.\n\nIt descends along the medial side of the brachial artery to the middle of the arm, where it pierces the deep fascia, and is distributed to the skin of the back of the lower third of the arm, extending as far as the elbow, where some filaments are lost in the skin in front of the medial epicondyle, and others over the olecranon.\n\nIt communicates with the ulnar branch of the medial antebrachial cutaneous nerve.\n\n== Eponym ==\n\nThe term nerve of Wrisberg (after Heinrich August Wrisberg) has been used to describe this nerve.\n\nHowever, the term \"nerve of Wrisberg\" can also refer to the nervus intermedius branch of the facial nerve.\n\nhttps://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_arm",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

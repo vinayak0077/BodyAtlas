@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_spinal_artery_r",
+ "name": "Anterior spinal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_spinal_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior spinal artery",
+ "description": "ANTERIOR SPINAL ARTERY\n\nIn human anatomy, the anterior spinal artery is the artery that supplies the anterior portion of the spinal cord.",
+ "wiki_text": "It arises from branches of the vertebral arteries and courses along the anterior aspect of the spinal cord.\n\nIt is reinforced by several contributory arteries, especially the artery of Adamkiewicz.\n\n== Path ==\n\nThe anterior spinal artery arises bilaterally as two small branches near the termination of the vertebral arteries.\n\nOne of these vessels is usually larger than the other, but occasionally they are about equal in size.\n\nDescending in front of the medulla oblongata, they unite at the level of the foramen magnum.\n\nThe single trunk descends in the front of the medulla spinalis, extending to the lowest part of the medulla spinalis.\n\nIt is continued as a slender twig on the filum terminale.\nOn its course the artery takes several small branches (i.e. anterior segmental medullary arteries), which enter the vertebral canal through the intervertebral foramina.\n\nThese branches are derived from the vertebral artery, the ascending cervical artery, a branch of the inferior thyroid artery in the neck, the intercostal arteries in the thorax, and from the lumbar artery, iliolumbar artery and lateral sacral arteries in the abdomen and pelvis.\nThe vessel is placed in the pia mater along the anterior median fissure.\n\nIt supplies that membrane, and the substance of the medulla spinalis, also sending off branches at its lower part to be distributed to the cauda equina.\n\n== Disorders ==\n\nDisruption of the anterior spinal artery leads to bilateral disruption of the corticospinal tract, causing motor deficits, and bilateral disruption of the spinothalamic tract, causing sensory deficits in the form of pain/temperature sense loss.\n\nIt is called anterior spinal artery syndrome.\n\nThis occurs when the disruption of the anterior spinal artery is at the level of the spinal cord.\n\nContrast this with medial medullary syndrome, when the anterior spinal artery is occluded at the level of the medulla oblongata.\n\nhttps://en.wikipedia.org/wiki/Anterior_spinal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

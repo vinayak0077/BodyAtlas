@@ -1,0 +1,40 @@
+{
+  "id": "corrugator_supercilii_r",
+  "name": "Corrugator supercilii",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "corrugator_supercilii_r",
+  "group": null,
+  "hierarchy": [
+    "Facial muscles",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Corrugator supercilii",
+  "description": "CORRUGATOR SUPERCILII (MUSCLE)\n\nThe corrugator supercilii muscle is a small, narrow, pyramidal muscle close to the eye.",
+  "wiki_text": "It arises from the medial end of the superciliary arch, and inserts into the deep surface of the skin of the eyebrow.\n\nIt draws the eyebrow downward and medially, producing the vertical wrinkles of the forehead.\n\n== Structure ==\n\nThe corrugator supercilii muscle is located at the medial end of the eyebrow, beneath the frontalis muscle and just above the orbicularis oculi muscle.\n\nIt arises from the medial end of the superciliary arch.\n\nIts fibers pass upward and laterally, between the palpebral and orbital portions of the orbicularis oculi muscle.\n\nIt inserts into the deep surface of the skin of the eyebrow, above the middle of the orbital arch.\n\n=== Relations ===\n\nThe supratrochlear nerve passes by the corrugator supercilii muscle between it and the frontalis muscle.\n\n== Function ==\n\nThe corrugator supercilii muscle draws the eyebrow downward and medially, producing the vertical wrinkles of the forehead.\n\nIt is the \"frowning\" muscle, and may be regarded as the principal muscle in the expression of suffering.\n\nIt also contracts to prevent high sun glare, pulling the eyebrows toward the bridge of the nose, making a roof over the area above the middle corner of the eye and typical forehead furrows.\n\n== Clinical significance ==\n\nThe muscle is sometimes surgically severed or paralysed with botulinum toxin as a preventive treatment for some types of migraine or for aesthetic reasons.\n\n== Etymology ==\n\nThe name corrugator supercilii comes from Latin, and means wrinkler of the eyebrows.\n\nhttps://en.wikipedia.org/wiki/Corrugator_supercilii_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

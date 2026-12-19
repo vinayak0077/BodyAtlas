@@ -1,0 +1,32 @@
+{
+ "id": "bv_hepatic_portal_vein",
+ "name": "Hepatic portal vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_hepatic_portal_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Hepatic portal vein",
+ "description": "HEPATIC PORTAL VEIN\n\nThe portal vein or hepatic portal vein (HPV) is a blood vessel that carries blood from the gastrointestinal tract, gallbladder, pancreas and spleen to the liver.",
+ "wiki_text": "This blood contains nutrients and toxins extracted from digested contents.\n\nApproximately 75% of total liver blood flow is through the portal vein, with the remainder coming from the hepatic artery proper.\n\nThe blood leaves the liver to the heart in the hepatic veins.\n\nThe portal vein is not a true vein, because it conducts blood to capillary beds in the liver and not directly to the heart.\n\nIt is a major component of the hepatic portal system, one of only two portal venous systems in the body – with the hypophyseal portal system being the other.\n\nThe portal vein is usually formed by the confluence of the superior mesenteric, splenic veins, inferior mesenteric, left, right gastric veins and the pancreatic vein.\n\nConditions involving the portal vein cause considerable illness and death.\n\nAn important example of such a condition is elevated blood pressure in the portal vein.\n\nThis condition, called portal hypertension, is a major complication of cirrhosis.\n\nIn abdominal obesity fats, inflammatory cytokines and other toxic substances are transported by the portal vein from visceral fat into the liver, leading to hepatic insulin resistance and non-alcoholic fatty liver disease.\n\n== Structure ==\n\nMeasuring approximately 8 cm (3 inches) long in adults, the portal vein is located in the right upper quadrant of the abdomen, originating behind the neck of the pancreas.\n\nIn most individuals, the portal vein is formed by the union of the superior mesenteric vein and the splenic vein.\n\nFor this reason, the portal vein is occasionally called the splenic-mesenteric confluence.\n\nOccasionally, the portal vein also directly communicates with the inferior mesenteric vein, although this is highly variable.\n\nOther tributaries of the portal vein include the cystic and the left and right gastric veins. and also pararumbilical vein and prepyloric vein.\n\nImmediately before reaching the liver, the portal vein divides into right and left.\n\nIt ramifies further, forming smaller venous branches and ultimately portal venules.\n\nEach portal venule courses alongside a hepatic arteriole and the two vessels form the vascular components of the portal triad.\n\nThese vessels ultimately empty into the hepatic sinusoids to supply blood to the liver.\n\n=== Portacaval anastomoses ===\n\nThe portal venous system has several anastomoses with the systemic venous system.\n\nIn cases of portal hypertension these anastomoses may become engorged, dilated, or varicosed and subsequently rupture.\n\n=== Accessory hepatic portal veins ===\n\nAccessory hepatic portal veins are those veins that drain directly into the liver without joining the hepatic portal vein.\n\nThese include the paraumbilical veins as well as veins of the lesser omentum, falciform ligament, and those draining the gallbladder wall.\n\n== Function ==\n\nThe portal vein and hepatic arteries form the liver's dual blood supply.\n\nApproximately 75% of hepatic blood flow is derived from the portal vein, while the remainder is from the hepatic arteries.Unlike most veins, the portal vein does not drain into the heart.\n\nRather, it is part of a portal venous system that delivers venous blood into another capillary system, the hepatic sinusoids of the liver.\n\nIn carrying venous blood from the gastrointestinal tract to the liver, the portal vein accomplishes two tasks:\n\nit supplies the liver with metabolic substrates and it ensures that substances ingested are first processed by the liver before reaching the systemic circulation.\n\nThis accomplishes two things.\n\nFirst, possible toxins that may be ingested can be detoxified by the hepatocytes before they are released into the systemic circulation.\n\nSecond, the liver is the first organ to absorb nutrients just taken in by the intestines.\n\nAfter draining into the liver sinusoids, blood from the liver is drained by the hepatic vein.\n\n== Clinical significance ==\n\n=== Portal hypertension ===\n\nIncreased blood pressure in the portal vein, called portal hypertension, is a major complication of liver disease, most commonly cirrhosis.\n\nA dilated portal vein (diameter of greater than 13 or 15 mm) is a sign of portal hypertension, with a sensitivity estimated at 12.5% or 40%.\n\nOn Doppler ultrasonography, the main portal vein (MPV) peak systolic velocity normally ranges between 20 cm/s and 40 cm/s.\n\nA slow velocity of <16 cm/s in addition to dilatation in the MPV are diagnostic of portal hypertension.\n\nClinical signs of portal hypertension include those of chronic liver disease: ascites, esophageal varices, spider nevi, caput medusae, and palmar erythema.\n\n=== Pulsatility ===\n\nPortal vein pulsatility can be measured by Doppler ultrasonography.\n\nAn increased pulsatility may be caused by cirrhosis, as well as increased right atrial pressure (which in turn may be caused by right heart failure or tricuspid regurgitation).\n\nPortal vein pulsatility can be quantified by pulsatility indices (PI), where an index above a certain cutoff indicates pathology:\n\n=== Infection ===\n\nPylephlebitis is infection of the portal vein, usually arising from an infectious intra-abdominal process such as diverticulitis.\n\n=== Portal venous gas ===\n\nHepatic portal venous gas is a rare finding on radiological exams.\n\nGas is shown to enter the portal venous system.\n\nIt is most commonly caused by intestinal ischemia but has also been associated with colon cancer.\n\nhttps://en.wikipedia.org/wiki/Portal_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

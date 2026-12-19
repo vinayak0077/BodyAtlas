@@ -1,0 +1,58 @@
+{
+  "id": "external_abdominal_oblique_muscle_r",
+  "name": "External abdominal oblique muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "external_abdominal_oblique_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of abdomen",
+    "Abdominal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "External abdominal oblique muscle",
+  "description": "The abdominal external oblique muscle (also external oblique muscle, or exterior oblique) is the largest and outermost of the three flat abdominal muscles of the lateral anterior abdomen.\n\n== Structure ==",
+  "wiki_text": "The external oblique is situated on the lateral and anterior parts of the abdomen.\n\nIt is broad, thin, and irregularly quadrilateral, its muscular portion occupying the side, its aponeurosis the anterior wall of the abdomen.\n\nIn most humans (especially females), the oblique is not visible, due to subcutaneous fat deposits and the small size of the muscle.\n\nIt arises from eight fleshy digitations, each from the external surfaces and inferior borders of the fifth to twelfth ribs (lower eight ribs).\n\nThese digitations are arranged in an oblique line which runs inferiorly and anteriorly, with the upper digitations being attached close to the cartilages of the corresponding ribs, the lowest to the apex of the cartilage of the last rib, the intermediate ones to the ribs at some distance from their cartilages.\n\nThe five superior serrations increase in size from above downward, and are received between corresponding processes of the serratus anterior muscle; the three lower ones diminish in size from above downward and receive between them corresponding processes from the latissimus dorsi.\n\nFrom these attachments the fleshy fibers proceed in various directions.\n\nIts posterior fibers from the ribs to the iliac crest form a free posterior border.\n\nThose from the lowest ribs pass nearly vertically downward, and are inserted into the anterior half of the outer lip of the iliac crest; the middle and upper fibers, directed downward (inferiorly) and forward (anteriorly), become aponeurotic at approximately the midclavicular line and form the anterior layer of the rectus sheath.\n\nThis aponeurosis formed from fibres from either side of the external oblique decussates at the linea alba.\n\nThe aponeurosis of the external oblique muscle forms the inguinal ligament.\n\nThe muscle also contributes to the inguinal canal.\n\nThe internal oblique muscle is just deep to the external oblique muscle.\n\n=== Nerve supply ===\n\nThe external oblique muscle is supplied by ventral branches of the lower six thoracoabdominal nerves and the subcostal nerve on each side.\n\n=== Blood supply ===\n\nThe cranial portion of the muscle is supplied by the lower intercostal arteries, whereas the caudal portion is supplied by a branches of either the deep circumflex iliac artery or the iliolumbar artery.\n\n== Function ==\n\nThe external oblique functions to pull the chest downwards and compress the abdominal cavity, which increases the intra-abdominal pressure as in a valsalva maneuver.\n\nIt also performs ipsilateral (same side) side-bending and contralateral (opposite side) rotation.\n\nSo the right external oblique would side bend to the right and rotate to the left.\n\nThe internal oblique muscle functions similarly except it rotates ipsilaterally.\n\n== Society and culture ==\n\n=== Oblique strain ===\n\nThe oblique strain is a common baseball injury, particularly in pitchers.\n\nIn both batters and pitchers it can affect the contralateral (leading) side external oblique, or the trailing internal oblique.\n\n=== Training ===\n\nCrunch (exercise)\n\nSide plank\n\nSit-up (exercise)\n\nhttps://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle",
+  "origin": [
+    "Eighth rib",
+    "Fifth rib",
+    "Hip bone",
+    "Seventh rib",
+    "Sixth rib"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "external_abdominal_oblique_muscle__origin5_r",
+    "external_abdominal_oblique_muscle__origin1_r",
+    "external_abdominal_oblique_muscle__origin_r",
+    "external_abdominal_oblique_muscle__origin2_r",
+    "external_abdominal_oblique_muscle__origin3_r",
+    "external_abdominal_oblique_muscle__origin4_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "eighth_rib_r",
+    "fifth_rib_r",
+    "hip_bone_r",
+    "seventh_rib_r",
+    "sixth_rib_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

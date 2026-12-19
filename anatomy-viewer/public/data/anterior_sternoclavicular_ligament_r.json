@@ -1,0 +1,32 @@
+{
+ "id": "anterior_sternoclavicular_ligament_r",
+ "name": "Anterior sternoclavicular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "anterior_sternoclavicular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior sternoclavicular ligament",
+ "description": "ANTERIOR STERNOCLAVICULAR LIGAMENT\n\nThe anterior sternoclavicular ligament is a broad band of fibers, covering the anterior (front) surface of the joint between the sternum and clavicle (sternoclavicular articulation).",
+ "wiki_text": "It is attached above to the upper and front part of the sternal end of the clavicle, and, passing obliquely downward and medialward, is attached below to the front of the upper part of the manubrium on the sternum.\n\nThis ligament is covered by the sternal portion of the sternocleidomastoideus and the integument; behind, it is in relation with the capsule, the articular disk, and the two synovial membranes.\n\nhttps://en.wikipedia.org/wiki/Anterior_sternoclavicular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

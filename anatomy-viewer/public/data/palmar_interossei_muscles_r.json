@@ -1,0 +1,40 @@
+{
+  "id": "palmar_interossei_muscles_r",
+  "name": "Palmar interossei muscles",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "palmar_interossei_muscles_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of hand",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Palmar interossei muscles",
+  "description": "In human anatomy, the palmar or volar interossei (interossei volares in older literature) are three small, unipennate muscles in the hand that lie between the metacarpal bones and are attached to the index, ring, and little fingers.\n\nThey are smaller than the dorsal interossei of the hand.",
+  "wiki_text": "== Structure ==\n\nAll palmar interossei originate along the shaft of the metacarpal bone of the digit on which they act.\n\nThey are inserted into the base of the proximal phalanx and the extensor expansion of the extensor digitorum of the same digit.\n\n=== Pollical palmar interosseous ===\n\nThe first palmar interosseous is located at the thumb's medial side.\n\nPassing between the first dorsal interosseous and the oblique head of adductor pollicis, it is inserted on the base of the thumb's proximal phalanx together with adductor pollicis.\n\nThe \"pollical\" palmar interosseous muscle (PPIM), is present in more than 80% of individuals and was first described by Henle 1858.\n\nIts presence has been verified by numerous anatomists since, but others have either failed to mention it or considered it part of either adductor pollicis or flexor pollicis brevis.\n\nHowever, the deep head of the flexor pollicis brevis originates on the thumb's ulnar sesamoid bone and the oblique portion of the adductor pollicis on several carpal bones, as well as the bases of the second and third metacarpal bones and not on the first metacarpal.\n\n=== Central palmar interossei ===\n\nThe other three palmar interossei originate on the side of the metacarpal facing the hand's midline (ray of long finger); the second is attached to the medial side of the index finger; the third to the lateral side of the ring finger; and the fourth to the lateral side of the little finger.\n\nThe tendons of these three muscles pass posterior to the deep transverse ligament before being inserted onto the extensor expansion.\n\n=== Innervation ===\n\nAll of the interosseous muscles of the hand are innervated by the deep branch of the ulnar nerve.\n\n=== Blood supply ===\n\nThe palmar interossei are supplied by the palmar metacarpal artery of the deep palmar arch.\n\n== Function ==\n\nThe palmar interosseous muscles adduct the fingers towards the middle finger.\n\nThis is in contrast to the dorsal interossei, which abduct the fingers away from the middle finger.\n\nIn addition (like dorsal interossei) they flex the finger at the metacarpo-phalangeal joint and extend the finger at the interphalangeal joint and thus assist the lumbricals.\n\nThe palmar interossei, together with the dorsal interossei and the lumbricals, are active components of the finger's extensor mechanism.\n\nFibers from some of the interossei contribute directly to the extensor hoods that wrap around the proximal phalanges, while other fibers may contribute to the central tendon and lateral bands of the mechanism.\n\nAll three intrinsic groups of muscles pass palmar to the axis of the metacarpophalangeal joints, and therefore contribute to flexion there.\n\nExtension at the interphalangeal joints cannot be produced by the extensor digitorum alone, but active contraction of one of the three aforementioned intrinsic groups will because of their direct contribution to the extensor mechanism.\n\n== Other animals ==\n\nThe pollical palmar interosseous muscle (PPIM) is absent in non-human primates, and is probably an autapomorphic muscle unique to the human thumb (together with flexor pollicis longus) which probably evolved from the oblique portion of adductor pollicis.\n\nIn African apes, adductor pollicis is notably well-developed, with an origin on the carpus and its ligaments, and an insertion that has migrated distally, in some cases as far as the distal phalanx.\n\nThe insertion of the PPIM into the extensor mechanism is likely to have evolved with tool usage in early hominids.\n\nAs comparative anatomy studies of the human PPIM strongly suggest that the muscle is evolutionarily derived from the adductor pollicis, it has been proposed that PPIM should be designated by the name musculus adductor pollicis accessorius, which indicates that the muscle is most likely a de novo structure derived from the adductor pollicis.\n\nhttps://en.wikipedia.org/wiki/Palmar_interossei_muscles",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

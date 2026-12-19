@@ -1,0 +1,32 @@
+{
+ "id": "calcaneonavicular_ligament_r",
+ "name": "Calcaneonavicular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "calcaneonavicular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Calcaneonavicular ligament",
+ "description": "CALCANEONAVICULAR LIGAMENT\n\nThe calcaneonavicular ligament is the upper of two parts of the bifurcate ligament that is divided in front in a Y-shaped manner into a calcaneocuboid ligament and a calcaneonavicular part.",
+ "wiki_text": "They are both attached behind to the deep hollow on the upper surface of the calcaneus, but the calcaneonavicular ligament is attached to the lateral side of the navicular.\n\n(Note this is NOT the spring ligament which is commonly called the plantar calcaneonavicular ligament).\n\nIt is commonly injured in \"sprain-type\" inversion injuries producing an avulsion fracture at the anterolateral process of the calcaneus.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

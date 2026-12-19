@@ -1,0 +1,48 @@
+{
+  "id": "transverse_part_of_trapezius_muscle_r",
+  "name": "Transverse part of trapezius muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "transverse_part_of_trapezius_muscle_r",
+  "group": "Trapezius muscle",
+  "hierarchy": [
+    "Trapezius muscle",
+    "Hypaxial muscles of back",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Transverse part of trapezius muscle",
+  "description": "TRAPEZIUS\n\nThe trapezius is a large paired trapezoid-shaped surface muscle that extends longitudinally from the occipital bone to the lower thoracic vertebrae of the spine and laterally to the spine of the scapula.",
+  "wiki_text": "It moves the scapula and supports the arm.\n\nThe trapezius has three functional parts: an upper (descending) part which supports the weight of the arm; a middle region (transverse), which retracts the scapula; and a lower (ascending) part which medially rotates and depresses the scapula.\n\n== Name and history ==\n\nThe trapezius muscle resembles a trapezium (trapezoid in American English), or diamond-shaped quadrilateral.\n\nThe word \"spinotrapezius\" refers to the human trapezius, although it is not commonly used in modern texts.\n\nIn other mammals, it refers to a portion of the analogous muscle.\n\nSimilarly, the term \"tri-axle back plate\" was historically used to describe the trapezius muscle.\n\n== Structure ==\n\nThe superior or upper (or descending) fibers of the trapezius originate from the spinous process of C7, the external occipital protuberance, the medial third of the superior nuchal line of the occipital bone (both in the back of the head), and the ligamentum nuchae.\n\nFrom this origin they proceed downward and laterally to be inserted into the posterior border of the lateral third of the clavicle.\n\nThe middle fibers, or transverse of the trapezius arise from the spinous process of the seventh cervical (both in the back of the neck), and the spinous processes of the first, second, and third thoracic vertebrae.\n\nThey are inserted into the medial margin of the acromion, and into the superior lip of the posterior border of the spine of the scapula.\n\nThe inferior or lower (or ascending) fibers of the trapezius arise from the spinous processes of the remaining thoracic vertebrae (T4–T12).\n\nFrom this origin they proceed upward and laterally to converge near the scapula and end in an aponeurosis, which glides over the smooth triangular surface on the medial end of the spine, to be inserted into a tubercle at the apex of this smooth triangular surface.\n\nAt its occipital origin, the trapezius is connected to the bone by a thin fibrous lamina, firmly adherent to the skin.\n\nThe superficial and deep epimysia are continuous with an investing deep fascia that encircles the neck and also contains both sternocleidomastoid muscles.\n\nAt the middle, the muscle is connected to the spinous processes by a broad semi-elliptical aponeurosis, which reaches from the sixth cervical to the third thoracic vertebræ and forms, with that of the opposite muscle, a tendinous ellipse.\n\nThe rest of the muscle arises by numerous short tendinous fibers.\n\nIt is possible to feel the muscles of the superior trapezius become active by holding a weight in one hand in front of the body and, with the other hand, touching the area between the shoulder and the neck.\n\n=== Innervation ===\n\nMotor function is supplied by the accessory nerve.\n\nSensation, including pain and the sense of joint position (proprioception), travel via the ventral rami of the third (C3) and fourth (C4) cervical spinal nerves.\n\nSince it is a muscle of the upper limb, the trapezius is not innervated by dorsal rami, despite being placed superficially in the back.\n\n== Function ==\n\nContraction of the trapezius muscle can have two effects: movement of the scapulae when the spinal origins are stable, and movement of the spine when the scapulae are stable.\n\nIts main function is to stabilize and move the scapula.\n\n=== Scapular movements ===\n\nThe upper fibers elevate the scapulae, the middle fibers retract the scapulae, and the lower fibers depress the scapulae.\n\nIn addition to scapular translation, the trapezius induces scapular rotation.\n\nThe upper and lower fibers tend to rotate the scapula around the sternoclavicular articulation so that the acromion and inferior angles move up and the medial border moves down (upward rotation).\n\nThe upper and lower fibers work in tandem with serratus anterior to upwardly rotate the scapulae, and work in opposition to the levator scapulae and the rhomboids, which effect downward rotation.\n\nAn example of trapezius function is an overhead press.\n\nWhen activating together, the upper and lower fibers also assist the middle fibers (along with other muscles such as the rhomboids) with scapular retraction/adduction.\n\nThe trapezius also assists in abduction of the shoulder above 90 degrees by rotating the glenoid upward.\n\nInjury to cranial nerve XI will cause weakness in abducting the shoulder above 90 degrees.\n\n=== Spinal movements ===\n\nWhen the scapulae are stable, a co-contraction of both sides can extend the neck.\n\n== Clinical significance ==\n\nDysfunction of the trapezius can result in winged scapula, sometimes further specified as \"lateral winging\" and in an abnormal mobility or function of the scapula (scapular dyskinesia).\n\nThere are multiple causes of trapezius dysfunction.\n\n=== Palsy ===\n\nTrapezius palsy, due to damage of the spinal accessory nerve, is characterized by difficulty with arm adduction and abduction, and associated with a drooping shoulder, and shoulder and neck pain.\n\nIntractable trapezius palsy can be surgically managed with an Eden-Lange procedure.\n\n=== Facioscapulohumeral muscular dystrophy ===\n\nThe trapezius muscle is one of the commonly affected muscles in facioscapulohumeral muscular dystrophy (FSHD).\n\nThe lower and middle fibers are affected initially, and the upper fibers are commonly spared until late in the disease.\n\n=== Underdevelopment ===\n\nAlthough rare, underdevelopment or absence of the trapezius has been reported to correlate to neck pain and poor scapular control that are not responsive to physical therapy.\n\nAbsence of the trapezius has been reported in association with Poland syndrome.\n\n== Society and culture ==\n\n=== Exercises ===\n\nThe upper portion of the trapezius can be developed by elevating the shoulders.\n\nCommon exercises for this movement are any version of the clean, particularly the hang clean, and the shoulder shrug.\n\nMiddle fibers are developed by pulling shoulder blades together.\n\nThis adduction also uses the upper/lower fibers.\n\nThe uppermost area can be trained through neck extension.\n\nThe lower part can be developed by drawing the shoulder blades downward while keeping the arms almost straight and stiff.\n\nIt is mainly used in throwing, with the deltoid muscle and rotator cuff.\n\nhttps://en.wikipedia.org/wiki/Trapezius",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "transverse_part_of_trapezius_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "ascending_part_of_trapezius_muscle_r",
+    "descending_part_of_trapezius_muscle_r",
+    "scapula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

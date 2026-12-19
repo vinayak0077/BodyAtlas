@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_phrenic_artery",
+ "name": "Inferior phrenic artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_phrenic_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior phrenic artery",
+ "description": "INFERIOR PHRENIC ARTERY\n/INFERIOR PHRENIC ARTERIES\n\nThe inferior phrenic arteries are two small vessels which supply the diaphragm.",
+ "wiki_text": "They present much variety in their origin.\n\n== Structure ==\n\n=== Origin ===\n\nThe inferior phrenic arteries usually arise between T12 and L2 vertebrae.\n\nThey may arise separately from the front of the aorta, immediately above the celiac artery, or by a common trunk, which may spring either from the aorta or from the celiac artery.\n\nSometimes one is derived from the aorta, and the other from one of the renal arteries; they rarely arise as separate vessels from the aorta.\n\n=== Branches ===\n\nThey diverge from one another across the crura of the diaphragm, and then run obliquely upward and lateralward upon its under surface.\n\nThe left phrenic passes behind the esophagus, and runs forward on the left side of the esophageal hiatus.\n\nThe right phrenic passes behind the inferior vena cava, and along the right side of the foramen which transmits that vein.\n\nNear the back part of the central tendon each vessel divides into a medial and a lateral branch.\n\nThe medial branch curves forward, and anastomoses with its fellow of the opposite side, and with the musculophrenic and pericardiacophrenic arteries.\n\nThe lateral branch passes toward the side of the thorax, and anastomoses with the lower intercostal arteries, and with the musculophrenic.\n\nThe lateral branch of the right phrenic gives off a few vessels to the inferior vena cava; and the left one, some branches to the esophagus.\n\n== Function ==\n\nThe inferior phrenic arteries supply the diaphragm.\n\nEach of the smaller vessels give off superior suprarenal branches to the suprarenal gland of its own side.\n\nThe spleen and the liver also receive a few twigs from the left and right vessels respectively.\n\nhttps://en.wikipedia.org/wiki/Inferior_phrenic_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

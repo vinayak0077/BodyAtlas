@@ -1,0 +1,32 @@
+{
+ "id": "jugulodigastric_node_r",
+ "name": "Jugulodigastric node",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "jugulodigastric_node_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Jugulodigastric node",
+ "description": "JUGULODIGASTRIC NODE\n\nThe jugulodigastric lymph nodes are large lymph nodes of the neck.",
+ "wiki_text": "==Structure==\n\nThe jugulodigastric lymph nodes are found in the proximity of where the posterior belly of the digastric muscle crosses the internal jugular vein.\n\nNodes are typically around 15 mm in length in adults, and decrease in size during old age.\n\nThey tend to be some of the largest lymph nodes in the cervical chain due to their significant lymphatic drainage.\n\n==Function==\n\nThe jugulodigastric lymph nodes are the first to receive lymphatic drainage from face, mouth, pharynx, and tonsils.\n\n==Clinical significance==\n\nEnlarged tender jugulodigastric nodes, if accompanying exudative pharyngitis, is likely to be of Streptococcal etiology.\n\nEnlarged jugulodigastric lymph nodes are also commonly found in tonsillitis.\n\nhttps://en.wikipedia.org/wiki/Jugulodigastric_lymph_node",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

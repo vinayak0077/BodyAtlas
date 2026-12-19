@@ -1,0 +1,32 @@
+{
+ "id": "deep_part_of_tibial_collateral_ligament_r",
+ "name": "Deep part of tibial collateral ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "deep_part_of_tibial_collateral_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep part of tibial collateral ligament",
+ "description": "TIBIAL COLLATERAL LIGAMENT\n\nThe tibial collateral ligament (TCL), or Medial collateral ligament (MCL) is one of the four major ligaments of the knee.",
+ "wiki_text": "It is on the medial (inner) side of the knee joint in humans and other primates.\n\nIts primary function is to resist outward turning forces on the knee.\n\n== Structure ==\n\nIt is a broad, flat, membranous band, situated slightly posterior on the medial side of the knee joint.\n\nIt is attached proximally to the medial epicondyle of the femur immediately below the adductor tubercle; below to the medial condyle of the tibia and medial surface of its body.\n\nIt resists forces that would push the knee medially, which would otherwise produce valgus deformity.\n\nThe fibers of the posterior part of the ligament are short and incline backward as they descend; they are inserted into the tibia above the groove for the semimembranosus muscle.\n\nThe anterior part of the ligament is a flattened band, about 10 centimeters long, which inclines forward as it descends.\n\nIt is inserted into the medial surface of the body of the tibia about 2.5 centimeters below the level of the condyle.\n\nCrossing on top of the lower part of the MCL is the pes anserinus, the joined tendons of the sartorius, gracilis, and semitendinosus muscles; a bursa is interposed between the two.\n\nThe TCL's deep surface covers the inferior medial genicular vessels and nerve and the anterior portion of the tendon of the semimembranosus muscle, with which it is connected by a few fibers; it is intimately adherent to the medial meniscus.\n\n=== Development ===\n\nEmbryologically and phylogenically, the ligament represents the distal portion of the tendon of adductor magnus muscle.\n\nIn lower animals, adductor magnus inserts into the tibia.\n\nBecause of this, the ligament occasionally contains muscle fibres.\n\nThis is an atavistic variation.\n\n== Clinical significance ==\n\n=== Injury ===\n\nAn MCL injury can be very painful and is caused by a valgus stress to a slightly bent knee, often when landing, bending or on high impact.\n\nIt may be difficult to apply pressure on the injured leg for at least a few days.\n\nIt can be caused by a direct blow to lateral side of knee.\n\nThe most common knee structure damaged in skiing is the medial collateral ligament, although the carve turn has diminished the incidence somewhat.\n\nMCL strains and tears are also fairly common in American football.\n\nThe center and the guards are the most common victims of this type of injury due to the grip trend on their cleats, although sometimes it can be caused by a helmet striking the knee.\n\nThe number of football players who get this injury has increased in recent years.\n\nCompanies are currently trying to develop better cleats that will prevent the injury.\n\nMCL is also crucially affected in breaststroke and many professional swimmers suffer from chronic MCL pains.\n\nThere are three distinct levels in a MCL injury.\n\nGrade 1 is a minor sprain, grade 2 in a major sprain or a minor tear, and grade 3 is a major tear.\n\nBased on the grade of the injury treatment options will vary.\n\n==== Treatment ====\n\nDepending on the grade of the injury, the lowest grade (grade 1) can take between 2 and 10 weeks for the injury to fully heal.\n\nRecovery times for grades 2 and 3 can take several weeks to several months.\n\nTreatment of a partial tear or stretch injury is usually conservative.\n\nSports medicine therapists should be a first choice option for diagnosis and treatment of injuries to this structure.\n\nThis includes measures to control inflammation as well as bracing.\n\nKannus has shown good clinical results with conservative care of grade II sprains, but poor results in grade III sprains.\n\nAs a result, more severe grade III and IV injuries to the MCL that lead to ongoing instability may require arthroscopic surgery.\n\nHowever, the medical literature considers surgery for most MCL injuries to be controversial.\n\nIsolated MCL sprains are common.\n\nFor higher grade tears of the MCL with ongoing instability, the MCL can be sutured or replaced.\n\nOther non-surgical approaches for more severe MCL injuries may include prolotherapy, which has been shown by Reeves in a small RCT to reduce translation on KT-1000 arthrometer versus placebo.\n\nThe future of non-surgical care for a non-healing MCL injury with laxity (partial ligament tear) is likely bioengineering.\n\nFan et al. (2008) have demonstrated that knee ligament reconstruction is possible using mesenchymal stem cells and a silk scaffold.\n\nhttps://en.wikipedia.org/wiki/Medial_collateral_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

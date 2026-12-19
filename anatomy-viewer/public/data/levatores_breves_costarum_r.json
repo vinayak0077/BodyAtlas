@@ -1,0 +1,40 @@
+{
+  "id": "levatores_breves_costarum_r",
+  "name": "Levatores breves costarum",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "levatores_breves_costarum_r",
+  "group": null,
+  "hierarchy": [
+    "Levatores costarum",
+    "Muscles of thorax",
+    "Thoracic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Levatores breves costarum",
+  "description": "Each of the four lower muscles of the twelve levatores costarum divides into two fasciculi, one of which pass obliquely downward and laterally, and is inserted into the outer surface of the rib immediately below the vertebra from which it takes origin, between the tubercle and the angle; it is called the levatores breves costarum.\n\nThe other passes down to the second rib below its origin  and is called the levatores costarum longi.",
+  "wiki_text": "https://en.wikipedia.org/wiki/Levatores_costarum_muscles",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

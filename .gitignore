@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.bak*
+anatomy-viewer/models_raw/

@@ -1,0 +1,39 @@
+{
+  "id": "iliopsoas_fascia_r",
+  "name": "Iliopsoas fascia",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "iliopsoas_fascia_r",
+  "group": null,
+  "hierarchy": [
+    "Endo-abdominal fascia",
+    "Fasciae of abdomen",
+    "Fasciae"
+  ],
+  "text_from": "Iliopsoas fascia",
+  "description": "ILIOPSOAS FASCIA/\n\nILIAC FASCIA",
+  "wiki_text": "The iliac fascia, or Abernethy's fascia, is a fascia in the region of the ilium of the pelvis.\n\nIt has the following connections:\n\n-laterally, to the whole length of the inner lip of the iliac crest.\n\nmedially, to the linea terminalis of the lesser pelvis, where it is continuous with the periosteum.\n\n-At the iliopectineal eminence it receives the tendon of insertion of the Psoas minor, when that muscle exists.\n\n-Lateral to the femoral vessels it is intimately connected to the posterior margin of the inguinal ligament, and is continuous with the transversalis fascia.\n\n-Immediately lateral to the femoral vessels the iliac fascia is prolonged backward and medialward from the inguinal ligament as a band, the iliopectineal fascia, which is attached to the iliopectineal eminence.\n\nThis fascia divides the space between the inguinal ligament and the hip bone into two lacunæ or compartments:\n\n-the medial vascular lacuna transmits the femoral vessels.\n\n-the lateral muscular lacuna transmits the Psoas major and Iliacus and the femoral nerve.Medial to the vessels the iliac fascia is attached to the pectineal line behind the conjoint tendon, where it is again continuous with the transversalis fascia.\n\nhttps://en.wikipedia.org/wiki/Iliac_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

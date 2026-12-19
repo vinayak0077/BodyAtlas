@@ -1,0 +1,32 @@
+{
+ "id": "bv_sigmoid_arteries",
+ "name": "Sigmoid arteries",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_sigmoid_arteries",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Sigmoid arteries",
+ "description": "SIGMOID ARTERIES\n\nThe sigmoid arteries, two or three in number, run obliquely downward and to the left behind the peritoneum and in front of the psoas major, ureter, and internal spermatic vessels.",
+ "wiki_text": "They originate from the inferior mesenteric artery branch of the abdominal aorta.\n\nTheir branches supply the lower part of the descending colon, the iliac colon, and the sigmoid or pelvic colon; anastomosing above with the left colic, and below with the superior hemorrhoidal artery.\n\nhttps://en.wikipedia.org/wiki/Sigmoid_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

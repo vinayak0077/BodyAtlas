@@ -1,0 +1,40 @@
+{
+  "id": "interspinales_thoracis_muscles_r",
+  "name": "Interspinales thoracis muscles",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "interspinales_thoracis_muscles_r",
+  "group": null,
+  "hierarchy": [
+    "Interspinales muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Interspinales thoracis muscles",
+  "description": "In the thoracic region the thoracic interspinales (Interspinales thoracis muscles) are found between the first and second vertebrae, and sometimes between the second and third, and between the eleventh and twelfth.\n\nhttps://en.wikipedia.org/wiki/Interspinales_muscles",
+  "wiki_text": "",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

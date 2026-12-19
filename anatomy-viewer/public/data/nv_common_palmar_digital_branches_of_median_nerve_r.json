@@ -1,0 +1,32 @@
+{
+ "id": "nv_common_palmar_digital_branches_of_median_nerve_r",
+ "name": "Common palmar digital branches of median nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_common_palmar_digital_branches_of_median_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Common palmar digital branches of median nerve",
+ "description": "COMMON PALMAR DIGITAL BRANCHES OF MEDIAN NERVE\n\nIn the palm of the hand the median nerve is covered by the skin and the palmar aponeurosis, and rests on the tendons of the Flexor muscles.",
+ "wiki_text": "Immediately after emerging from under the transverse carpal ligament the median nerve becomes enlarged and flattened and splits into a smaller, lateral, and a larger, medial portion.\n\nThe medial portion of the nerve divides into two Common palmar digital nerves (common volar digital nerves).\n\nThe first of these gives a twig to the second Lumbricalis and runs toward the cleft between the index and middle fingers, where it divides into two proper digital nerves for the adjoining sides of these digits; the second runs toward the cleft between the middle and ring fingers, and splits into two proper digital nerves for the adjoining sides of these digits; it communicates with a branch from the ulnar nerve and sometimes sends a twig to the third Lumbricalis.\n\nhttps://en.wikipedia.org/wiki/Common_palmar_digital_nerves_of_median_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

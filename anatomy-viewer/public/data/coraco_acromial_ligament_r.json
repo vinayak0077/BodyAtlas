@@ -1,0 +1,32 @@
+{
+ "id": "coraco_acromial_ligament_r",
+ "name": "Coraco-acromial ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "coraco_acromial_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Coraco-acromial ligament",
+ "description": "CORACO-ACROMIAL LIGAMENT/\nCORACOACROMIAL LIGAMENT\n\nThe coracoacromial ligament is a strong triangular ligament between the coracoid process and the acromion.",
+ "wiki_text": "== Structure ==\n\nThe coracoacromial ligament originates from the summit of the acromion of the scapula, just in front of the articular surface for the clavicle.\n\nIt inserts by its broad base along the whole length of the lateral border of the coracoid process of the scapula.\n\nIt is in relation, above, with the clavicle and under surface of the deltoid muscle; below, with the tendon of the supraspinatus, a bursa being interposed.\n\nIts lateral border is continuous with a dense lamina that passes beneath the deltoid muscle upon the tendons of the supraspinatus and infraspinatus.\n\nThe ligament is sometimes described as consisting of two marginal bands and a thinner intervening portion, the two bands being attached respectively to the apex and the base of the coracoid process, and joining together at the acromion.\n\nWhen the pectoralis minor is inserted, as occasionally is the case, into the capsule of the shoulder-joint instead of into the coracoid process, it passes between these two bands, and the intervening portion of the ligament is then deficient.\n\n== Function ==\n\nTogether with the coracoid process and the acromion, the coracoacromial ligament forms a vault for the protection of the head of the humerus.\n\nhttps://en.wikipedia.org/wiki/Coracoacromial_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

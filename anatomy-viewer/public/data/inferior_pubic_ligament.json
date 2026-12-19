@@ -1,0 +1,32 @@
+{
+ "id": "inferior_pubic_ligament",
+ "name": "Inferior pubic ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "inferior_pubic_ligament",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior pubic ligament",
+ "description": "INFERIOR PUBIC LIGAMENT\n\nSUPERIOR PUBIC LIGAMENT",
+ "wiki_text": "The superior pubic ligament and the inferior pubic ligament provide stability to the pubic symphysis; the anterior and posterior ligaments are weaker.\n\nThe inferior ligament in the pubic arch is also known as the arcuate pubic ligament or subpubic ligament; it is a thick, triangular arch of ligamentous fibers, connecting together the two pubic bones below, and forming the upper boundary of the pubic arch.\n\nBelow, it is free, and is separated from the fascia of the urogenital diaphragm by an opening through which the deep dorsal vein of the penis passes into the pelvis.\n\nhttps://en.wikipedia.org/wiki/Pubic_symphysis",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_posterior_antebrachial_cutaneous_nerve_r",
+ "name": "Posterior antebrachial cutaneous nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_posterior_antebrachial_cutaneous_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior antebrachial cutaneous nerve",
+ "description": "POSTERIOR CUTANEOUS NERVE OF FOREARM/\nPOSTERIOR ANTEBRACHIAL CUTANEOUS NERVE\n\nThe posterior cutaneous nerve of forearm is a nerve found in humans and other animals.",
+ "wiki_text": "It is also known as the dorsal antebrachial cutaneous nerve, the external cutaneous branch of the musculospiral nerve, and the posterior antebrachial cutaneous nerve.\n\nIt is a cutaneous nerve (a nerve that supplies skin) of the forearm.\n\n== Origin ==\n\nIt arises from the radial nerve in the posterior compartment of the arm, often along with the posterior cutaneous nerve of the arm.\n\n== Course ==\n\nIt perforates the lateral head of the triceps brachii muscle at the triceps' attachment to the humerus.\n\nThe upper and smaller branch of the nerve passes to the front of the elbow, lying close to the cephalic vein, and supplies the skin of the lower half of the arm.\n\nThe lower branch pierces the deep fascia below the insertion of the Deltoideus, and descends along the lateral side of the arm and elbow, and then along the back of the forearm to the wrist, supplying the skin in its course, and joining, near its termination, with the dorsal branch of the lateral antebrachial cutaneous nerve.\n\nhttps://en.wikipedia.org/wiki/Posterior_cutaneous_nerve_of_forearm",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

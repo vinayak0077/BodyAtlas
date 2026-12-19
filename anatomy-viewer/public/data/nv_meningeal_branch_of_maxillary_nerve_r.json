@@ -1,0 +1,32 @@
+{
+ "id": "nv_meningeal_branch_of_maxillary_nerve_r",
+ "name": "Meningeal branch of maxillary nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_meningeal_branch_of_maxillary_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Meningeal branch of maxillary nerve",
+ "description": "MENINGEAL BRANCH OF MAXILLARY NERVE/\nMENINGEAL BRANCH OF THE MANDIBULAR NERVE (to be verified)\n\nThe meningeal (recurrent) branch of the mandibular nerve (nervus spinosus) is a branch of the mandibular nerve that supplies the dura mater.",
+ "wiki_text": "== Course ==\n\nThe meningeal branch of the mandibular nerve enters the skull through the foramen spinosum along with the middle meningeal artery.\n\nIt divides into two branches, anterior and posterior, which accompany the main divisions of the artery and supply the dura mater:\n    The posterior branch also supplies the mucous lining of the mastoid cells.\n\nThe anterior communicates with the meningeal branch of the maxillary nerve.\n\nhttps://en.wikipedia.org/wiki/Meningeal_branch_of_the_mandibular_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

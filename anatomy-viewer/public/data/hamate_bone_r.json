@@ -1,0 +1,42 @@
+{
+  "id": "hamate_bone_r",
+  "name": "Hamate bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "hamate_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Hamate bone",
+  "description": "The hamate bone (from Latin hamatus, \"hooked\"), or unciform bone (from Latin uncus, \"hook\") is a bone in the human wrist readily distinguishable by its wedge shape and a hook-like process (\"hamulus\") projecting from its palmar surface.\n\n== Structure ==",
+  "wiki_text": "The hamate is an irregularly shaped carpal bone found within the hand.\n\nThe hamate is found within the distal row of carpal bones, and abuts the metacarpals of the little finger and ring finger.\n\nAdjacent to the hamate on the ulnar side, and slightly above it, is the pisiform bone.\n\nAdjacent on the radial side is the capitate, and proximal is the lunate bone.\n\n=== Surfaces ===\n\nThe hamate bone has six surfaces:\n\nThe superior, the apex of the wedge, is narrow, convex, smooth, and articulates with the lunate.\n\nThe inferior articulates with the fourth and fifth metacarpal bones, by concave facets which are separated by a ridge.\n\nThe dorsal is triangular and rough for ligamentous attachment.\n\nThe palmar presents, at its lower and ulnar side, a curved, hook-like process, the hamulus, directed forward and laterally.\n\nThe medial articulates with the triangular bone by an oblong facet, cut obliquely from above, downward and medialward.\n\nThe lateral articulates with the capitate by its upper and posterior part, the remaining portion being rough, for the attachment of ligaments.\n\n=== Hook ===\n\nThe hook of hamate (Latin: hamulus) is found at the proximal, ulnar side of the hamate bone.\n\nThe hook is a curved, hook-like process that projects 1–2 mm distally and radially.\n\nThe ulnar nerve hooks around the hook of hamate as it crosses towards the medial side of hand.\n\nThe hook forms the ulnar border of the carpal tunnel, and the radial border for Guyon's canal.\n\nNumerous structures attach to it, including ligaments from the pisiform, the transverse carpal ligament, and the tendon of Flexor carpi ulnaris.\n\nIts medial surface to the flexor digiti minimi brevis and opponens digiti minimi; its lateral side is grooved for the passage of the flexor tendons into the palm of the hand.\n\n=== Development ===\n\nThe ossification of the hamate starts between 1 and 12 months.\n\nThe hamate does not fully ossify until about the 15th year of life.\n\n=== In animals ===\n\nThe bone is also found in many other mammals, and is homologous with the \"fourth distal carpal\" of reptiles and amphibians.\n\n== Function ==\n\nThe carpal bones function as a unit to provide a bony superstructure for the hand.: 708\n\n== Clinical significance ==\n\nThe hamate bone is the bone most commonly fractured when a golfer hits the ground hard with a golf club on the downswing or a hockey player hits the ice with a slap shot.\n\nThe fracture is usually a hairline fracture, commonly missed on normal X-rays.\n\nSymptoms are pain aggravated by gripping, tenderness over the hamate and symptoms of irritation of the ulnar nerve.\n\nThis is characterized by numbness and weakness of the pinkie finger with partial involvement of the ring finger as well, the \"ulnar 1½ fingers\".\n\nThe hook of hamate is particularly prone to fracture-related complications such as non-union due to its tenuous blood supply.\n\nIt is also a common injury in baseball players.\n\nSeveral professional baseball players have had the bone removed during the course of their careers.\n\nThis condition has been called \"Wilson's Wrist\".\n\nThe calcification of the unciform bone is seen on X-rays during puberty and is sometimes used in orthodontics to determine if an adolescent patient is suitable for orthognathic intervention (i.e. before or at their growth spurt).\n\n== Etymology ==\n\nThe etymology derives from the Latin hamatus \"hooked,\" from hamus which means \"hook\".\n\nhttps://en.wikipedia.org/wiki/Hamate_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "flexor_digiti_minimi_of_hand_r",
+    "opponens_digiti_minimi_muscle_of_hand_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

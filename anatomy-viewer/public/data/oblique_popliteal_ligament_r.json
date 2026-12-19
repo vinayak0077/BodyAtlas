@@ -1,0 +1,32 @@
+{
+ "id": "oblique_popliteal_ligament_r",
+ "name": "Oblique popliteal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "oblique_popliteal_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Oblique popliteal ligament",
+ "description": "OBLIQUE POPLITEAL LIGAMENT\n\nThe oblique popliteal ligament (posterior ligament) is a broad, flat, fibrous band, on the posterior knee.",
+ "wiki_text": "== Structure ==\n\nThe oblique popliteal ligament originates from the adductor tubercle of the medial side of the femur.\n\nIt is also attached to the upper margin of the intercondyloid fossa and posterior surface of the femur close to the articular margins of the condyles.\n\nIt crosses the popliteal fossa from medial to lateral.\n\nIt is attached below to the posterior margin of the head of the tibia.It is one of the five insertions of the semimembranosus muscle.The oblique popliteal ligament forms part of the floor of the popliteal fossa, and the popliteal artery rests upon it.\n\nIt is formed of fasciculi separated from one another by apertures for the passage of vessels and nerves.\nIt is pierced by posterior division of the obturator nerve, as well as the middle genicular nerve, the middle genicular artery, and the middle genicular vein.\n\n== Function ==\n\nThe oblique popliteal ligament reduces rotation around the knee joint.\n\nWhen the knee is in full extension, it prevents valgus deformity.\n\nIt reduces external rotation of the tibia, and internal rotation of the femur.\n\n== Clinical significance ==\n\nThe oblique popliteal ligament may be damaged, causing a valgus deformity.\n\nSurgical repair of the ligament often leads to better outcomes than conservative management.The oblique popliteal ligament may be cut during arthroscopic meniscus repair surgery.\n\nhttps://en.wikipedia.org/wiki/Oblique_popliteal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

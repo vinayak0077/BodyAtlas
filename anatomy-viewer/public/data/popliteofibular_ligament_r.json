@@ -1,0 +1,32 @@
+{
+ "id": "popliteofibular_ligament_r",
+ "name": "Popliteofibular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "popliteofibular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Popliteofibular ligament",
+ "description": "POPLITEOFIBULAR LIGAMENT\n\nThe popliteofibular ligament (PFL) connects the popliteus muscle at the musculotendinous junction to the posterior and medial portion of the fibular styloid.",
+ "wiki_text": "It has two divisions, anterior and posterior, and acts to stabilize the knee during external rotation.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

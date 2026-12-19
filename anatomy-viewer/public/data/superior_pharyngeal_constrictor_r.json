@@ -1,0 +1,40 @@
+{
+  "id": "superior_pharyngeal_constrictor_r",
+  "name": "Superior pharyngeal constrictor",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "superior_pharyngeal_constrictor_r",
+  "group": null,
+  "hierarchy": [
+    "Pharyngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Superior pharyngeal constrictor",
+  "description": "SUPERIOR PHARYNGEAL CONSTRICTOR (MUSCLE)\n\nThe superior pharyngeal constrictor muscle is a muscle in the pharynx.",
+  "wiki_text": "It is the highest located muscle of the three pharyngeal constrictors.\n\nThe muscle is a quadrilateral muscle, thinner and paler than the inferior pharyngeal constrictor muscle and middle pharyngeal constrictor muscle.\n\nThe muscle is divided into four parts: A pterygopharyngeal, buccopharyngeal, mylopharyngeal and a glossopharyngeal part.\n\n== Origin and insertion ==\n\nThe four parts of this muscle arise from:\n\n- the lower third of the posterior margin of the medial pterygoid plate and its hamulus (Pterygopharyngeal part)\n\n- from the pterygomandibular raphe (Buccopharyngeal part)\n\n- from the alveolar process of the mandible above the posterior end of the mylohyoid line (Mylopharyngeal part)\n\n- and by a few fibers from the side of the tongue (Glossopharyngeal part)\n\nThe fibers curve backward to be inserted into the median raphe, being also prolonged by means of an aponeurosis to the pharyngeal spine on the basilar part of the occipital bone.\n\nThe superior fibers arch beneath the levator veli palatini muscle and the Eustachian tube.\n\n== Relations ==\n\nThe interval between the upper border of the muscle and the base of the skull is closed by the pharyngeal aponeurosis, and is known as the sinus of Morgagni.\n\nThere is an interval between superior pharyngeal constrictor and middle pharyngeal constrictor, this space contains glossopharyngeal nerve and styloglossus muscle.\n\n== Action ==\n\nAs soon as the bolus of food is received in the pharynx, the elevator muscles relax, the pharynx descends, and the constrictors contract upon the bolus, and convey it downward into the esophagus.\n\n== Innervation ==\n\nThe superior pharyngeal constrictor muscle is innervated by the pharyngeal branch of the vagus nerve via the pharyngeal plexus.\n\nhttps://en.wikipedia.org/wiki/Superior_pharyngeal_constrictor_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

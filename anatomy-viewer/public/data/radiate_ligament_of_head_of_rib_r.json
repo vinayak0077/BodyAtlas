@@ -1,0 +1,32 @@
+{
+ "id": "radiate_ligament_of_head_of_rib_r",
+ "name": "Radiate ligament of head of rib",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "radiate_ligament_of_head_of_rib_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Radiate ligament of head of rib",
+ "description": "RADIATE LIGAMENT OF HEAD OF RIB\n\nThe radiate ligament connects the anterior part of the head of each rib with the side of the bodies of two vertebrae, and the intervertebral fibrocartilage between them.",
+ "wiki_text": "It consists of three flat fasciculi, which are attached to the anterior part of the head of the rib, just beyond the articular surface.\n\nThe superior fasciculus ascends and is connected with the body of the vertebra above.\n\nThe inferior one descends to the body of the vertebra below.\nThe middle one, the smallest and least distinct, is horizontal and is attached to the intervertebral fibrocartilage.\n\nThe radiate ligament is in relation, in front, with the thoracic ganglia of the sympathetic trunk, the pleura, and, on the right side, with the azygos vein; behind, with the interarticular ligament and synovial membranes.\n\nIn the case of the first rib, this ligament is not divided into three fasciculi, but its fibers are attached to the body of the last cervical vertebra, as well as to that of the first thoracic.\n\nIn the articulations of the heads of the tenth, eleventh, and twelfth ribs, each of which articulates with a single vertebra, the triradiate arrangement does not exist; but the fibers of the ligament in each case are connected to the vertebra above, as well as to that with which the rib articulates.\n\nhttps://en.wikipedia.org/wiki/Radiate_ligament_of_head_of_rib",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

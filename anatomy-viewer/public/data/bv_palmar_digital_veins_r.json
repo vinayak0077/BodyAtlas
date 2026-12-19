@@ -1,0 +1,32 @@
+{
+ "id": "bv_palmar_digital_veins_r",
+ "name": "Palmar digital veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_palmar_digital_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Palmar digital veins",
+ "description": "PALMAR DIGITAL VEINS\n\nThe palmar digital veins (or volar digital veins) on each finger are connected to the dorsal digital veins by oblique intercapitular veins.",
+ "wiki_text": "Some sources distinguish between the \"proper palmar digital veins\", which are more distal, and the \"common palmar digital veins\", which are more proximal.\n\nhttps://en.wikipedia.org/wiki/Palmar_digital_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

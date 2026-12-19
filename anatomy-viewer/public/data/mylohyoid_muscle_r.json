@@ -1,0 +1,46 @@
+{
+  "id": "mylohyoid_muscle_r",
+  "name": "Mylohyoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "mylohyoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Suprahyoid muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Mylohyoid muscle",
+  "description": "The mylohyoid muscle or diaphragma oris is a paired muscle of the neck.\n\nIt runs from the mandible to the hyoid bone, forming the floor of the oral cavity of the mouth.",
+  "wiki_text": "It is named after its two attachments near the molar teeth.\n\nIt forms the floor of the submental triangle.\n\nIt elevates the hyoid bone and the tongue, important during swallowing and speaking.\n\n== Structure ==\n\nThe mylohyoid muscle is flat and triangular, and is situated immediately superior to the anterior belly of the digastric muscle.\n\nIt is a pharyngeal muscle (derived from the first pharyngeal arch) and classified as one of the suprahyoid muscles.\n\nTogether, the paired mylohyoid muscles form a muscular floor for the oral cavity of the mouth.\n\nThe two mylohyoid muscles arise from the mandible at the mylohyoid line, which extends from the mandibular symphysis in front to the last molar tooth behind.\n\nThe posterior fibers pass inferomedially and insert at anterior surface of the hyoid bone.\n\nThe medial fibres of the two mylohyoid muscles unite in a midline raphe (where the two muscles intermesh).\n\nThe mylohyoid muscle separates the sublingual space from the submandibular space, which communicate via a lateral gap between the mylohyoid and hyoglossus muscles at the posterior free margin of mylohyoid muscle.\n\nThe submandibular gland wraps around the edges of the mylohyoid, and is divided into superficial and deep lobes above and below the muscle.\n\n=== Nerve supply ===\n\nThe mylohyoid muscle is supplied by a branch of the mandibular nerve, the inferior alveolar nerve.\n\nThe mylohyoid nerve is a branch of the inferior alveolar nerve.\n\nThe mylohyoid nerve emerges to give motor supply to the mylohyoid muscle.\n\n=== Development ===\n\nThe mylohyoid muscles are derived from embryonic mesoderm, specifically the first pharyngeal arch.\n\n=== Variations ===\n\nThe mylohyoid muscle may be united to or replaced by the anterior belly of the digastric muscle; accessory slips to other hyoid muscles are frequent.\n\nThis median raphé is sometimes absent; the fibers of the two muscles are then continuous.\n\nVariations in the mylohyoid muscle itself are not common.\n\nAccessory mylohyoid muscles have been seen in some people, which have the same attachments, nerve supply, and function.\n\nThe mylohyoid muscle may also be split into an anterior portion and a posterior portion, with the sublingual gland occupying the space between these portions.\n\nAn area of herniation of the sublingual gland, blood vessels, or fat, may be present, with studies reporting this in 10-50% of people.\n\n== Function ==\n\nThe mylohyoid muscle elevates the hyoid bone and the tongue.\n\nThis is particularly important during swallowing and speaking.\n\nAlternatively, if other muscles are used to keep the position of the hyoid bone fixed, then the mylohyoid muscle depresses the mandible.\n\nIt also functions as reinforcing the floor of mouth.\n\n== Clinical significance ==\n\nThe mylohyoid muscle may be imaged by CT or MRI.\n\nThe mylohyoid separates the submandibular space below from the sublingual space above.\n\nAround the posterior border of the mylohoid muscle, these spaces communicate.\n\nInfections, especially odontogenic infections can spread from one space to the other via this communication, or alternatively penetrate the mylohyoid muscle, which is a poor barrier to the spread of infection.\n\nBecause the attachment of the mylohyoid muscle (the mylohoid line of the mandible) becomes more superior towards the posterior of the mandible, posterior infected teeth are more likely to drain into the submandibular space, and infected anterior teeth are more likely to drain into the sublingual space, since the apices of the teeth are more likely to be below and above the mylohoid line respectively (see diagram).\n\n== History ==\n\nThe myloyoid muscle may also be known as the diaphragma oris muscle.\n\nIt is named after its two attachments near the molar teeth (\"mylo\" comes from the Greek word for \"molar\").\n\nhttps://en.wikipedia.org/wiki/Mylohyoid_muscle",
+  "origin": [
+    "Mandible"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "mylohyoid_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "mandible_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

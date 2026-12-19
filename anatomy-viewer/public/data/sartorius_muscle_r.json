@@ -1,0 +1,51 @@
+{
+  "id": "sartorius_muscle_r",
+  "name": "Sartorius muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "sartorius_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior compartment of thigh",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Sartorius muscle",
+  "description": "The sartorius muscle is the longest muscle in the human body.\n\nIt is a long, thin, superficial muscle that runs down the length of the thigh in the anterior compartment.",
+  "wiki_text": "== Structure ==\n\nThe sartorius muscle originates from the anterior superior iliac spine, and part of the notch between the anterior superior iliac spine and anterior inferior iliac spine.\n\nIt runs obliquely across the upper and anterior part of the thigh in an inferomedial direction.\n\nIt passes behind the medial condyle of the femur to end in a tendon.\n\nThis tendon curves anteriorly to join the tendons of the gracilis and semitendinosus muscles in the pes anserinus, where it inserts into the superomedial surface of the tibia.\n\nIts upper portion forms the lateral border of the femoral triangle, and the point where it crosses adductor longus marks the apex of the triangle.\n\nDeep to sartorius and its fascia is the adductor canal, through which the saphenous nerve, femoral artery and vein, and nerve to vastus medialis pass.\n\n=== Innervation ===\n\nLike the other muscles in the anterior compartment of the thigh, the sartorius is innervated by the femoral nerve.\n\n=== Variation ===\n\nIt may originate from the outer end of the inguinal ligament, the notch of the ilium, the ilio-pectineal line or the pubis.\n\nThe muscle may be split into two parts, and one part may be inserted into the fascia lata, the femur, the ligament of the patella or the tendon of the semitendinosus.\n\nThe tendon of insertion may end in the fascia lata, the capsule of the knee-joint, or the fascia of the leg.\n\nThe muscle may be absent in some people.\n\n== Function ==\n\nThe sartorius muscle can move the hip joint and the knee joint, but all of its actions are weak, making it a synergist muscle.\n\nAt the hip, it can flex, weakly abduct, and laterally rotate the femur.\n\nAt the knee, it can flex the leg; when the knee is flexed, sartorius medially rotates the leg.\n\nSitting cross-legged demonstrates all four actions of the sartorius.\n\n== Clinical significance ==\n\nOne of the many conditions that can disrupt the use of the sartorius is pes anserine bursitis, an inflammatory condition of the medial portion of the knee.\n\nThis condition usually occurs in athletes from overuse and is characterized by pain, swelling and tenderness.\n\nThe pes anserinus involves the tendons of the gracilis, semitendinosus, and sartorius muscles; these tendons attach onto the anteromedial proximal tibia.\n\nWhen inflammation of the bursa underlying the tendons occurs, they separate from the head of the tibia.\n\n== History ==\n\nThe name sartorius comes from the Latin word sartor, meaning tailor, and it is sometimes called the tailor's muscle.\n\nThis name was chosen in reference to the cross-legged position in which tailors once sat.\n\nIn French, a muscle name itself \"couturier\" comes from this specific position which is referred to as \"sitting as a tailor\" (in French: \"s'asseoir en tailleur\").\n\nThere are other hypotheses as to the origin of the name.\n\nOne is that it refers to the location of the inferior portion of the muscle being the \"inseam\" or area of the inner thigh that tailors commonly measure when fitting trousers.\n\nAnother is that the muscle closely resembles a tailor's ribbon.\n\nAdditionally, antique sewing machines required continuous crossbody pedaling.\n\nThis combination of lateral rotation and flexion of the hip and flexion of the knee gave tailors particularly developed sartorius muscles.\n\nhttps://en.wikipedia.org/wiki/Sartorius_muscle",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Tibia"
+  ],
+  "origin_markers": [
+    "sartorius_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "sartorius_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r",
+    "tibia_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_posterior_communicating_artery_r",
+ "name": "Posterior communicating artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_posterior_communicating_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior communicating artery",
+ "description": "POSTERIOR COMMUNICATING ARTERY\n\nIn human anatomy, the left and right posterior communicating arteries are arteries at the base of the brain that form part of the circle of Willis.",
+ "wiki_text": "Each posterior communicating artery connects the three cerebral arteries of the same side.\n\nAnteriorly, it connects to the internal carotid artery (ICA) prior to the terminal bifurcation of the ICA into the anterior cerebral artery and middle cerebral artery.\n\nPosteriorly, it communicates with the posterior cerebral artery.\nThe brain is supplied with blood by the internal carotid arteries and also by the posterior cerebral arteries; the posterior communicating arteries connects the two systems.\n\nThis provides redundancies or collaterals in the cerebral circulation so that, if one system is blocked or narrowed, the other can take over.\n\n== Development ==\n\nThe development of the posterior cerebral artery (PCA) in the fetal brain occurs relatively late and arises from the fusion of several embryonic vessels near the caudal end of the posterior communicating artery.\nThe PCA begins as a continuation of the posterior communicating artery in 70-90% of fetuses with the remainder of PCAs having a basilar origin.\n\nThe fetal carotid origin of the PCA usually regresses as the vertebral and basilar arteries become dominant and it finds a new origin in the basilar artery.\n\nAbout 20% of adults retain PCA origin from the posterior communicating artery, and in turn, the internal carotid arteries.\n\n== Clinical significance ==\n\nAneurysms of the posterior communicating artery are the third most common circle of Willis aneurysm (the most common are anterior communicating artery aneurysms) and can lead to oculomotor nerve palsy.\n\nhttps://en.wikipedia.org/wiki/Posterior_communicating_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

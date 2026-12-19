@@ -1,0 +1,41 @@
+{
+  "id": "parietal_bone_r",
+  "name": "Parietal bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "parietal_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Parietal bone",
+  "description": "The parietal bones are two bones in the skull which, when joined together at a fibrous joint, form the sides and roof of the cranium.\n\nIn humans, each bone is roughly quadrilateral in form, and has two surfaces, four borders, and four angles.",
+  "wiki_text": "It is named from the Latin paries (-ietis), wall.\n\nEXTERNAL SURFACE:\n\nThe external surface [Fig. 1] is convex, smooth, and marked near the center by an eminence, the parietal eminence (tuber parietale), which indicates the point where ossification commenced.\n\nCrossing the middle of the bone in an arched direction are two curved lines, the superior and inferior temporal lines; the former gives attachment to the temporal fascia, and the latter indicates the upper limit of the muscular origin of the temporal muscle.\n\nAbove these lines the bone is covered by a tough layer of fibrous tissue – the epicranial aponeurosis; below them it forms part of the temporal fossa, and affords attachment to the temporal muscle.\n\nAt the back part and close to the upper or sagittal border is the parietal foramen which transmits a vein to the superior sagittal sinus, and sometimes a small branch of the occipital artery; it is not constantly present, and its size varies considerably.\n\nINTERNAL SURFACE:\n\nThe internal surface is concave; it presents depressions corresponding to the cerebral convolutions, and numerous furrows (grooves) for the ramifications of the middle meningeal artery; the latter run upward and backward from the sphenoidal angle, and from the central and posterior part of the squamous border.\n\nAlong the upper margin is a shallow groove, which, together with that on the opposite parietal, forms a channel, the sagittal sulcus, for the superior sagittal sinus; the edges of the sulcus afford attachment to the falx cerebri.\n\nNear the groove are several depressions, best marked in the skulls of old persons, for the arachnoid granulations (Pacchionian bodies).\n\nIn the groove is the internal opening of the parietal foramen when that aperture exists.\n\nBORDERS:\n\n-The sagittal border, the longest and thickest, is dentated (has toothlike projections) and articulates with its fellow of the opposite side, forming the sagittal suture.\n\n-The frontal border is deeply serrated, and bevelled at the expense of the outer surface above and of the inner below; it articulates with the frontal bone, forming half of the coronal suture. The point where the coronal suture intersects with the sagittal suture forms a T-shape and is called the bregma.\n\n-The squamous border is divided into three parts: of these:\n\n-the anterior is thin and pointed, bevelled at the expense of the outer surface, and overlapped by the tip of the great wing of the sphenoid;\n\n-the middle portion is arched, bevelled at the expense of the outer surface, and overlapped by the squama of the temporal;\n\n-the posterior part is thick and serrated for articulation with the mastoid portion of the temporal.\n\n-The occipital border, deeply denticulated (finely toothed), articulates with the occipital bone, forming half of the lambdoid suture.\n\nThat point where the sagittal suture intersects the lambdoid suture is called the lambda, because of its resemblance to the Greek letter.\n\nhttps://en.wikipedia.org/wiki/Parietal_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "temporalis_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "intrapulmonary_nodes",
+ "name": "Intrapulmonary nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "intrapulmonary_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Intrapulmonary nodes",
+ "description": "INTRAPULMONARY NODES\n\nThe Intrapulmonary nodes or Lymphatic Vessels of the Lungs originate in two plexuses, a superficial and a deep.",
+ "wiki_text": "The superficial plexus is placed beneath the pulmonary pleura.\n\nThe deep accompanies the branches of the pulmonary vessels and the ramifications of the bronchi.\n\nIn the case of the larger bronchi the deep plexus consists of two networks—one, submucous, beneath the mucous membrane, and another, peribronchial, outside the walls of the bronchi.\n\nIn the smaller bronchi there is but a single plexus, which extends as far as the bronchioles, but fails to reach the alveoli, in the walls of which there are no traces of lymphatic vessels.\n\nThe superficial efferents turn around the borders of the lungs and the margins of their fissures, and converge to end in some glands situated at the hilus; the deep efferents are conducted to the hilus along the pulmonary vessels and bronchi, and end in the tracheobronchial lymph nodes.\n\nLittle or no anastomosis occurs between the superficial and deep lymphatics of the lungs, except in the region of the hilus.\nthey are located in right fissure of lung near the heart\n\nhttps://en.wikipedia.org/wiki/Intrapulmonary_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

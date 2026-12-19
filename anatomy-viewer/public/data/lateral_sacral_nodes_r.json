@@ -1,0 +1,32 @@
+{
+ "id": "lateral_sacral_nodes_r",
+ "name": "Lateral sacral nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "lateral_sacral_nodes_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral sacral nodes",
+ "description": "LATERAL SACRAL NODES\n\nThey are located against the sacrum; for the prostate and the neck of uterus.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "transverse_humeral_ligament_r",
+ "name": "Transverse humeral ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "transverse_humeral_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Transverse humeral ligament",
+ "description": "TRANSVERSE HUMERAL LIGAMENT\n\nThe transverse humeral ligament (Brodie's ligament) forms a broad band bridging the lesser and greater tubercle of the humerus.",
+ "wiki_text": "Its attachments are limited superior to the epiphysial line.\n\nBy enclosing the canal of the bicipital groove (intertubercular groove), it functions to hold the long head of the biceps tendon within the bicipital groove.\n\nhttps://en.wikipedia.org/wiki/Transverse_humeral_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

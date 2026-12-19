@@ -1,0 +1,46 @@
+{
+  "id": "obturator_internus_r",
+  "name": "Obturator internus",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "obturator_internus_r",
+  "group": null,
+  "hierarchy": [
+    "Deep gluteal muscles",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Obturator internus",
+  "description": "INTERNAL OBTURATOR MUSCLE\n\nThe internal obturator muscle or obturator internus muscle originates on the medial surface of the obturator membrane, the ischium near the membrane, and the rim of the pubis.",
+  "wiki_text": "It exits the pelvic cavity through the lesser sciatic foramen.\n\nThe internal obturator is situated partly within the lesser pelvis, and partly at the back of the hip-joint.\n\nIt functions to help laterally rotate femur with hip extension and abduct femur with hip flexion, as well as to steady the femoral head in the acetabulum.\n\n== Structure ==\n\n=== Origin ===\n\nThe internal obturator muscle arises from the inner surface of the antero-lateral wall of the pelvis.\n\nIt surrounds the obturator foramen.\n\nIt is attached to the inferior pubic ramus and ischium, and at the side to the inner surface of the hip bone below and behind the pelvic brim.\n\nIt reaches from the upper part of the greater sciatic foramen above and behind to the obturator foramen below and in front.\n\nIt also arises from the pelvic surface of the obturator membrane.\n\nThis is except in the posterior part, from the tendinous arch which completes the canal for the passage of the obturator vessels and nerve, and to a slight extent from the obturator fascia, which covers the muscle.\n\n=== Passage ===\n\nThe fibers converge through the lesser sciatic foramen.\n\nThese end in four or five tendinous bands, which are found on the deep surface of the muscle.\n\nThese bands are reflected at a right angle over the grooved surface of the ischium between its spine and tuberosity.\n\nThe obturator nerve passes on the superficial surface of the internal obturator muscle.\n\nThe pudendal nerve passes on the lateral surface of the internal obturator muscle and the coccygeus muscle.\n\nThe sciatic nerve passes superficial to the internal obturator muscle on the posterior surface.\n\n=== Insertion ===\n\nThe tendon inserts on the greater trochanter of the proximal femur.\n\n=== Nerve supply ===\n\nThe internal obturator muscle is supplied by the obturator internus nerve (L5, S1, and S2).\n\n=== Bursa/bands ===\n\nThis bony surface is covered by smooth cartilage, which is separated from the tendon by a bursa, and presents one or more ridges corresponding with the furrows between the tendinous bands.\n\nThese bands leave the pelvis through the lesser sciatic foramen and unite into a single flattened tendon, which passes horizontally across the capsule of the hip-joint, and, after receiving the attachments of the superior and inferior gemellus muscles, is inserted into the forepart of the medial surface of the greater trochanter above the trochanteric fossa.\n\nA bursa, narrow and elongated in form, is usually found between the tendon and the capsule of the hip-joint.\n\nIt occasionally communicates with the bursa between the tendon and the ischium.\n\n== Function ==\n\nThe internal obturator muscle helps to support the urinary bladder as part of the pelvic floor.\n\nhttps://en.wikipedia.org/wiki/Internal_obturator_muscle",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "obturator_internus__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

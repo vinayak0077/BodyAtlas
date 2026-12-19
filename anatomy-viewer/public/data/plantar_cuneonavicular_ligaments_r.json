@@ -1,0 +1,32 @@
+{
+ "id": "plantar_cuneonavicular_ligaments_r",
+ "name": "Plantar cuneonavicular ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "plantar_cuneonavicular_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar cuneonavicular ligaments",
+ "description": "PLANTAR CUNEONAVICULAR LIGAMENTS\n\nThe Plantar cuneonavicular ligaments are fibrous bands that connect the plantar surface of the navicular bone to the adjacent plantar surfaces of the three cuneiform bones.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Plantar_cuneonavicular_ligaments",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

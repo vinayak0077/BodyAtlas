@@ -1,0 +1,46 @@
+{
+  "id": "iliotibial_tract_r",
+  "name": "Iliotibial tract",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "iliotibial_tract_r",
+  "group": null,
+  "hierarchy": [
+    "Tensor fasciae latae",
+    "Superficial gluteal muscles",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "Iliotibial tract",
+  "description": "The iliotibial tract or iliotibial band (also known as Maissiat's band or the IT band) is a longitudinal fibrous reinforcement of the fascia lata.\n\nThe action of the muscles associated with the ITB (tensor fasciae latae and some fibers of gluteus maximus) flex, extend, abduct, and laterally and medially rotate the hip.",
+  "wiki_text": "The ITB contributes to lateral knee stabilization.\n\nDuring knee extension the ITB moves anterior to the lateral condyle of the femur, while ~30 degrees knee flexion, the ITB moves posterior to the lateral condyle.\n\nHowever, it has been suggested that this is only an illusion due to the changing tension in the anterior and posterior fibers during movement.\n\nIt originates at the anterolateral iliac tubercle portion of the external lip of the iliac crest and inserts at the lateral condyle of the tibia at Gerdy's tubercle.\n\nThe figure shows only the proximal part of the iliotibial tract.\n\nThe part of the iliotibial band which lies beneath the tensor fasciae latae is prolonged upward to join the lateral part of the capsule of the hip-joint.\n\nThe tensor fasciae latae effectively tightens the iliotibial band around the area of the knee.\n\nThis allows for bracing of the knee especially in lifting the opposite foot.The gluteus maximus muscle and the tensor fasciae latae insert upon the tract.\n\n== Clinical significance ==\n\nThe IT band stabilizes the knee both in extension and in partial flexion, and is therefore used constantly during walking and running.\n\nWhen a person is leaning forwards with a slightly flexed knee, the tract is the knee's main support against gravity.\n\nIliotibial band syndrome (ITBS or ITBFS, for iliotibial band friction syndrome) is a common thigh injury generally associated with running.\n\nIt can also be caused by cycling or hiking. The onset of iliotibial band syndrome occurs most commonly in cases of overuse.\n\nThe iliotibial band itself becomes inflamed in response to repeated compression on the outside of the knee or swelling of the fat pad between the bone and the tendon on the side of the knee.\n\nITB syndrome can also be caused by poor physical condition, lack of warming up before exercise, or drastic changes in activity levels.\n\nUntil recent anatomical studies showed differently, the previously held belief was that the distal portion of the iliotibial band rubbed over a bursa, however this bursa was found not to exist.\n\nAdditionally, the theory that the iliotibial band needs to stretch has been questioned as, in cadaveric studies under extreme load, the flexibility of the iliotibial band has been shown to be minimal with greater stiffness than capsular fibers.\n\nSymptoms of iliotibial band syndrome may include pain on the outside of the knee at the beginning of exercise which persists through the exercise or specific movements like running downhill and having the knee bent for prolonged periods of time.\n\nThis syndrome is usually developed by people who suddenly increase their level of activity, such as runners who increase their mileage.\n\nOther risk factors for ITBS include gait abnormalities such as overpronation, leg length discrepancies, or bow-leggedness.\n\nITB Syndrome is an overuse condition of the distal ITB near the lateral femoral condyle and at Gerdy's tubercle.\n\nThe most vulnerable range of knee flexion for this condition is at 30-40 degrees; this is where the ITB crosses the lateral femoral epicondyle.\n\n== Postural function ==\n\nThe IT band is of critical importance to asymmetrical standing (pelvic slouch).\n\nThe upward pull on the lower attachment of the IT band thrusts the knee back into hyperextension, thereby locking the knee and converting the limb into a rigid supportive pillar.\n\nhttps://en.wikipedia.org/wiki/Iliotibial_tract",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "tensor_fasciae_latae__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

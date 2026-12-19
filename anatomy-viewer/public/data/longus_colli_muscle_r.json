@@ -1,0 +1,39 @@
+{
+  "id": "longus_colli_muscle_r",
+  "name": "Longus colli muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "longus_colli_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Longus colli muscle",
+  "description": "The longus colli muscle (Latin for long muscle of the neck) is a muscle of the human body.\n\nThe longus colli is situated on the anterior surface of the vertebral column, between the atlas and the third thoracic vertebra.",
+  "wiki_text": "It is broad in the middle, narrow and pointed at either end, and consists of three portions, a superior oblique, an inferior oblique, and a vertical.\n\nThe superior oblique portion arises from the anterior tubercles of the transverse processes of the third, fourth, and fifth cervical vertebrae and, ascending obliquely with a medial inclination, is inserted by a narrow tendon into the tubercle on the anterior arch of the atlas.\n\nThe inferior oblique portion, the smallest part of the muscle, arises from the front of the bodies of the first two or three thoracic vertebrae; and, ascending obliquely in a lateral direction, is inserted into the anterior tubercles of the transverse processes of the fifth and sixth cervical vertebrae.\n\nThe vertical portion arises, below, from the front of the bodies of the upper three thoracic and lower three cervical vertebrae, and is inserted into the front of the bodies of the second, third, and fourth cervical vertebrae.\n\n== Clinical significance ==\n\nIt is commonly injured in rear end whiplash injuries, usually resulting from a car crash.\n\nThis muscle is in front of the spine and is thought by some scientists that it may cause some whiplash patients to have an unnatural lack of curvature in the patients' neck.\n\nAcute calcific tendinitis of the longus colli muscle can occur.\n\nThis presents with acute onset of neck pain, stiffness, dysphagia and odynophagia, and must be distinguished from retropharyngeal abscess and other sinister conditions.\n\nImaging diagnosis is by CT or MRI, demonstrating calcification in the muscle in addition to retropharyngeal oedema.\n\nTreatment is supportive, with non-steroidal anti-inflammatory drugs.\n\nhttps://en.wikipedia.org/wiki/Longus_colli_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

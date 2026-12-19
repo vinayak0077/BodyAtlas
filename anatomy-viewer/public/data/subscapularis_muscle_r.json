@@ -1,0 +1,51 @@
+{
+  "id": "subscapularis_muscle_r",
+  "name": "Subscapularis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "subscapularis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Rotator cuff muscles",
+    "Scapulohumeral muscles",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Subscapularis muscle",
+  "description": "The subscapularis is a large triangular muscle which fills the subscapular fossa and inserts into the lesser tubercle of the humerus and the front of the capsule of the shoulder-joint.\n\n== Structure ==",
+  "wiki_text": "It arises from its medial two-thirds and from the lower two-thirds of the groove on the axillary border (subscapular fossa) of the scapula.\n\nSome fibers arise from tendinous laminae, which intersect the muscle and are attached to ridges on the bone; others from an aponeurosis, which separates the muscle from the teres major and the long head of the triceps brachii.\n\nThe fibers pass laterally and coalesce into a tendon that is inserted into the lesser tubercle of the humerus and the anterior part of the shoulder-joint capsule.\n\nTendinous fibers extend to the greater tubercle with insertions into the bicipital groove.\n\n=== Relations ===\n\nThe tendon of the muscle is separated from the neck of the scapula by a large bursa, which communicates with the cavity of the shoulder-joint through an aperture in the capsule.\n\nThe subscapularis is separated from the serratus anterior by the subscapularis (supraserratus) bursa.\n\n=== Nerve supply ===\n\nThe subscapularis is supplied by the upper and lower subscapular nerves, branches of the posterior cord of the brachial plexus. (C5-C6)\n\n== Function ==\n\nThe subscapularis rotates the head of the humerus medially (internal rotation) and adducts it; when the arm is raised, it draws the humerus forward and downward.\n\nIt is a powerful defense to the front of the shoulder-joint, preventing displacement of the head of the humerus.\n\n== Clinical significance ==\n\n=== Examination ===\n\nThe Gerber Lift-off test is the established clinical test for examination of the subscapularis.\n\nThe bear hug test (internal rotation while palm is held on opposite shoulder and elbow is held in a position of maximal anterior translation) for subscapularis muscle tears has high sensitivity.\n\nPositive bear-hug and belly press tests indicate significant tearing of subscapularis.\n\n=== Imaging ===\n\nThere is no singularly imaging device or technique for a satisfying and complete subscapularis examination, but rather the combination of the sagittal oblique MRI / short-axis US and axial MRI / long-axis US planes seems to generate useful results.\n\nAdditionally, lesser tuberosity bony changes have been associated with subscapularis tendon tears.\n\nFindings with cysts seem to be more specific and combined findings with cortical irregularities more sensitive.\n\nAnother fact typically for the subscapularis muscle is the fatty infiltration of the superior portions, while sparing the inferior portions.\n\nSince the long biceps tendon absents itself from the shoulder joint through the rotator cuff interval, it is easily possible to distinguish between the supraspinatus and the subscapularis tendon.\n\nThose two tendons build the interval sling.\n\n=== Ultrasonography ===\n\nMack et al. developed an ultrasonographic procedure with which it is possible to explore almost the complete rotator cuff within six steps.\n\nIt unveils clearly the whole area from the subedge of the subscapularis tendon until the intersection between the infraspinatus tendon and musculus teres minor.\n\nOne of six steps does focus on the subscapularis tendon.\n\nIn the first instance the examinator guides the applicator to the proximal humerus as perpendicularly as possible to the sulcus intertubercularis.\n\nGliding now medially shows the insertion of the subscapularis tendon.\n\n==== Longitudinal plane of the musculus subscapularis and its tendon ====\n\nThe subscapularis tendon lies approximately 3 to 5 cm under the surface.\n\nQuite deep for ultrasonography, and therefore displaying through a highly penetrative 5 MHz linear applicator is worth a try.\n\nAnd it really turned out to ease a detailed examination of the muscle which just abuts to the scapula.\n\nHowever, the tendon of primary interest does not get mapped as closely as desired.\n\nAs anatomical analysis showed, it is only by external rotation possible to see the ventral part of the joint socket and its labrum.\n\nWhile at the neutral position the tuberculum minus occludes the view.\n\nSumming up it is through an external arm rotation and a medially applied 5 MHz sector sonic head possible to display the ventral part of the joint socket and its labrum with notedly lower echogenicity.\n\nThe following sectional planes are defined for the sonographic examination of the different shoulder joint structures:\n\n==== Tissue harmonic imaging ====\n\nPrimarily in abdominal imaging, tissue harmonic imaging (THI) gets more and more valued and used additionally to conventional ultrasonography.\n\nTHI involves the use of harmonic frequencies that originate within the tissue as a result of nonlinear wave front propagation and are not present in the incident beam.\n\nThese harmonic signals may arise differently at anatomic sites with similar impedances and thus lead to higher contrast resolution.” Along with higher contrast resolution it has an elevated signal-to-noise ratio and significantly reduced inter- and intraobserver variability compared with conventional US.\n\nAdditionally it is possible to nearly eliminate ordinary US artifacts, i.e. side-lobe, near-field artifacts, reverberation artifacts.\n\nAs aforementioned THI has already led to enhanced abdominal, breast, vascular and cardiac sonography.\n\nFor musculo-skeletal aspects THI has not been used that much, although this method features some useful potential.\n\nFor example, for the still tricky discrimination between the presence of a hypoechoic defect and/or loss of the outer tendon convexity/non-visualization of the tendon, that is between partial- and full-thickness rotator cuff tears.\n\nIn comparison to a checking MR Arthrography Strobel K. et al. has arrived at the conclusion that through THI it is possible to achieve a generally improved visibility of joint and tendon surfaces, especially superior for subscapularis tendon abnormalities.\n\nhttps://en.wikipedia.org/wiki/Subscapularis_muscle",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [
+    "Humerus"
+  ],
+  "origin_markers": [
+    "subscapularis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "subscapularis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humerus_r",
+    "scapula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

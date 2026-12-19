@@ -1,0 +1,51 @@
+{
+  "id": "anconeus_muscle_r",
+  "name": "Anconeus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "upper limb",
+  "file": "arm_muscles_deep.glb",
+  "node": "anconeus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial part of posterior compartment of forearm",
+    "Posterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Anconeus muscle",
+  "description": "The anconeus muscle (or anconaeus/anconæus) is a small muscle on the posterior aspect of the elbow joint.\n\nSome consider anconeus to be a continuation of the triceps brachii muscle.",
+  "wiki_text": "Some sources consider it to be part of the posterior compartment of the arm, while others consider it part of the posterior compartment of the forearm.The anconeus muscle can easily be palpated just lateral to the olecranon process of the ulna.\n\n== Structure ==\n\nAnconeus originates on the posterior surface of the lateral epicondyle of the humerus and inserts distally on the superior posterior surface of the ulna and the lateral aspect of the olecranon.\n\n=== Innervation ===\n\nAnconeus is innervated by a branch of the radial nerve (cervical roots 7 and 8) from the posterior cord of the brachial plexus called the nerve to the anconeus.\n\nThe somatomotor portion of radial nerve innervating anconeus bifurcates from the main branch in the radial groove of the humerus.\n\nThis innervation pattern follows the rules of innervation of the musculature of the posterior forearm (extensor) compartment by the radial nerve.\n\n== Function ==\n\nIts role in elbow extension is trivial in humans.\n\nIt assists in extension of the elbow, where the triceps brachii is the principal agonist, and supports the elbow in full extension.\n\nIt also prevents the elbow joint capsule being pinched in the olecranon fossa during extension of the elbow.\n\nAnconeus also abducts the ulna and stabilizes the elbow joint.\n\nAnconeus serves to make minute movements with the radius on the ulna.\n\nIn making slight abduction of the ulna, it allows any finger to be used as an axis of rotation of the forearm.\n\n=== Blood supply ===\n\nAnconeus is supplied by the middle collateral artery from the profunda brachii artery.\n\n== Clinical significance ==\n\nTrauma to the nerve supply of the anconeus muscle can usually result from a shoulder dislocation or fractures of the upper part of the humerus or around the olecranon, or any injury that damages the radial nerve.\n\nHarm inflicted upon the radial nerve through these mechanisms can paralyze the anconeus muscle as well as other extensors of the elbow and wrist.\n\nThere are no specific acquired injuries that exclusively affect the anconeus muscle; however, any disease that compromises muscular functions, particularly arm extension (i.e. muscular dystrophy) will affect this particular accessory muscle.\n\nHeterotopic ossification can result from certain trauma as it is an abnormal growth of osseous tissue in non-osseous tissue (e.g. muscle tissue).\n\nThe condition is usually found in the hips, although there have been documented cases of certain individuals with it occurring in the arms and legs.\n\nThe cause for the process to initiate is not well understood, only that it typically results from surgery or trauma.\n\n== History ==\n\n=== Etymology and spelling ===\n\nAnconeus muscle is the anglicized form of the Latin expression musculus anconaeus, as can be found in the Nomina Anatomica as ratified in Basel in 1895 and in Jena in 1935.\n\nThe anatomic Latin adjective anconaeus was written as anconeus in the subsequent edition of the Nomina Anatomica as authorized in 1955 in Paris, without any further explanation of this specific diphthong reduction.\n\nThe following edition of 1961 specified its policy by stating that: All diphthongs should be eliminated.\n\nAlthough a selected number of monophthongizations was reverted, subsequent editions of the Nomina Anatomica and its most recent outing Terminologia Anatomica insisted on writing musculus anconeus.\n\nDespite the earlier preference of the Nomina Anatomica for anconaeus no ancient Greek form ἀγκωναῖος is attested.\n\nIn modern Greek the expression ἀγκωνιαίος μυς is used, with the from anconaeus deviating adjective ἀγκωνιαίος.Anconaeus is derived from the ancient Greek noun, ἀγκών. 'Ακών can be translated as bend of the arm or elbow.\n\nThe expression musculus anconaeus was translated into English as elbow muscle in 1907 in the English translation of the first edition of the Nomina Anatomica.\n\nhttps://en.wikipedia.org/wiki/Anconeus_muscle",
+  "origin": [
+    "Humerus"
+  ],
+  "insertion": [
+    "Ulna"
+  ],
+  "origin_markers": [
+    "anconeus_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "anconeus_muscle__insertion_r"
+  ],
+  "function": "Helps the triceps straighten the elbow and steadies the elbow joint.",
+  "nerve_supply": "Radial nerve (C7-C8).",
+  "blood_supply": "Middle collateral artery and the posterior interosseous recurrent artery.",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humerus_r",
+    "ulna_r"
+  ],
+  "what_you_feel": "A small triangular muscle on the back of the elbow, just beside the bony point of the elbow on the outer side.",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

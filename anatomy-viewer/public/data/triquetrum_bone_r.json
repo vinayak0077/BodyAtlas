@@ -1,0 +1,42 @@
+{
+  "id": "triquetrum_bone_r",
+  "name": "Triquetrum bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "triquetrum_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Triquetrum bone",
+  "description": "TRIQUETRUM/TRIQUETRAL BONE\n\nThe triquetral bone also called triquetrum, pyramidal, three-faced, and formerly cuneiform bone) is located in the wrist on the medial side of the proximal row of the carpus between the lunate and pisiform bones.",
+  "wiki_text": "It is on the ulnar side of the hand, but does not articulate with the ulna.\n\nIt connects with the pisiform, hamate, and lunate bones.\n\nIt is the 3rd most commonly fractured carpal bone.\n\n== Structure ==\n\nThe triquetral is one of the eight carpal bones of the hand.\n\nIt is a three-faced bone found within the proximal row of carpal bones.\n\nSituated beneath the pisiform, it is one of the carpal bones that form the carpal arch, within which lies the carpal tunnel.\n\nThe triquetral bone may be distinguished by its pyramidal shape, and by an oval isolated facet for articulation with the pisiform bone.\n\nIt is situated at the upper and ulnar side of the carpus.\n\nTo facilitate its palpation in an exam, the hand must be radially deviated so that the triquetrium moves out from under the ulnar styloid process.\n\nThe triquetrum may be difficult to find, since it also lies under the pisiform.\n\n== Ossification ==\n\nThe triquetral bone ossifies between 9 months and 50 months (4 years and 2 months).\n\n=== Surfaces ===\n\nThe superior surface presents a medial, rough, non-articular portion, and a lateral convex articular portion which articulates with the triangular articular disk of the wrist.\n\nThe inferior surface, directed lateralward, is concave, sinuously curved, and smooth for articulation with the hamate.\n\nThe dorsal surface is rough for the attachment of ligaments.\n\nThe volar surface presents, on its medial part, an oval facet, for articulation with the pisiform; its lateral part is rough for ligamentous attachment.\n\nThe lateral surface, the base of the pyramid, is marked by a flat, quadrilateral facet, for articulation with the lunate.\n\nThe medial surface, the summit of the pyramid, is pointed and roughened, for the attachment of the ulnar collateral ligament of the wrist.\n\n=== In animals ===\n\nIn reptiles and amphibians, the bone is instead referred to as the ulnare, since (at least in the most primitive fossils) it articulates with the ulna.\n\n== Function ==\n\nThe carpal bones function as a unit to provide a bony superstructure for the hand.\n\n== Fracture ==\n\nTriquetral fractures can occur due to forceful flexion of the wrist, causing an avulsion of the dorsal aspect of the bone that is often hidden on anterior radiographs, but can be seen as a tiny bone fragment on lateral views.\n\n== Etymology ==\n\nThe etymology derives from the Latin triquetrus which means \"three-cornered.\"\n\nTherefore, it is sometimes also called the triangular bone or os triangulare.\n\nHowever, os triangulare may also refer to a nearby accessory bone.\n\nhttps://en.wikipedia.org/wiki/Triquetral_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humeral_head_of_extensor_carpi_ulnaris_r",
+    "ulnar_head_of_extensor_carpi_ulnaris_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

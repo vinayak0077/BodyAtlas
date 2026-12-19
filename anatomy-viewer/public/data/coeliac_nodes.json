@@ -1,0 +1,32 @@
+{
+ "id": "coeliac_nodes",
+ "name": "Coeliac nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "coeliac_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Coeliac nodes",
+ "description": "COELIAC NODES\n\nThe coeliac nodes are located around the coeliac trunk and are the second filtration relay of the stomach, the duodenum, the liver, the gallbladder, the pancreas and the spleen. They efferent vessels form a part of the intestinal  trunk , the others go directly to the chyle cistern.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

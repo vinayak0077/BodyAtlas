@@ -1,0 +1,32 @@
+{
+ "id": "bv_vertebral_vein_r",
+ "name": "Vertebral vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_vertebral_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Vertebral vein",
+ "description": "VERTEBRAL VEIN\n\nThe vertebral vein is formed in the suboccipital triangle, from numerous small tributaries which spring from the internal vertebral venous plexuses and issue from the vertebral canal above the posterior arch of the atlas.\nThey unite with small veins from the deep muscles at the upper part of the back of the neck, and form a vessel which enters the foramen in the transverse process of the atlas, and descends, forming a dense plexus around the vertebral artery, in the canal formed by the transverse foramina of the upper six cervical vertebrae.\nThis plexus ends in a single trunk, which emerges from the transverse foramina of the sixth cervical vertebra, and opens at the root of the neck into the back part of the innominate vein near its origin, its mouth being guarded by a pair of valves.\nOn the right side, it crosses the first part of the subclavian artery.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Vertebral_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

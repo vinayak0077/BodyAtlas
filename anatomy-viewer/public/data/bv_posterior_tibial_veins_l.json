@@ -1,0 +1,32 @@
+{
+ "id": "bv_posterior_tibial_veins_l",
+ "name": "Posterior tibial veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_posterior_tibial_veins_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior tibial veins",
+ "description": "POSTERIOR TIBIAL VEIN(S)\n\nThe posterior tibial veins are veins of the leg in humans.",
+ "wiki_text": "They drain the posterior compartment of the leg and the plantar surface of the foot to the popliteal vein.\n\n== Structure ==\n\nThe posterior tibial veins receive blood from the medial and lateral plantar veins.\n\nThey drain the posterior compartment of the leg and the plantar surface of the foot to the popliteal vein, which it forms when it joins with the anterior tibial vein.\n\nThe posterior tibial vein is accompanied by an homonym artery, the posterior tibial artery, along its course.\n\nIt lies posterior to the medial malleolus in the ankle.\n\nThey receive the most important perforator veins: the Cockett perforators, superior, medial and inferior.\n\nhttps://en.wikipedia.org/wiki/Posterior_tibial_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

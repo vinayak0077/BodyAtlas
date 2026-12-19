@@ -1,0 +1,43 @@
+{
+  "id": "sesamoid_bones_of_foot_r",
+  "name": "Sesamoid bones of foot",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "sesamoid_bones_of_foot_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of foot",
+    "Bones of free part of lower limb",
+    "Bones of lower limb",
+    "Skeletal system"
+  ],
+  "text_from": "Sesamoid bones of foot",
+  "description": "In the foot—the first metatarsal bone usually has two sesamoid bones at its connection to the big toe (both within the tendon of flexor hallucis brevis).\n\nOne is found on the lateral side of the first metatarsal while the other is found on the medial side.",
+  "wiki_text": "In some people, only a single sesamoid is found on the first metatarsal bone.\n\nhttps://en.wikipedia.org/wiki/Sesamoid_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "oblique_head_of_adductor_hallucis_r",
+    "transverse_head_of_adductor_hallucis_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "dorsal_metatarsal_ligaments_r",
+ "name": "Dorsal metatarsal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "dorsal_metatarsal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal metatarsal ligaments",
+ "description": "DORSAL METATARSAL LIGAMENTS\n\nThe dorsal metatarsal ligaments are ligaments in the foot.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_metatarsal_ligaments",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

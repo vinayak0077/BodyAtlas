@@ -1,0 +1,39 @@
+{
+ "id": "br_orbital_gyri_frontomarginal_gyrus_and_sulcus_r",
+ "name": "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_orbital_gyri_frontomarginal_gyrus_and_sulcus_r",
+ "group": "Frontal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Frontal lobe"
+ ],
+ "text_from": "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+ "description": "ORBITAL GYRI\n\nThe inferior or orbital surface of the frontal lobe is concave, and rests on the orbital plate of the frontal bone.",
+ "wiki_text": "It is divided into four orbital gyri by a well-marked H-shaped orbital sulcus.\n\nThese are named, from their position, the medial, anterior, lateral, and posterior, orbital gyri.\n\nThe medial orbital gyrus presents a well-marked antero-posterior sulcus, the olfactory sulcus, for the olfactory tract; the portion medial to this is named the straight gyrus, and is continuous with the superior frontal gyrus on the medial surface.\n\n== Function ==\n\nBailey and Bremer reported that stimulation to the central end of the vagus nerve caused electrical activity in the inferior orbital surface (http://brain.oxfordjournals.org/cgi/pdf_extract/75/2/244)\n\nhttps://en.wikipedia.org/wiki/Orbital_gyri",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

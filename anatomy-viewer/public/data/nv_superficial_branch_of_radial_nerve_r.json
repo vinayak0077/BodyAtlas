@@ -1,0 +1,32 @@
+{
+ "id": "nv_superficial_branch_of_radial_nerve_r",
+ "name": "Superficial branch of radial nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_superficial_branch_of_radial_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superficial branch of radial nerve",
+ "description": "SUPERFICIAL BRANCH OF RADIAL NERVE\n\nThe superficial branch of the radial nerve passes along the front of the radial side of the forearm to the commencement of its lower third.",
+ "wiki_text": "It is a sensory nerve.\n\nIt lies at first slightly lateral to the radial artery, concealed beneath the Brachioradialis.\n\nIn the middle third of the forearm, it lies behind the same muscle, close to the lateral side of the artery.\n\nIt quits the artery about 7 cm. above the wrist, passes beneath the tendon of the Brachioradialis, and, piercing the deep fascia, divides into two branches: lateral and medial.\n\n== Structure ==\n\n=== Lateral branch ===\n\nThe lateral branch, the smaller, supplies the radial side of the thumb (by a digital nerve), the skin of the radial side and ball of the thumb, joining with the volar branch of the lateral antebrachial cutaneous nerve.\n\n=== Medial branch ===\n\nThe medial branch communicates, above the wrist, with the dorsal branch of the lateral antebrachial cutaneous, and, on the back of the hand, with the dorsal branch of the ulnar nerve.\n\nIt then divides into four digital nerves, which are distributed as follows: the first supplies the ulnar side of the thumb; the second, the radial side of the index finger; the third, the adjoining sides of the index and middle fingers; the fourth communicates with a filament from the dorsal branch of the ulnar nerve, and supplies the adjacent sides of the middle and ring fingers.\n\n== Clinical significance ==\n\nThe superficial branch of radial nerve is associated with an entrapment neuropathy called Wartenberg's syndrome.\n\nThe nerve may be compressed due to wearing a tight wristband, watch or bracelet.\n\nhttps://en.wikipedia.org/wiki/Superficial_branch_of_radial_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "supinator_r",
+  "name": "Supinator",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "supinator_r",
+  "group": null,
+  "hierarchy": [
+    "Deep part of posterior compartment of forearm",
+    "Posterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Supinator",
+  "description": "In human anatomy, the supinator is a broad muscle in the posterior compartment of the forearm, curved around the upper third of the radius.\n\nIts function is to supinate the forearm.",
+  "wiki_text": "== Structure ==\n\nSupinator consists of two planes of fibers, between which the deep branch of the radial nerve ls.\n\nThe two planes arise in common — the superficial one by tendinous (the initial portion of the muscle is actually just tendon) and the deeper by muscular fibers — from the supinator crest of the ulna, the lateral epicondyle of humerus, the radial collateral ligament, and the annular radial ligament.\n\nThe superficial fibers (pars superficialis) surround the upper part of the radius, and are inserted into the lateral edge of the radial tuberosity and the oblique line of the radius, as low down as the insertion of the pronator teres.\n\nThe upper fibers (pars profunda) of the deeper plane form a sling-like fasciculus, which encircles the neck of the radius above the tuberosity and is attached to the back part of its medial surface; the greater part of this portion of the muscle is inserted into the dorsal and lateral surfaces of the body of the radius, midway between the oblique line and the head of the bone.\n\nThe proximal aspect of the superficial head is known as the arcade of Frohse or the supinator arch.\n\n=== Innervation ===\n\nIt is innervated by the deep branch of the radial nerve.\n\nThe deep branch then becomes the posterior interosseous nerve upon exiting the supinator muscle.\n\nIts nerve roots are primarily from C6, with some C5 involvement.\n\nThere is also possible additional C7 innervation.\n\nThe radial nerve divides into deep and sensory superficial branches just proximal to the supinator muscle — an arrangement that can lead to entrapment and compression of the deep part, potentially resulting in selective paralysis of the muscles served by this nerve (the extensor muscles and the abductor pollicis longus.)\n\nMany possible causes are known for this nerve syndrome, known as supinator entrapment syndrome, including compression by various soft-tissued masses surrounding the nerve, and stress caused by repetitive supination and pronation.\n\n=== Variation ===\n\nThe deep radial nerve passes through the belly of supinator in 70% of cases and via the arcade of Frohse in remaining cases.\n\n== Function ==\n\nEncircling the radius, supinator brings the hand into the supinated position.\n\nIn contrast to the biceps brachii, it is able to do this in all positions of elbow flexion and extension.\n\nSupinator always acts together with biceps, except when the elbow joint is extended.\n\nIt is the most active muscle in forearm supination during unresisted supination, while biceps becomes increasingly active with heavy loading.\n\nSupination strength decreases by 64% if supinator is disabled by, for example, injury.\n\n== History ==\n\n=== Etymology ===\n\nThe term \"supinator\" can also refer more generally to a muscle that causes supination of a part of the body.\n\nIn older texts, the term \"supinator longus\" was used to refer to the brachioradialis, and \"supinator brevis\" was used to describe the muscle now known as the supinator.\n\nhttps://en.wikipedia.org/wiki/Supinator_muscle",
+  "origin": [
+    "Ulna"
+  ],
+  "insertion": [
+    "Radius"
+  ],
+  "origin_markers": [
+    "supinator__origin_r"
+  ],
+  "insertion_markers": [
+    "supinator__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "radius_r",
+    "ulna_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

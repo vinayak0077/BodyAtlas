@@ -1,0 +1,51 @@
+{
+  "id": "extensor_hallucis_longus_r",
+  "name": "Extensor hallucis longus",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "extensor_hallucis_longus_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Extensor hallucis longus",
+  "description": "EXTENSOR HALLUCIS LONGUS (MUSCLE)\n\nThe extensor hallucis longus muscle is a thin skeletal muscle, situated between the tibialis anterior and the extensor digitorum longus.",
+  "wiki_text": "It extends the big toe and dorsiflects the foot.\n\nIt also assists with foot eversion and inversion.\n\n== Structure ==\n\nThe extensor hallucis longus muscle arises from the anterior surface of the fibula for about the middle two-fourths of its extent, medial to the origin of the extensor digitorum longus muscle.\n\nIt also arises from the interosseous membrane of the leg to a similar extent.\n\nThe anterior tibial vessels and deep fibular nerve lie between it and the tibialis anterior.\n\nThe fibers pass downward, and end in a tendon, which occupies the anterior border of the muscle, passes through a distinct compartment in the cruciate crural ligament, crosses from the lateral to the medial side of the anterior tibial vessels near the bend of the ankle, and is inserted into the base of the distal phalanx of the great toe.\n\nOpposite the metatarsophalangeal articulation, the tendon gives off a thin prolongation on either side, to cover the surface of the joint.\n\nAn expansion from the medial side of the tendon is usually inserted into the base of the proximal phalanx.\n\n=== Nerve supply ===\n\nThe extensor hallucis longus muscle is supplied by the deep fibular nerve, a branch of common fibular nerve, which includes L4, L5, and S1 spinal nerve roots.\n\n=== Variations ===\n\nOccasionally united at its origin with the extensor digitorum longus.\n\nThe extensor ossis metatarsi hallucis, a small muscle, sometimes found as a slip from the extensor hallucis longus, or from the tibialis anterior, or from the extensor digitorum longus, or as a distinct muscle; it traverses the same compartment of the transverse ligament with the extensor hallucis longus.\n\n== Function ==\n\nThe extensor hallucis longus muscle extends the big toe, dorsiflects the foot, and also assists with foot eversion and inversion.\n\nhttps://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle",
+  "origin": [
+    "Fibula"
+  ],
+  "insertion": [
+    "Proximal phalanx of first finger of foot"
+  ],
+  "origin_markers": [
+    "extensor_hallucis_longus__origin_r"
+  ],
+  "insertion_markers": [
+    "extensor_hallucis_longus__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fibula_r",
+    "proximal_phalanx_of_first_finger_of_foot_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

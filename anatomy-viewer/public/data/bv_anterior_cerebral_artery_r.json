@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_cerebral_artery_r",
+ "name": "Anterior cerebral artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_cerebral_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior cerebral artery",
+ "description": "ANTERIOR CEREBRAL ARTERY\n\nThe anterior cerebral artery (ACA) is one of a pair of cerebral arteries that supplies oxygenated blood to most midline portions of the frontal lobes and superior medial parietal lobes of the brain.",
+ "wiki_text": "The two anterior cerebral arteries arise from the internal carotid artery and are part of the circle of Willis.\n\nThe left and right anterior cerebral arteries are connected by the anterior communicating artery.\nAnterior cerebral artery syndrome refers to symptoms that follow a stroke occurring in the area normally supplied by one of the arteries.\n\nIt is characterized by weakness and sensory loss in the lower leg and foot opposite to the lesion and behavioral changes.\n\n== Structure ==\n\nThe anterior cerebral artery is divided into 5 segments.\n\nIts smaller branches: the callosal (supracallosal) arteries are considered to be the A4 and A5 segments.\nA1 originates from the internal carotid artery and extends to the anterior communicating artery (AComm).\n\nThe anteromedial central (medial lenticulostriate) arteries arise from this segment as well as the AComm, which irrigates the caudate nucleus and the anterior limb of the internal capsule\nA2 extends from the AComm to the bifurcation forming the pericallosal and callosomarginal arteries.\n\nThe recurrent artery of Heubner (distal medial striate artery), which irrigates the internal capsule, usually arises at the beginning of this segment near the AComm.\n\nTwo branches arise from this segment:\nOrbitofrontal artery (medial frontal basal): Arises a small distance away from the AComm\nFrontopolar artery (polar frontal): Arises after the orbitofrontal, close to the curvature of A2 over the corpus callosum.\n\nIt can also originate from the callosal marginal.\nA3, also termed the pericallosal artery, is one of the (or the only) main terminal branches of the ACA, which extends posteriorly in the pericallosal sulcus to form the internal parietal arteries (superior, inferior) and the precuneal artery.\n\nThis artery may form an anastomosis with the posterior cerebral artery.\nCallosal marginal artery: A commonly present terminal branch of the ACA, which bifurcates from the pericallosal artery.\n\nThis artery in turn branches into the medial frontal arteries (anterior, intermediate, posterior), and the paracentral artery, with the cingulate branches arising throughout its length.\n\nDepending on anatomical variation, the callosal marginal artery may be none discrete or not be visible.\n\nIn the latter case, the branches mentioned will originate from the pericallosal artery.\n\nIn a study of 76 hemispheres, the artery was present in only 60% of the cases.\n\nAngiography studies cite that the vessel can be seen 67% or 50% of the time.\n\n=== Development ===\n\nThe anterior cerebral artery develops from a primitive anterior division of the internal carotid artery that initially supplies the optic and olfactory regions.\n\nThis anterior division, which appears at the twenty-eighth day of development, also forms the middle cerebral artery and the anterior choroidal artery.\n\nThe anterior cerebral arteries grow toward each other and form the anterior communicating artery at the 21–24 mm stage of the embryo.\n\n=== Variation ===\n\nThe anterior cerebral artery shows considerable variation.\n\nIn a study made using MRA, the most common variation was an underdeveloped A1 segment (5.6%), followed by the presence of an extra A2 segment (3%).\n\nIn 2% of cases there was only one A2 segment.\n\n== Function ==\n\nThe anterior cerebral artery supplies a part of the frontal lobe, specifically its medial surface and the upper border.\n\nIt also supplies the front four–fifths of the corpus callosum, and provides blood to deep structures such as the anterior limb of the internal capsule, part of the caudate nucleus, and the anterior part of the globus pallidus.\n\n== Clinical significance ==\n\n=== Occlusion ===\n\nStrokes that occur in a part of the artery prior to the anterior communicating usually do not produce many symptoms because of collateral circulation.\n\nIf a blockage occurs in the A2 segment or later, the following signs and symptoms may be noted:\nParalysis or weakness of the foot and leg on the opposite side, due to involvement of leg part of the motor cortex\nCortical sensory loss in the opposite foot and leg\nGait apraxia (impairment of gait and stance)\nAbulia, akinetic mutism, slowness and lack of spontaneity\nUrinary incontinence which usually occurs with bilateral damage in the acute phase\nFrontal cortical release reflexes: Contralateral grasp reflex, sucking reflex, paratonic rigidity\n\nhttps://en.wikipedia.org/wiki/Anterior_cerebral_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,39 @@
+{
+  "id": "external_intercostal_muscles_r",
+  "name": "External intercostal muscles",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "external_intercostal_muscles_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of thorax",
+    "Thoracic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "External intercostal muscles",
+  "description": "The external intercostal muscles, or external intercostals (Intercostales externi) are eleven in number on both sides.\n\n== Structure ==",
+  "wiki_text": "The muscles extend from the tubercles of the ribs behind, to the cartilages of the ribs in front, where they end in thin membranes, the external intercostal membranes, which are continued forward to the sternum.\n\nThese muscles work in unison when inhalation occurs.\n\nThe internal intercostal muscles relax while the external muscles contract causing the expansion of the chest cavity and an influx of air into the lungs.\n\nEach arises from the lower border of a rib, and is inserted into the upper border of the rib below.\n\nIn the two lower spaces they extend to the ends of the cartilages, and in the upper two or three spaces they do not quite reach the ends of the ribs.\n\nThey are thicker than the internal intercostals, and their fibers are directed obliquely downward and laterally on the back of the thorax, and downward, forward, and medially on the front.\n\n== Variations ==\n\nContinuation with the external oblique or serratus anterior: A supracostalis muscle, from the anterior end of the first rib down to the second, third or fourth ribs occasionally occurs.\n\nhttps://en.wikipedia.org/wiki/External_intercostal_muscles",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

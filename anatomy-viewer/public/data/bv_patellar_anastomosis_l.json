@@ -1,0 +1,32 @@
+{
+ "id": "bv_patellar_anastomosis_l",
+ "name": "Patellar anastomosis",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_patellar_anastomosis_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Patellar anastomosis",
+ "description": "PATELLAR ANASTOMOSIS/\nPATELLAR NETWORK\n\nThe patellar network (circulatory anastomosis around the knee-joint, patellar anastomosis, genicular anastomosis, articular vascular network of knee or rete articulare genus) is an intricate network of blood vessels around and above the patella, and on the contiguous ends of the femur and tibia, forming a superficial and a deep plexus.",
+ "wiki_text": "The superficial plexus is situated between the fascia and skin around about the patella, and forms three well-defined arches: \n    one, above the upper border of the patella, in the loose connective tissue over the Quadriceps femoris; \n    the other two, below the level of the patella, are situated in the fat behind the ligamentum patellæ.\n\nThe deep plexus, which forms a close net-work of vessels, lies on the lower end of the femur and upper end of the tibia around their articular surfaces, and sends numerous offsets into the interior of the joint.\n\nThe arteries which form this plexus are the inferior medial and superior medial genicular arteries, the inferior lateral and superior lateral genicular arteries, the descending genicular artery, the descending branch of lateral femoral circumflex artery, and the anterior tibial recurrent artery.\n\n== Clinical relevance ==\n\nThe genicular anastomosis provides collateral circulation to supply the leg when the knee is fully flexed.When the knee suffers a popliteal aneurysm, if the femoral artery has to be ligated surgically, blood can still reach the popliteal artery distal to the ligation via the genicular anastomosis.\n\nHowever, if flow in the femoral artery of a normal leg is suddenly disrupted, blood flow distally is rarely sufficient.\n\nThe reason for this is the fact that the genicular anastomosis is only present in a minority of individuals and is always undeveloped when disease in the femoral artery is absent.\n\nIllustrations of the genicular anastomosis in textbooks all appear to have been derived from the idealized image, shown in the sidebox, produced first by Gray's Anatomy in 1910.\n\nNeither the 1910 illustration, nor any subsequent version, was made of an anatomical dissection but rather from the writings of John Hunter (surgeon) and Astley Cooper which described the genicular anastomosis many years after ligation of the femoral artery for popliteal aneurysm.\n\nThe genicular anastomosis has not been demonstrated even with modern imaging techniques such as X-ray computed tomography or angiography.\n\nhttps://en.wikipedia.org/wiki/Patellar_network",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "lateral_aortic_nodes",
+ "name": "Lateral aortic nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "lateral_aortic_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral aortic nodes",
+ "description": "LATERAL AORTIC NODES\n\nThey are located on the left side of the abdominal aorta.",
+ "wiki_text": "Feneis 306.4",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

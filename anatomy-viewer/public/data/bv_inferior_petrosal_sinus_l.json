@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_petrosal_sinus_l",
+ "name": "Inferior petrosal sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_petrosal_sinus_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior petrosal sinus",
+ "description": "INFERIOR PETROSAL SINUS\n\nThe inferior petrosal sinuses are two small sinuses situated on the inferior border of the petrous part of the temporal bone, one on each side.",
+ "wiki_text": "Each inferior petrosal sinus drains the cavernous sinus into the internal jugular vein.\n\n== Structure ==\n\nThe inferior petrosal sinus is situated in the inferior petrosal sulcus, formed by the junction of the petrous part of the temporal bone with the basilar part of the occipital bone.\n\nIt begins below and behind the cavernous sinus and, passing through the anterior part of the jugular foramen, ends in the superior bulb of the internal jugular vein.\n\n== Function ==\n\nThe inferior petrosal sinus receives the internal auditory veins and also veins from the medulla oblongata, pons, and under surface of the cerebellum.\n\nhttps://en.wikipedia.org/wiki/Inferior_petrosal_sinus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

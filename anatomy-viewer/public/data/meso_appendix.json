@@ -1,0 +1,32 @@
+{
+ "id": "meso_appendix",
+ "name": "Meso-appendix",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "meso_appendix",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Meso-appendix",
+ "description": "MESO-APPENDIX\n\nThe mesentery becomes attached to the colon at the gastrointestinal margin and continues as the several regions of the mesocolon.",
+ "wiki_text": "The parts of the mesocolon take their names from the part of the colon to which they attach.\n\nThese are the transverse mesocolon attaching to the transverse colon, the sigmoid mesocolon attaching to the sigmoid colon, the mesoappendix attaching to the appendix, and the mesorectum attaching to the upper third of the rectum.\n\nhttps://en.wikipedia.org/wiki/Mesentery#Segments",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

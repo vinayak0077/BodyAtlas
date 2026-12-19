@@ -1,0 +1,38 @@
+{
+ "id": "br_interpeduncular_fossa_r",
+ "name": "Interpeduncular fossa",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_interpeduncular_fossa_r",
+ "group": "Midbrain",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Brainstem",
+  "Midbrain"
+ ],
+ "text_from": "Interpeduncular fossa",
+ "description": "INTERPEDUNCULAR FOSSA\n\nThe interpeduncular fossa is a somewhat rhomboid-shaped area of the base of the brain, limited in front by the optic chiasma, behind by the antero-superior surface of the pons, antero-laterally by the converging optic tracts, and postero-laterally by the diverging cerebral peduncles.",
+ "wiki_text": "The floor of interpeduncular fossa, from behind forward, are the posterior perforated substance, corpora mamillaria, tuber cinereum, infundibulum, and pituitary gland.\n\nContents of interpeduncular fossa include oculomotor nerve, and circle of Willis.\n\n== Anatomy ==\n\nThe interpeduncular fossa is located in the posterior portion of the brain, in the brain stem.\n\nIt has been found in humans and macaques, but not in rats or mice, showing that this is a relatively new evolutionary region.\n\n== Clinical significance ==\n\nThe most common locations for neurocutaneous melanosis have occurred along the interpeduncular fossa, ventral brainstem, upper cervical cord, and ventral lumbosacral cord.\n\nhttps://en.wikipedia.org/wiki/Interpeduncular_fossa",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

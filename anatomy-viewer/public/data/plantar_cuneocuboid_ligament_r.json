@@ -1,0 +1,32 @@
+{
+ "id": "plantar_cuneocuboid_ligament_r",
+ "name": "Plantar cuneocuboid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "plantar_cuneocuboid_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar cuneocuboid ligament",
+ "description": "PLANTAR CUNEOCUBOID LIGAMENT\n\nThe Plantar cuneocuboid ligament is a fibrous band that connects the plantar surfaces of the cuboid to the lateral surface of the cuneiform bones.",
+ "wiki_text": "== References ==\n\nhttps://en.wikipedia.org/wiki/Plantar_cuneocuboid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

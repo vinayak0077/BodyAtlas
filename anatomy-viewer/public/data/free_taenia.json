@@ -1,0 +1,32 @@
+{
+ "id": "free_taenia",
+ "name": "Free taenia",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "free_taenia",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Free taenia",
+ "description": "TAENIA COLI\n\nThe taeniae coli (also teniae coli or tenia coli) are three separate longitudinal ribbons (taeniae meaning ribbon in Latin) of smooth muscle on the outside of the ascending, transverse, descending and sigmoid colons.",
+ "wiki_text": "They are visible and can be seen just below the serosa or fibrosa.\n\nThere are three teniae coli: mesocolic, free and omental taeniae coli.\n\nThe teniae coli contract lengthwise to produce the haustra, the bulges in the colon.\nThe bands converge at the root of the vermiform appendix.\n\nAt the rectosigmoid junction, the taeniae spread out and unite to form the longitudinal muscle layer.\n\nIn the caecum, the ascending colon, the descending colon and sigmoid colon the positions of these bands are fixed.\n\nThe taenia libera, is placed anteriorly in the caecum, ascending, descending and sigmoid colon, but is placed inferiorly in the transverse colon.\n\nThe taenia mesocolica is present on the posteromedial surface of caecum, ascending, descending and sigmoid colon, but is placed posteriorly on transverse colon at the site of attachment of transverse mesocolon.\n\nThe taenia omentalis is situated posterolaterally in caecum, ascending, descending and sigmoid colon, but is situated on the anterosuperior surface of transverse colon where layers three and four of the greater omentum meet the transverse colon.\n\nThis change in position is due to the twist in transverse colon.\n\nThese bands correspond to the outer layer of the muscularis externa, in other portions of the digestive tract.\n\nThe teniae coli are regulated by the sacral nerves of the spinal cord, which are under control of the parasympathetic nervous system.\n\n== Diverticulosis ==\n\nSpaces between the circular bands of taeniae are weak points in the bowel, and are the sites of diverticulosis.\n\nMost diverticulosis occur in the sigmoid colon as it is the segment with the highest intraluminal pressure.\n\nDiverticulosis does not occur in the rectum as the tenia coli become a continuous muscular layer.\n\nDiverticulosis can then become diverticulitis if the patient develops inflammation of the diverticulosis, this whole spectrum of disease is called diverticular disease.\n\nhttps://en.wikipedia.org/wiki/Taenia_coli",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

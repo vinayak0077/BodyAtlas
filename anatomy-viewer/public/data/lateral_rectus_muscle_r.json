@@ -1,0 +1,40 @@
+{
+  "id": "lateral_rectus_muscle_r",
+  "name": "Lateral rectus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "lateral_rectus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Lateral rectus muscle",
+  "description": "The lateral rectus muscle is a muscle on the lateral side of the eye in the orbit.\n\nIt is one of six extraocular muscles that control the movements of the eye.",
+  "wiki_text": "The lateral rectus muscle is responsible for lateral movement of the eyeball, specifically abduction.\n\nAbduction describes the movement of the eye away from the midline (i.a. nose), allowing the eyeball to move horizontally in the lateral direction, bringing the pupil away from the midline of the body.\n\n== Structure ==\n\nThe lateral rectus muscle originates at the lateral part of the common tendinous ring, also known as the annular tendon.\n\nThe common tendinous ring is a tendinous ring that surrounds the optic nerve and serves as the origin for five of the seven extraocular muscles, excluding the inferior oblique muscle.\n\nThe lateral rectus muscle inserts into the temporal side of the eyeball.\n\nThis insertion is around 7 mm from the corneal limbus.\n\nIt has a width of around 10 mm.\n\n=== Nerve supply ===\n\nThe lateral rectus is the only muscle supplied by the abducens nerve (CN VI).\n\nThe neuron cell bodies are located in the abducens nucleus in the pons.\n\nThese neurons project axons as the abducens nerve which exit from the pontomedullary junction of the brainstem, travels through the cavernous sinus and enter the orbit through the superior orbital fissure.\n\nIt then enters the medial surface of the lateral rectus to innervate it.\n\n=== Relations ===\n\nThe insertion of the lateral rectus muscle is around 8 mm from the insertion of the inferior rectus muscle, around 7 mm from the insertion of the superior rectus muscle, and around 10 mm from the corneal limbus.\n\n== Function ==\n\nThe lateral rectus muscle abducts the eye, turning the eye laterally in the orbit.\n\n== Clinical significance ==\n\nA sixth nerve palsy, also known as abducens nerve palsy, is a neurological defect that results from a damaged or impaired abducens nerve.\n\nThis damage can stem from stroke, trauma, tumor, inflammation, and infection.\n\nDamage to the abducens nerve by trauma can be caused by any type of trauma that causes elevated intracranial pressure; including hydrocephalus, traumatic brain injury with intracranial bleeding, tumors, and lesions along the nerve at any point between the pons and lateral rectus muscle in orbit.\n\nThis defect can result in horizontal double vision and reduced lateral movement.\n\nThe lateral rectus muscle will be denervated and paralyzed and the patient will be unable to abduct the eye.\n\nFor example, if the left abducens nerve is damaged, the left eye will not abduct fully.\n\nWhile attempting to look straight ahead, the left eye will be deviated medially towards the nose due to the unopposed action of the medial rectus of the eye.\n\nProper function of the lateral rectus is tested clinically by asking the patient to look laterally.\n\nDepending on the underlying cause of the lateral rectus palsy, some improvement may occur naturally over time.\n\nWhile the prognosis for a lateral rectus palsy onset by a viral illness is generally positive, the prognosis for an onset of trauma or tumor is quite poor.\n\nUltimately, nerves are not very good at regenerating or healing themselves, so if the damage is severe there will be permanent damage.\n\nIn addition, another disorder associated with the lateral rectus muscle is Duane Syndrome.\n\nThis syndrome occurs when the sixth cranial nerve which controls the lateral rectus muscle does not develop properly.\n\nIt is believed that Duane Syndrome is a result of a disturbance of normal embryonic development due to a genetic or an environmental factor.\n\nhttps://en.wikipedia.org/wiki/Lateral_rectus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "iliococcygeus_muscle_r",
+  "name": "Iliococcygeus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Pelvic part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "iliococcygeus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Levator ani",
+    "Pelvic diaphragm",
+    "Muscles of pelvis",
+    "Pelvic part of muscular system"
+  ],
+  "text_from": "Iliococcygeus muscle",
+  "description": "The levator ani is made up of 3 parts:\n\n-Iliococcygeus muscle",
+  "wiki_text": "-Pubococcygeus muscle\n\n-Puborectalis muscle\n\nThe iliococcygeus arises from the inner side of the ischium (the lower and back part of the hip bone) and from the posterior part of the tendinous arch of the obturator fascia, and is attached to the coccyx and anococcygeal body; it is usually thin, and may be absent, or be largely replaced by fibrous tissue.\n\nAn accessory slip at its posterior part is sometimes named the iliosacralis.\n\nhttps://en.wikipedia.org/wiki/Levator_ani",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "levator_ani__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

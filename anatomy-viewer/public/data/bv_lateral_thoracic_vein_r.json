@@ -1,0 +1,32 @@
+{
+ "id": "bv_lateral_thoracic_vein_r",
+ "name": "Lateral thoracic vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_lateral_thoracic_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral thoracic vein",
+ "description": "LATERAL THORACIC VEIN\n\nThe lateral thoracic vein (sometimes debatably referred to as the long thoracic vein) is a tributary of the axillary vein.",
+ "wiki_text": "It runs with the lateral thoracic artery and drains the Serratus anterior muscle and the Pectoralis major muscle.\nNormally, the thoracoepigastric vein exists between this vein and superficial epigastric vein (a tributary of femoral vein), to act as a shunt for blood if the portal system (through the liver) develops hypertension or a blockage.\n\nhttps://en.wikipedia.org/wiki/Lateral_thoracic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

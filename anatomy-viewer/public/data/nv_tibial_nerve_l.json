@@ -1,0 +1,32 @@
+{
+ "id": "nv_tibial_nerve_l",
+ "name": "Tibial nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_tibial_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Tibial nerve",
+ "description": "TIBIAL NERVE\n\nThe tibial nerve is a branch of the sciatic nerve.",
+ "wiki_text": "The tibial nerve passes through the popliteal fossa to pass below the arch of soleus.\n\n== Structure ==\n\n=== Popliteal fossa ===\n\nThe tibial nerve is the larger terminal branch of the sciatic nerve with root values of L4, L5, S1, S2, and S3.\n\nIt lies superficial (or posterior) to the popliteal vessels, extending from the superior angle to the inferior angle of the popliteal fossa, crossing the popliteal vessels from lateral to medial side.\n\nIt gives off branches as shown below:\nMuscular branches - Muscular branches arise from the distal part of the popliteal fossa.\n\nIt supplies the medial and lateral heads of gastrocnemius, soleus, plantaris and popliteus muscles.\n\nNerve to popliteus crosses the popliteus muscle, runs downwards and laterally, winds around the lower border of the popliteus to supply the deep (or anterior) surface of the popliteus.\n\nThis nerve also supplies the tibialis posterior muscle, superior tibiofibular joint, tibia bone, interosseous membrane of leg, and the inferior tibiofibular joint.\nCutaneous branches - Tibial nerve also gives off a cutaneous nerve called the medial sural nerve from the middle of the popliteal fossa and exits at the inferior angle.\n\nIt supplies the skin of the lower half of the back of the leg and lateral border of the foot until the tip of the little toe.\nArticular branches - There are three articular branches arises from the upper part of the fossa: superior medial genicular nerve (located on the surface of medial condyle of femur, middle genicular nerve (pierces the posterior capsule of the knee joint to supply the structures located in the intercondylar notch of the femur, and inferior genicular nerve (runs along the upper border of the popliteus to reach the medial condyle of tibia).\n\n=== Back of the leg ===\n\nAt the inferior angle of the popliteal fossa, tibial nerve passes deep to the tendinous arch of soleus to enter the back of the leg.\n\nIn the leg, it runs downwards and medially to reach the posteromedial side of the ankle, midway between the medial malleolus and medial tubercle of the calcaneum.\n\nIt terminates deep to the flexor retinaculum at the origin of the abductor hallucis by dividing into medial and lateral plantar nerves to supply the foot.\n\nThe tibial nerve gives off several branches to supply the back of the leg:\nMuscular branches - Supplies tibialis posterior, flexor digitorum longus, flexor hallucis longus, and deep part of soleus.\nCutaneus branches - The medial calcaneal nerve pierces the flexor retinaculum to supply the skin of the back and lower surface of the heel.\nArticular branches - Supplies the ankle joint\n\n=== Foot ===\n\nIn the foot, the nerve terminates by dividing into medial and lateral plantar branches.\n\nMedial plantar nerve - It is the larger terminal branch of the tibial nerve.\n\nIt passes between the abductor hallucis and flexor digitorum brevis to divide further into branches.\n\nIts distribution resembles to that of the distribution of median nerve in the hand.\n\nIts muscular branches supply the abductor hallucis, the flexor digitorum brevis, the flexor hallucis brevis and the first lumbrical.\n\nCutaneous distribution of the medial plantar nerve supplies the medial sole and medial three and one half toes through four digital branches.\n\nEach digital branch give off a dorsal branch to supply the nail beds on the dorsum.\n\nThis nerve also gives off articular branches to supply the bones of the tarsus and metatarsus.\nLateral plantar nerve - It is the smaller terminal branch of the tibial nerve.\n\nIt courses laterally and forward until the base of fifth metatarsal bone, where it divides into superficial and deep branches.\n\nIts distribution resembles to the distribution of ulnar nerve in the hand.\n\nThe main trunk of the nerve supplies two muscles: flexor digitorum accessorius and abductor digiti minimi.\n\nThis nerve also supplies the skin of the sole.\n\nThe superficial branch is divided into medial and lateral branches.\n\nThe lateral branch supplies three muscles: flexor digiti minimi, 3rd and 4th interossei, and the skin over the lateral side of the toe.\n\nThe medial branch communicates with the medial plantar nerve and supplies the skin over the fourth interdigital cleft.\n\nThe deep branch supplies the 2nd, 3rd, and 4th lumbricals, first and second plantar interossei and adductor hallucis.\n\n=== Clinical Significance ===\n\nDamage to the tibial nerve is rare, and is often a result of direct trauma, entrapment through narrow space or compression for long period of time.\n\nDamage results in loss of plantar flexion, loss of flexion of toes and weakened inversion (The tibialis anterior can still invert the foot).\n\nhttps://en.wikipedia.org/wiki/Tibial_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

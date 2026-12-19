@@ -1,0 +1,51 @@
+{
+  "id": "omohyoid_muscle_r",
+  "name": "Omohyoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "omohyoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Infrahyoid muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Omohyoid muscle",
+  "description": "The omohyoid muscle is a muscle that depresses the hyoid.\n\nIt is located in the front of the neck, and consists of two bellies separated by an intermediate tendon.",
+  "wiki_text": "The omohyoid muscle is proximally attached to the scapula and distally attached to the hyoid bone, stabilising it.\n\nIts superior belly serves as the most lateral member of the infrahyoid muscles, located lateral to both the sternothyroid muscles and the thyrohyoid muscles.\n\n== Structure ==\n\nThe omohyoid muscle arises from the upper border of the scapula, inserting into the lower border of the body of the hyoid bone.\n\nIt has two separate bellies, superior and inferior:\n\n-The inferior belly forms a flat, narrow fasciculus, which inclines forward and slightly upward across the lower part of the neck, being bound down to the clavicle by a fibrous expansion; it then passes behind the sternocleidomastoid, becomes tendinous and changes its direction, forming an obtuse angle.\n\n-The superior belly passes almost vertically upward, close to the lateral border of the sternohyoid, to be inserted into the lower border of the body of the hyoid bone, lateral to the insertion of the sternohyoid.\n\n-The central tendon of this muscle varies much in length and form, and is held in position by a process of the deep cervical fascia, which sheaths it, and is prolonged down to be attached to the clavicle and first rib; it is by this means that the angular form of the muscle is maintained.\n\nThe tendon overlies the internal jugular vein, and can be used as a landmark for this vein during surgery.\n\n=== Variation ===\n\nThe omohyoid muscle may be doubled or completely absent in some people.\n\nIt may originate from the clavicle rather than the scapula.It occasionally arises from the superior transverse scapular ligament, which crosses the scapular notch, its extent of attachment to the scapula varying from a few millimetres to 2.5 cm.\n\n=== Innervation ===\n\nThe omohyoid is innervated by a branch of the cervical plexus, the ansa cervicalis.\n\nThe inferior belly of the omohyoid is innervated by the three cervical branches (C1-C3) that make up the ansa cervicalis, while the superior belly is innervated by the superior root of ansa cervicalis which contains only fibers from the first cervical spinal nerves (C1).\n\n== Examination of the neck ==\n\nThe inferior belly of the omohyoid divides the posterior triangle of the neck into an upper or occipital triangle and a lower or subclavian triangle.\n\nIts superior belly divides the anterior triangle into an upper carotid triangle and a lower muscular triangle.\n\n== Name ==\n\nThe name \"omohyoid\" derives from the Greek \"omos\" meaning shoulder, giving one of its attachments, and \"hyoid\", giving the other attachment – the hyoid bone.\n\nhttps://en.wikipedia.org/wiki/Omohyoid_muscle",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [
+    "Hyoid bone"
+  ],
+  "origin_markers": [
+    "omohyoid_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "omohyoid_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hyoid_bone_u",
+    "scapula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "epicranial_aponeurosis_r",
+  "name": "Epicranial aponeurosis",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "epicranial_aponeurosis_r",
+  "group": null,
+  "hierarchy": [
+    "Epicranius muscle",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Epicranial aponeurosis",
+  "description": "The epicranial aponeurosis (aponeurosis epicranialis, galea aponeurotica) is an aponeurosis (a tough layer of dense fibrous tissue).\n\nIt covers the upper part of the skull in humans and many other animals.",
+  "wiki_text": "== Structure ==\n\nIn humans, the epicranial aponeurosis originates from the external occipital protuberance and highest nuchal lines of the occipital bone.\n\nIt merges with the occipitofrontalis muscle.\n\nIn front, it forms a short and narrow prolongation between its union with the frontalis muscle (the frontal part of the occipitofrontalis muscle).\n\nOn either side, the epicranial aponeurosis attaches to the anterior auricular muscles and the superior auricular muscles.\n\nHere it is less aponeurotic, and is continued over the temporal fascia to the zygomatic arch as a layer of laminated areolar tissue.\n\nIt is closely connected to the integument by the firm, dense, fibro-fatty layer which forms the superficial fascia of the scalp.\n\nIt is attached to the pericranium by loose cellular tissue, which allows the aponeurosis, carrying with it the integument, to move through a considerable distance.\n\n== Clinical significance ==\n\nSubgaleal haemorrhage is defined as bleeding between the epicranial aponeurosis and the skull.\n\nConservative management is usually appropriate for these, as there is little risk of further damage to surrounding structures.\n\n== History ==\n\nThe epicranial aponeurosis is also known as the aponeurosis epicranialis (from Latin), and the galea aponeurotica.\n\nhttps://en.wikipedia.org/wiki/Epicranial_aponeurosis",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

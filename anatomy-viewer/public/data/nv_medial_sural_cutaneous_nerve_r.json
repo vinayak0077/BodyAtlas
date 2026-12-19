@@ -1,0 +1,32 @@
+{
+ "id": "nv_medial_sural_cutaneous_nerve_r",
+ "name": "Medial sural cutaneous nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_medial_sural_cutaneous_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Medial sural cutaneous nerve",
+ "description": "MEDIAL SURAL CUTANEOUS NERVE\n\nThe medial sural cutaneous nerve is a sensory nerve of the leg. It supplies part of the medial side of the leg.",
+ "wiki_text": "==Structure==\n\nThe medial sural cutaneous nerve originates from the posterior aspect of the tibial nerve of the sciatic nerve.\n\nIt descends between the two heads of the gastrocnemius muscle.\n\nAround the middle of the back of the leg, it pierces the deep fascia to become superficial.\n\nIt unites with the lateral sural cutaneous nerve to form the sural nerve.\n\nhttps://en.wikipedia.org/wiki/Medial_sural_cutaneous_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_plantar_venous_arch_l",
+ "name": "Plantar venous arch",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_plantar_venous_arch_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar venous arch",
+ "description": "PLANTAR VENOUS ARCH\n\nThe four plantar metatarsal veins run backward in the metatarsal spaces, communicate, by means of perforating veins, with the veins on the dorsum of the foot, and unite to form the plantar venous arch (or deep plantar venous arch) which lies alongside the plantar arterial arch.\nFrom the deep plantar venous arch the medial and lateral plantar veins run backward close to the corresponding arteries and, after communicating with the great and small saphenous veins, unite behind the medial malleolus to form the posterior tibial veins.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Plantar_venous_arch",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

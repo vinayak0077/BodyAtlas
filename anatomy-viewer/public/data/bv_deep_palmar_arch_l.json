@@ -1,0 +1,32 @@
+{
+ "id": "bv_deep_palmar_arch_l",
+ "name": "Deep palmar arch",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_deep_palmar_arch_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep palmar arch",
+ "description": "DEEP PALMAR ARCH\n\nThe deep palmar arch (deep volar arch) is an arterial network found in the palm.",
+ "wiki_text": "It is usually primarily formed from the terminal part of the radial artery.\n\nThe ulnar artery also contributes through an anastomosis.\n\nThis is in contrast to the superficial palmar arch, which is formed predominantly by the ulnar artery.\n\n== Structure ==\n\nThe deep palmar arch is usually primarily formed from the radial artery.\n\nThe ulnar artery also contributes through an anastomosis.The deep palmar arch lies upon the bases of the metacarpal bones and on the interossei of the hand.\n\nIt is deep to the oblique head of the adductor pollicis muscle, the flexor tendons of the fingers, and the lumbricals of the hand.\nAlongside of it, but running in the opposite direction—toward the radial side of the hand—is the deep branch of the ulnar nerve.\nThe superficial palmar arch is more distally located than the deep palmar arch.\n\nIf one were to fully extend the thumb and draw a line from the distal border of the thumb across the palm, this would be the level of the superficial palmar arch (Boeckel's line).\n\nThe deep palmar arch is about a finger width proximal to this.\n\nThe connection between the deep and superficial palmar arterial arches is an example of anastomosis.\n\nThis anastomosis can be tested for using Allen's test.\nThe palmar metacarpal arteries arise from the deep palmar arch.\n\n== Function ==\n\nThe deep palmar arch supplies the thumb and the lateral side of the index finger.\n\n== Additional Images ==\n\nhttps://en.wikipedia.org/wiki/Deep_palmar_arch",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

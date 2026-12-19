@@ -1,0 +1,56 @@
+{
+  "id": "pectoralis_minor_muscle_r",
+  "name": "Pectoralis minor muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "pectoralis_minor_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of thorax",
+    "Thoracic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Pectoralis minor muscle",
+  "description": "PECTORALIS MINOR (MUSCLE)\n\nPectoralis minor muscle is a thin, triangular muscle, situated at the upper part of the chest, beneath the pectoralis major in the human body.",
+  "wiki_text": "== Structure ==\n\n=== Attachments ===\n\nPectoralis minor muscle arises from the upper margins and outer surfaces of the third, fourth, and fifth ribs, near their costal cartilages and from the aponeuroses covering the intercostalis.\n\nThe fibers pass superior and lateral and converge to form a flat tendon.\n\nThis tendon inserts onto the medial border and upper surface of the coracoid process of the scapula.\n\n=== Relations ===\n\nPectoralis minor muscle forms part of the anterior wall of the axilla.\n\nIt is covered anteriorly (superficially) by the clavipectoral fascia.\n\nThe medial pectoral nerve pierces the pectoralis minor and the clavipectoral fascia.\n\nIn attaching to the coracoid process, the pectoralis minor forms a 'bridge' - structures passing into the upper limb from the thorax will pass directly underneath.Axillary nodes are classified according to their positions relative to the pectoralis minor muscle.\n\nLevel 1 are lateral, Level 2 are deep, Level 3 are medial.\n\nThe pectoralis minor divides the axillary artery into three parts (in contrary sequence compared to the nodes) - first part medial, second part deep/posterior, third part lateral in relation to the pectoralis minor.\n\n=== Variations ===\n\nThe origin is from the second, third and fourth or fifth ribs.\n\nThe tendon of insertion may extend over the coracoid process to the greater tubercle.\n\nIt may be split into several parts.\n\nAbsence of this muscle is rare but happens with certain uncommon diseases, such as the Poland syndrome.\n\n== Function ==\n\nPectoralis minor muscle depresses the point of the shoulder, drawing the scapula superior, towards the thorax, and throwing its inferior angle posteriorly.\n\nhttps://en.wikipedia.org/wiki/Pectoralis_minor",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [
+    "Fifth rib",
+    "Fourth rib",
+    "Third rib"
+  ],
+  "origin_markers": [
+    "pectoralis_minor_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "pectoralis_minor_muscle__insertion2_r",
+    "pectoralis_minor_muscle__insertion_r",
+    "pectoralis_minor_muscle__insertion1_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fifth_rib_r",
+    "fourth_rib_r",
+    "scapula_r",
+    "third_rib_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

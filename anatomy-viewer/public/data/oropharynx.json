@@ -1,0 +1,32 @@
+{
+ "id": "oropharynx",
+ "name": "Oropharynx",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "oropharynx",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Oropharynx",
+ "description": "OROPHARYNX\n\nThe oropharynx lies behind the oral cavity, extending from the uvula to the level of the hyoid bone.",
+ "wiki_text": "It opens anteriorly, through the isthmus faucium, into the mouth, while in its lateral wall, between the palatoglossal arch and the palatopharyngeal arch, is the palatine tonsil.\n\nThe anterior wall consists of the base of the tongue and the epiglottic vallecula; the lateral wall is made up of the tonsil, tonsillar fossa, and tonsillar (faucial) pillars; the superior wall consists of the inferior surface of the soft palate and the uvula.\n\nBecause both food and air pass through the pharynx, a flap of connective tissue called the epiglottis closes over the glottis when food is swallowed to prevent aspiration. The oropharynx is lined by non-keratinized squamous stratified epithelium.\n\nThe HACEK organisms (Haemophilus, Actinobacillus actinomycetemcomitans, Cardiobacterium hominis, Eikenella corrodens, Kingella) are part of the normal oropharyngeal flora, which grow slowly, prefer a carbon dioxide-enriched atmosphere, and share an enhanced capacity to produce endocardial infections, especially in young children.\n\nFusobacterium is a pathogen",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

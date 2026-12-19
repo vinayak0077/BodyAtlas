@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_jugular_vein_r",
+ "name": "Anterior jugular vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_jugular_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior jugular vein",
+ "description": "ANTERIOR JUGULAR VEIN\n\nThe anterior jugular vein is a vein in the neck.",
+ "wiki_text": "== Structure ==\n\nThe anterior jugular vein lies lateral to the cricothyroid ligament.\n\nIt begins near the hyoid bone by the confluence of several superficial veins from the submandibular region.\n\nIts tributaries are some laryngeal veins, and occasionally a small thyroid vein.\n\nIt descends between the median line and the anterior border of the sternocleidomastoid muscle, and, at the lower part of the neck, passes beneath that muscle to open into the termination of the external jugular vein, or, in some instances, into the subclavian vein.\n\nJust above the sternum the two anterior jugular veins communicate by a transverse trunk, the venous jugular arch, which receive tributaries from the inferior thyroid veins; each also communicates with the internal jugular.\n\nThere are no valves in this vein.\n\nThe pretracheal lymph nodes follow the anterior jugular vein on each side of the midline.\n\n=== Variation ===\n\nThe anterior jugular vein varies considerably in size, bearing usually an inverse proportion to the external jugular.\n\nMost frequently, there are two anterior jugulars, a right and left.\n\nHowever, there is sometimes only one.\n\nA duplicate anterior jugular vein may be present on one side, which may cross over the midline.\n\n== Clinical significance ==\n\n=== Ultrasound ===\n\nThe anterior jugular vein, if present, is easily identified using ultrasound of the neck.\n\n=== Tracheotomy ===\n\nThe anterior jugular vein may be damaged during tracheotomy, causing significant bleeding.\n\nThe significant variation in vein course, such as duplicate veins, creates this risk.\n\nPerforming a midline incision helps to avoid the anterior jugular vein.\n\nhttps://en.wikipedia.org/wiki/Anterior_jugular_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sinus_of_sphenoid_bone_u",
+  "name": "Sinus of sphenoid bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "sinus_of_sphenoid_bone_u",
+  "group": null,
+  "hierarchy": [
+    "Sphenoid bone",
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Sinus of sphenoid bone",
+  "description": "The sphenoid sinus is one of the four paired paranasal sinuses that is contained within the body of the sphenoid bone. The sphenoid sinuses vary in size and shape, and owing to the lateral displacement of the intervening septum, which may insert on the carotid canal, they are rarely symmetrical. They cannot be palpated during an extraoral examination.\n\nThe following are their average measurements: vertical height, 2.2 cm; transverse breadth, 2 cm; antero-posterior depth, 2.2 cm.",
+  "wiki_text": "STRUCTURE\n\nWhen exceptionally large the sphenoid sinuses may extend into the roots of the pterygoid processes or great wings, and may invade the basilar part of the occipital bone.\n\nEach sinus opens into the roof of the nasal cavity via apertures on the posterior wall of the sphenoethmoidal recess directly above the choana. The apertures are located high on the anterior walls of the sinuses themselves.\n\nDEVELOPMENT\n\nThey are not present at birth, they slowly develop with the growth of the skull. Just after puberty the sinuses finish development.\n\nNERVE SUPPLY\n\nThe mucous membrane receives sensory innervation by the posterior ethmoidal nerves (branch of the ophthalmic nerve), and postganglionic parasympathetic fibers of the facial nerve that synapsed at the pterygopalatine ganglion which controls secretion of mucus.\n\nhttps://en.wikipedia.org/wiki/Sphenoid_sinus",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_chorda_tympani_r",
+ "name": "Chorda tympani",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_chorda_tympani_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Chorda tympani",
+ "description": "CHORDA TYMPANI\n\nThe chorda tympani is a branch of the facial nerve that originates from the taste buds in the front of the tongue, runs through the middle ear, and carries taste messages to the brain.",
+ "wiki_text": "It joins the facial nerve (cranial nerve VII) inside the facial canal, at the level where the facial nerve exits the skull via the stylomastoid foramen, but exits through the petrotympanic fissure and descends in the infratemporal fossa.\n\nThe chorda tympani is part of one of three cranial nerves that are involved in taste.\n\nThe taste system involves a complicated feedback loop, with each nerve acting to inhibit the signals of other nerves.\n\n== Structure ==\n\nThe chorda tympani exits the cranial cavity through the internal acoustic meatus along with the facial nerve, then it travels through the middle ear, where it runs from posterior to anterior across the tympanic membrane.\n\nIt passes between the malleus and the incus, on the medial surface of the neck of the malleus.\nThe nerve continues through the petrotympanic fissure, after which it emerges from the skull into the infratemporal fossa.\n\nIt soon joins the pathway of the larger lingual nerve, a branch of the mandibular nerve.\nThe fibers of the chorda tympani travel with the lingual nerve to the submandibular ganglion.\nHere, the preganglionic fibers of the chorda tympani synapse with postganglionic fibers which go on to innervate the submandibular and sublingual salivary glands.\nSpecial sensory (taste) fibers also extend from the chorda tympani to the anterior 2/3 of the tongue via the lingual nerve.\n\n== Function ==\n\nThe chorda tympani carries two types of nerve fibers from their origin with the facial nerve to the lingual nerve that carries them to their destinations:\n\nSpecial sensory fibers providing taste sensation from the anterior two-thirds of the tongue.\nPresynaptic parasympathetic fibers to the submandibular ganglion, providing secretomotor innervation to two salivary glands: the submandibular gland and sublingual gland and to the vessels of the tongue, which when stimulated, cause a dilation of blood vessels of the tongue.\n\n=== Taste ===\n\nThere are similarities between the tastes the chorda tympani picks up in sweeteners between mice and primates, but not rats.\n\nRelating research results to humans is therefore not always consistent.Sodium chloride is detected and recognized most by the chorda tympani nerve.\n\nThe recognition and responses to sodium chloride in the chorda tympani is mediated by amiloride-sensitive sodium channels. \nThe chorda tympani has a relatively low response to quinine and varied responses to hydrochloride.\n\nThe chorda tympani is less responsive to sucrose than is the greater superficial petrosal nerve.\n\n=== Chorda tympani transection ===\n\nThe chorda tympani nerve carries its information to the nucleus of the solitary tract, and shares this area with the greater superficial petrosal and glossopharyngeal nerves.\n\nWhen the greater superficial petrosal and glossopharyngeal nerves are cut, regardless of age, the chorda tympani nerve takes over the space in the terminal field.\n\nThis takeover of space by the chorda tympani is believed to be the nerve reverting to its original state before competition and pruning. \nThe chorda tympani, as part of the peripheral nervous system, is not as plastic in early ages.\n\nIn a study done by Hosley et al. and a study done by Sollars, it has been shown that when the nerve is cut at a young age, the related taste buds are not likely to grow back to full strength. \nIn a bilateral transection of the chorda tympani in mice, the preference for sodium chloride increases compared to before the transection.\n\nAlso avoidance of higher concentrations of sodium chloride is eliminated.\n\nThe amiloride-sensitive channels responsible for salt recognition and response is functional in adult rats but not neonatal rats.\n\nThis explains part of the change in preference of sodium chloride after a chorda tympani transection.\nThe chorda tympani innervates the fungiform papillae on the tongue.\n\nAccording to a study done by Sollars et al. in 2002, when the chorda tympani has been transected early in postnatal development some of the fungiform papillae undergo a structural change to become more “filliform-like”.\n\nWhen some of the other papillae grow back, they do so without a pore.\n\n== Dysfunction ==\n\nInjury to the chorda tympani nerve leads to loss or distortion of taste from anterior 2/3 of tongue.\n\nHowever, taste from the posterior 1/3 of tongue (supplied by the glossopharyngeal nerve) remains intact.\nThe chorda tympani appears to exert a particularly strong inhibitory influence on other taste nerves, as well as on pain fibers in the tongue.\n\nWhen the chorda tympani is damaged, its inhibitory function is disrupted, leading to less inhibited activity in the other nerves.\n\nhttps://en.wikipedia.org/wiki/Chorda_tympani",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

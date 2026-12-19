@@ -1,0 +1,32 @@
+{
+ "id": "internal_intercostal_membrane_r",
+ "name": "Internal intercostal membrane",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "internal_intercostal_membrane_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Internal intercostal membrane",
+ "description": "INTERNAL INTERCOSTAL MEMBRANE\n\nThe internal or posterior intercostal membrane is an aponeurosis located between the ribs and is a continuation of the internal intercostal muscles.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

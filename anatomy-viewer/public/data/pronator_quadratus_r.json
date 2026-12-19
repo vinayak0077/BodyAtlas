@@ -1,0 +1,51 @@
+{
+  "id": "pronator_quadratus_r",
+  "name": "Pronator quadratus",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "pronator_quadratus_r",
+  "group": null,
+  "hierarchy": [
+    "Deep part of anterior compartment of forearm",
+    "Anterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Pronator quadratus",
+  "description": "PRONATOR QUADRATUS (MUSCLE)\n\nPronator quadratus is a square-shaped muscle on the distal forearm that acts to pronate (turn so the palm faces downwards) the hand.",
+  "wiki_text": "== Structure ==\n\nIts fibres run perpendicular to the direction of the arm, running from the most distal quarter of the anterior ulna to the distal quarter of the radius.\n\nIt has two heads: the superficial head originates from the anterior distal aspect of the diaphysis (shaft) of the ulna and inserts into the anterior distal diaphysis of the radius, as well as its anterior metaphysis.\n\nThe deep head has the same origin, but inserts proximal to the ulnar notch.\n\nIt is the only muscle that attaches only to the ulna at one end and the radius at the other end.\n\nArterial blood comes via the anterior interosseous artery.\n\n=== Innervation ===\n\nPronator quadratus muscle is innervated by the anterior interosseous nerve, a branch of the median nerve.\n\n== Function ==\n\nWhen pronator quadratus contracts, it pulls the lateral side of the radius towards the ulna, thus pronating the hand.\n\nIts deep fibers serve to keep the two bones in the forearm bound together.\n\nMoreover, this muscle can be absent in some humans, however, that does not affect the action of pronation very notably, as the pronator teres does the major role in that action.\n\n== Spinal tracts ==\n\nThe lateral corticospinal tract is responsible for the motor pathway of the pronator quadratus.\n\nThis tract begins in the precentral gyrus of the motor cortex where a signal is transmitted from the upper motor nerve through the progression tracts of the internal capsule and through the cerebral peduncles of the midbrain.\n\nIt decussates in the medulla and travels down the lateral corticospinal tract in the lateral column of the spinal cord.\n\nIt then decussates in the spinal cord and synapses at the anterior horn to the lower motor neurons of the skeletal muscles.\n\nThe cuneate fasciculus tract is responsible for the sensation of the pronator quadratus position and movement, deep touch, visceral pain, and vibration.\n\nThis tract begins in the dorsal nerve root where the signal is transmitted through the dorsal horn and up the posterior column of the spinal cord.\n\nIt synapses with an interneuron in the gracile nucleus.\n\nIt then decussates in the medial lemniscus of the medulla, travels through the cuneate nucleus and through the medial lemniscus of the midbrain to synapse in the thalamus.\n\nIt synapses with a third order neuron and transmits the signal to the postcentral gyrus of the somesthetic cortex.\n\nThis could apply to any muscle in the upper limb and not specific to this muscle.\n\nhttps://en.wikipedia.org/wiki/Pronator_quadratus_muscle",
+  "origin": [
+    "Ulna"
+  ],
+  "insertion": [
+    "Radius"
+  ],
+  "origin_markers": [
+    "pronator_quadratus__origin_r"
+  ],
+  "insertion_markers": [
+    "pronator_quadratus__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "radius_r",
+    "ulna_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

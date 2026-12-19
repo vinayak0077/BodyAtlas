@@ -1,0 +1,32 @@
+{
+ "id": "right_gastro_omental_nodes",
+ "name": "Right gastro-omental nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "right_gastro_omental_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right gastro-omental nodes",
+ "description": "RIGHT GASTRO-OMENTAL NODES\n\nThe right and left gastro-omental nodes are located on the great curvature of stomach on the path of the left/right gastro-omental arteries.",
+ "wiki_text": "They drain the stomach and the greater omentum, on the right towards the hepatic nodes, and on the left to the splenic nodes and pancreatic nodes.\n\nFeneis 306.18",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

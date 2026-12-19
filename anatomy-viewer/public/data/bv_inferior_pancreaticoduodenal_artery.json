@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_pancreaticoduodenal_artery",
+ "name": "Inferior pancreaticoduodenal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_pancreaticoduodenal_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior pancreaticoduodenal artery",
+ "description": "INFERIOR PANCREATICODUODENAL ARTERY\n\nThe inferior pancreaticoduodenal artery (the IPDA) is a branch of the superior mesenteric artery.",
+ "wiki_text": "It supplies the head of the pancreas, and the ascending and inferior parts of the duodenum.\n\nRarely, it may have an aneurysm.\n\n== Structure ==\n\nThe inferior pancreaticoduodenal artery is a branch of the superior mesenteric artery.\n\nThis occurs opposite the upper border of the inferior part of the duodenum.\n\nAs soon as it branches, it divides into anterior and posterior branches.\n\nThese run between the head of the pancreas and the lesser curvature of the duodenum.\n\nThey then join (anastomose) with the anterior and posterior branches of the superior pancreaticoduodenal artery.\n\n=== Variation ===\n\nThe inferior pancreaticoduodenal artery may branch from the first intestinal branch of the superior mesenteric artery rather than directly from it.\n\n== Function ==\n\nThe inferior pancreaticoduodenal artery distributes branches to the head of the pancreas and to the ascending and inferior parts of the duodenum.\n\n== Clinical significance ==\n\n=== Aneurysm ===\n\nVery rarely, the inferior pancreaticoduodenal artery may have an aneurysm.\n\nIt may be caused by certain medical interventions, major trauma, pancreatitis, cholecystitis, and vasculitis and other infections.\n\nA ruptured aneurysm causes abdominal pain, and haemorrhage leads to hypotension.\n\nIt may be treated with open abdominal surgery.\n\nIt may also be treated with endovascular surgery, such as a coil.\n\nThese aneurysms represent around 2% of aneurysms in visceral arteries of the abdomen.\n\nPseudoaneurysm may also occur.\n\n== History ==\n\nThe inferior pancreaticoduodenal artery may be more simply known by the acronym IPDA.\n\nhttps://en.wikipedia.org/wiki/Inferior_pancreaticoduodenal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

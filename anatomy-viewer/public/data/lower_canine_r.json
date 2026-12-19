@@ -1,0 +1,39 @@
+{
+  "id": "lower_canine_r",
+  "name": "Lower canine",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "lower_canine_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior teeth",
+    "Teeth",
+    "Skeletal system"
+  ],
+  "text_from": "Lower canine",
+  "description": "CANINE TOOTH\n\nIn mammalian oral anatomy, the canine teeth, also called cuspids, dog teeth, or (in the context of the upper jaw) fangs, eye teeth, vampire teeth, or vampire fangs, are the relatively long, pointed teeth.",
+  "wiki_text": "They can appear more flattened however, causing them to resemble incisors and leading them to be called incisiform.\n\nThey developed and are used primarily for firmly holding food in order to tear it apart, and occasionally as weapons.\n\nThey are often the largest teeth in a mammal's mouth.\n\nIndividuals of most species that develop them normally have four, two in the upper jaw and two in the lower, separated within each jaw by incisors; humans and dogs are examples.\n\nIn most species, canines are the anterior-most teeth in the maxillary bone.\n\nThe four canines in humans are the two maxillary canines and the two mandibular canines.\n\n== Details ==\n\nThere are four canine teeth: two in the upper (maxillary) and two in the lower (mandibular) arch.\n\nA canine is placed laterally to each lateral incisor and mesial to the premolars.\n\nThey are larger and stronger than the incisors, and their roots sink deeply into the bones, and cause well-marked prominences upon the surface.\n\nThey are the only teeth in dentition with a single cusp, their crowns are roughly triangular from mesial view and trapezoidal in buccal view.\n\nThe crown is large and conical, very convex on its labial surface, a little hollowed and uneven on its lingual surface, and tapering to a blunted point or cusp, which projects beyond the level of the other teeth.\n\nThe root is single, but longer and thicker than that of the incisors, conical in form, compressed laterally, and marked by a slight groove on each side.\n\nThe lingual surface also presents two depressions on either side of the surface separated by a ridge in between; these depressions are known as mesial and distal lingual fossae.\n\n=== Eruption ===\n\nIn humans, the upper canine teeth (popularly called eye teeth, from their position under the eyes) are larger and longer than the lower, and usually present a distinct basal ridge.\n\nEruption typically occurs between the ages of eleven and twelve years for upper canines and between nine and ten years for lower canines.\n\nUpper deciduous canines also known as the baby tooth, typically erupt between ages of sixteen and twenty-two months and sheds between ten and twelve years.\n\nLower deciduous canines typically erupt between ages of seventeen and twenty-two months and sheds between nine to twelve years\n\n=== Developmental defects ===\n\nTransposition (positional interchange of two adjacent teeth) is a development defect that most commonly found in the permanent canine, with the maxillary being more commonly seen than mandibular.\n\nThe upper canine frequently transposed with the first premolar whilst the lower canine transposed with the lateral incisor.\n\nOccasionally canines are congenitally missing.\n\n=== Maxillary canine morphology ===\n\nFrom a facial aspect, maxillary canines are approximately one millimetre narrower than the central incisor.\n\nTheir mesial aspects resemble the adjacent lateral incisors, while their distal aspects anticipate the first premolars.\n\nThey are slightly darker and more yellow in color than the other anterior teeth.\n\nFrom a lingual aspect, they have well developed mesial and distal marginal ridges and a well-developed cingulum.\n\nA prominent lingual ridge divides the lingual aspect in half and creates the mesial and distal lingual fossae between the lingual ridge and the marginal ridges.\n\nFrom a proximal aspect, they resemble the incisors, but are more robust, especially in the cingulum region.\n\nIncisally, they are visibly asymmetrical, as the mesial incisal edge is slightly shorter than the distal incisal edge, which places the cusp slightly mesial to the long axis of the tooth.\n\nThey are also thicker labiolingually than mesiodistally.\n\nBecause of the disproportionate incisal edges, the contacts are also asymmetrical.\n\nMesially, the contact sits at the junction of the incisal and middle third of the crown, while distally, the contact as more cervical, in the middle of the middle third of the crown.The root of the maxillary canines are the longest root of any tooth and conical in shape.\n\n=== Mandibular canine morphology ===\n\nThe lower canine teeth are placed nearer the middle line than the upper, so that their summits correspond to the intervals between the upper canines and the lateral incisors.\n\nFrom a facial aspect, the mandibular canine is notably narrower mesiodistally than the maxillary one, the root is compressed mesiodistally with well-marked grooves on both sides and may be just as long as the maxillary (and at times bifurcated).\n\nA distinctive feature is the nearly straight outline this tooth has compared to the maxillary canine which is slightly more bowed.\n\nAs in the maxillary canine, the mesial incisal edge (or cusp ridge) is shorter than the distal side, however, the cusp is displaced slightly lingual relative to the cusp of the maxillary canine.\n\nLingually, the surface of the tooth is much smoother compared to the very pronounced surface of the maxillary canine, and the cingulum is noted as less developed.\n\nThe cusp may be lost with attrition over time and may resemble an upper second permanent incisor.\n\n== Sexual dimorphism ==\n\nWith many species, the canine teeth in the upper or lower jaw, or in both, are much larger in the males than in the females, or are absent in females, except sometimes a hidden rudiment.\n\nCertain antelopes, the musk-deer, camel, horse, boar, various apes, seals, and the walrus, offer instances.\n\n== In non-synapsids ==\n\nIn non-synapsids (\"mammal-like reptiles\"), teeth similar to canines may be termed \"caniniform\" (\"canine-shaped\") teeth.\n\nhttps://en.wikipedia.org/wiki/Canine_tooth",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

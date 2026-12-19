@@ -1,0 +1,32 @@
+{
+ "id": "dorsal_ulnocarpal_ligament_r",
+ "name": "Dorsal ulnocarpal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "dorsal_ulnocarpal_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal ulnocarpal ligament",
+ "description": "DORSAL ULNOCARPAL LIGAMENT\n\nThe dorsal ulnocarpal ligament is one of the major ligament of the radiocarpal joint (wrist joint), together with the:",
+ "wiki_text": "-Dorsal radiocarpal ligament\n-Palmar radiocarpal ligament\n-Palmar ulnocarpal ligament\n\nand the \n-Ulnar collateral ligament of wrist joint\n-Radial collateral ligament of wrist joint",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

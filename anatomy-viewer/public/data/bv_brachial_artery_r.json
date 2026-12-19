@@ -1,0 +1,32 @@
+{
+ "id": "bv_brachial_artery_r",
+ "name": "Brachial artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_brachial_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Brachial artery",
+ "description": "BRACHIAL ARTERY\n\nThe brachial artery is the major blood vessel of the (upper) arm.",
+ "wiki_text": "It is the continuation of the axillary artery beyond the lower margin of teres major muscle.\n\nIt continues down the ventral surface of the arm until it reaches the cubital fossa at the elbow.\n\nIt then divides into the radial and ulnar arteries which run down the forearm.\n\nIn some individuals, the bifurcation occurs much earlier and the ulnar and radial arteries extend through the upper arm.\n\nThe pulse of the brachial artery is palpable on the anterior aspect of the elbow, medial to the tendon of the biceps, and, with the use of a stethoscope and sphygmomanometer (blood pressure cuff), often used to measure the blood pressure.The brachial artery is closely related to the median nerve; in proximal regions, the median nerve is immediately lateral to the brachial artery.\n\nDistally, the median nerve crosses the medial side of the brachial artery and lies anterior to the elbow joint.\n\n== Structure ==\n\nThe brachial artery gives rise to the following branches:\nProfunda brachii artery (deep brachial artery)\nSuperior ulnar collateral artery\nInferior ulnar collateral artery\nRadial artery (a terminal branch)\nUlnar artery (a terminal branch)\nNutrient branches to the humerusIt also gives rise to important anastomotic networks of the elbow and (as the axillary artery) the shoulder.\nThe biceps head is lateral to the brachial artery.\n\nThe median nerve is medial to the brachial artery for most of its course.\n\nhttps://en.wikipedia.org/wiki/Brachial_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

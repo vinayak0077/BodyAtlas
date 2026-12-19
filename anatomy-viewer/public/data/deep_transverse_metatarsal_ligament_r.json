@@ -1,0 +1,32 @@
+{
+ "id": "deep_transverse_metatarsal_ligament_r",
+ "name": "Deep transverse metatarsal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "deep_transverse_metatarsal_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep transverse metatarsal ligament",
+ "description": "DEEP TRANSVERSE METATARSAL LIGAMENT\n\nThe transverse metatarsal ligament is a narrow band which runs across and connects together the heads of all the metatarsal bones.",
+ "wiki_text": "It is blended anteriorly with the plantar (glenoid) ligaments of the metatarsophalangeal articulations.\n\nIts plantar surface is concave where the Flexor tendons run below it.\n\nAbove it, the tendons of the Interossei pass to their insertions.\n\nIts homologue in the hand is the transverse metacarpal ligament, which connects the metacarpals to each other.\n\n==Clinical significance==\n\nThe dorsal digital nerves of the foot may be compressed by the transverse metatarsal ligament.\n\nThis causes Morton's neuroma, which causes foot pain.\n\nSee also: 'Deep transverse metacarpal ligament'\n\nhttps://en.wikipedia.org/wiki/Transverse_metatarsal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

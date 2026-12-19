@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_suprarenal_artery_r",
+ "name": "Inferior suprarenal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_suprarenal_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior suprarenal artery",
+ "description": "INFERIOR SUPRARENAL ARTERY\n\nThe inferior suprarenal artery is a paired artery that supplies the adrenal gland.",
+ "wiki_text": "It usually originates at the trunk of the renal artery before its terminal division, but with many common variations.\n\nIt supplies the adrenal gland parenchyma, the ureter, and the surrounding cellular tissue and muscles.\n\n== Structure ==\n\nThe inferior suprarenal artery usually originates at the trunk of the renal artery.\n\nThis is usually on its superior surface before its terminal division.\n\nIt enters the parenchyma of the adrenal gland.\n\n=== Variations ===\n\nVariations in the interior suprarenal artery are common.\n\nIt usually originates from the renal artery before its final divisions, but may also originate as a final division or after the final divisions.\n\nMore rarely, it may originate directly from the aorta.\n\nIt may give off a small branch to the kidney.There may be two or three inferior suprarenal arteries in some people.\n\nIts diameter changes significantly with age.\n\n== Function ==\n\nThe inferior suprarenal artery supplies the adrenal gland (suprarenal gland).\n\nThey also supply the ureter and some surrounding tissue and skeletal muscle.\n\n== Clinical significance ==\n\nThe inferior suprarenal artery may be affected by an aneurysm.\n\nhttps://en.wikipedia.org/wiki/Inferior_suprarenal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

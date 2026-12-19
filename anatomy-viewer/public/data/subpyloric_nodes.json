@@ -1,0 +1,32 @@
+{
+ "id": "subpyloric_nodes",
+ "name": "(Subpyloric nodes)",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "subpyloric_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "(Subpyloric nodes)",
+ "description": "(SUBPYLORIC NODES)\n\nOn the caudal side of the pyloric part of the stomach.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,39 @@
+{
+ "id": "br_supramarginal_gyrus_l",
+ "name": "Supramarginal gyrus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_supramarginal_gyrus_l",
+ "group": "Parietal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Parietal lobe"
+ ],
+ "text_from": "Supramarginal gyrus",
+ "description": "SUPRAMARGINAL GYRUS\n\nThe supramarginal gyrus is a portion of the parietal lobe.",
+ "wiki_text": "This area of the brain is also known as Brodmann area 40 based on the brain map created by Korbinian Brodmann to define the structures in the cerebral cortex.\n\nIt is probably involved with language perception and processing, and lesions in it may cause receptive aphasia.\n\n== Important functions ==\n\nThe supramarginal gyrus is part of the somatosensory association cortex, which interprets tactile sensory data and is involved in perception of space and limbs location.\n\nIt is also involved in identifying postures and gestures of other people and is thus a part of the mirror neuron system.\n\nThe right-hemisphere supramarginal gyrus appears to play a central role in controlling empathy towards other people.\n\nWhen this structure isn't working properly or when having to make very quick judgements, empathy becomes severely limited.\n\nResearch has shown that disrupting the neurons in the right supramarginal gyrus causes humans to project emotions on others, inhibiting the ability to be empathetic.\n\nIn addition, this disruption also causes people to be more egocentric, mainly because they are not able to perceive the emotions of those around them.\n\nBoth the left and right supramarginal gyri of healthy, right-handed individuals are shown to be active when making phonological word choices.\n\nIndividuals who had lesions to the left hemisphere had more difficulty than those with lesions to the right hemisphere, reinforcing the dominance of the left hemisphere in language.\n\n== Relationships to surrounding structures ==\n\nThe supramarginal gyrus is located just anterior to the angular gyrus allowing these two structures (which compose the inferior parietal lobule) to form a multimodal complex that receives somatosensory, visual, and auditory inputs from the brain.\n\nAlthough the supramarginal gyrus is not considered a major portion of the language circuit, it still works with the angular gyrus to attempt to link words with meanings.\n\nIt is also bound caudally by the lateral sulcus, one of the most prominent structures found in the brain.\n\nhttps://en.wikipedia.org/wiki/Supramarginal_gyrus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

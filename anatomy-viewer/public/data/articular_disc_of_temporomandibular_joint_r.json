@@ -1,0 +1,32 @@
+{
+ "id": "articular_disc_of_temporomandibular_joint_r",
+ "name": "Articular disc of temporomandibular joint",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "articular_disc_of_temporomandibular_joint_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Articular disc of temporomandibular joint",
+ "description": "ARTICULAR DISC OF TEMPOROMANDIBULAR JOINT\n\nThe articular disk of the temporomandibular joint is a thin, oval plate made of non-vascular fibrous connective tissue, which is located between the mandible's condyloid process and the cranium's mandibular fossa.",
+ "wiki_text": "Its upper surface is concavo-convex from before backward, to accommodate itself to the form of the mandibular fossa and the articular tubercle.\n\nIts lower surface, in contact with the condyle, is concave.\n\nIts circumference is connected to the articular capsule, and in front to the tendon of the lateral pterygoid muscle.\n\nIt is thicker at its periphery, especially behind, than at its center.\n\nThe fibers of which the disc is composed have a concentric arrangement, more apparent at the circumference than at the center.\n\nIt divides the joint into two cavities, each of which is furnished with a synovial membrane.\n\nIt is attached as follows.\n\nThe anterior portion of the disc attaches inferiorly to the anterior condyle and superiorly to the eminence by bending with the joint capsule.\n\nPosteriorly, the disc attaches superiorly to the temporal bone and inferiorly to the posterior condyle (the posterior attachments are frequently called the bilaminar zone).\n\nLaterally and medially, the disc attachments blend into the joint capsule near its attachment to the condylar head.\n\nThe disc prevents the mandible from moving posteriorly.\n\nhttps://en.wikipedia.org/wiki/Articular_disk_of_the_temporomandibular_joint",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

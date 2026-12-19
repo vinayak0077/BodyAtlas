@@ -1,0 +1,32 @@
+{
+ "id": "plantar_metatarsophalangeal_ligaments_r",
+ "name": "Plantar metatarsophalangeal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "plantar_metatarsophalangeal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar metatarsophalangeal ligaments",
+ "description": "PLANTAR METATARSOPHALANGEAL LIGAMENTS\n\nThe former term 'plantar plate'refered to:",
+ "wiki_text": "-the plantar metatarsophalangeal ligaments,\n-the plantar interphalangeal ligaments,\n-the palmar metacarpophalangeal ligaments,\n-and the palmar interphalangeal ligaments\n\nTheir proximal origins are thin but the distal insertions are stouts.\n\nDue to the weight-bearing nature of the human foot, the plantar plates are exposed to extension forces not present in the human hand.\n\nThe plantar plate supports the weight of the body and restricts dorsiflexion, whilst the main collateral ligament and the accessory collateral ligament (together referred as the collateral ligament complex, CLC) prevent motions in the transverse and sagittal planes.\n\nThe major difference between the plantar plates of the MTP and IP joints is that they blend with the transverse metatarsal ligament in the MTP joints (not present in the toes).\n\nThe MTP joint of the first toe differs from those of the other toes in that other muscles act on the joint, and in the presence of two sesamoid bones.\n\nThe plantar plate is firm but flexible fibrocartilage with a composition similar to that found in the menisci of the knee (composed roughly of 75% type-I collagen), and can thus withstand compressive loads and act as a supportive articular surface.\n\nMost of its fibers are oriented longitudinally, in the same direction as the plantar fascia, and the plate can thus sustain substantial tensile loads in this direction.\n\nMetatarsophalangeal joints\n\nAt the metatarsophalangeal joint the plantar plate plays an important role in the foot's weight-bearing function.\n\nThe plantar plate is attached to the proximal phalanx, to the major longitudinal bands of the plantar fascia, and to the collateral ligaments.\n\nTogether with the collateral ligaments, it forms a soft tissue box which is connected to the sides of the metatarsal head.\n\nThe plate from the substantial distal insertion of the plantar fascia and can withstand tensile loads in line with the fascia itself.\n\nThe plate can withstand compressive loads from the metatarsal head because of the orientation of the fibers in its fibrocartilage.\n\nThe skeleton of the foot rests on a multi-layered ligamentous system of beams and trusses that responds to weight-bearing on irregular surfaces.\n\nA transverse system at the MTP joints is formed by the plantar plates and the deep transverse metatarsal ligament.\n\nThe strong, longitudinal fibres of the deep plantar fascia are inserted along this transverse system to form a strong longitudinal system.\n\nThe longitudinal system controls the longitudinal arches of the foot, whilst the transverse system controls the splay of the forefoot.\n\nBoth systems are centered on the plantar plates and activated weight-bearing pressure on the metatarsal heads.\n\nThe tendon of the extensor digitorum longus muscle extends the MTP joint by using the plantar fibroaponeurotic structure as a sling.\n\nThe muscle becomes a deforming force if the MTP joint is held in an extended position over a long time, such as in a high-heeled footwear.\n\nThe muscle extends at the IP joints when the MTP joint is flexed or in neutral position.\n\nFlexion is primarily performed by intrinsic foot muscles; the second toe (the) is unique as it has two dorsal interossei but no plantar interossei muscles.\n\nThe lumbrical muscles, attached to the medial side of the lesser toes, act as unopposed adductor, but become insufficient plantar flexors with chronic extension.\n\nhttps://en.wikipedia.org/wiki/Plantar_plate",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

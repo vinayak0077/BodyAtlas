@@ -1,0 +1,32 @@
+{
+ "id": "posterior_sacro_iliac_ligament_r",
+ "name": "Posterior sacro-iliac ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "posterior_sacro_iliac_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior sacro-iliac ligament",
+ "description": "POSTERIOR SACRO-ILIAC LIGAMENT\n\nThe posterior sacroiliac ligament is situated in a deep depression between the sacrum and ilium behind; it is strong and forms the chief bond of union between the bones.",
+ "wiki_text": "It consists of numerous fasciculi, which pass between the bones in various directions.\n\nThe upper part (short posterior sacroiliac ligament) is nearly horizontal in direction, and pass from the first and second transverse tubercles on the back of the sacrum to the tuberosity of the ilium.\n\nThe lower part (long posterior sacroiliac ligament) is oblique in direction; it is attached by one extremity to the third transverse tubercle of the back of the sacrum, and by the other to the posterior superior spine of the ilium.\n\nhttps://en.wikipedia.org/wiki/Posterior_sacroiliac_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

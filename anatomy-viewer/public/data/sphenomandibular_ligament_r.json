@@ -1,0 +1,32 @@
+{
+ "id": "sphenomandibular_ligament_r",
+ "name": "Sphenomandibular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "sphenomandibular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Sphenomandibular ligament",
+ "description": "SPHENOMANDIBULAR LIGAMENT\n\nThe sphenomandibular ligament (internal lateral ligament) is a flat, thin band which is attached superiorly to the spina angularis (spine) of the sphenoid bone, and, becoming broader as it descends, is fixed to the lingula of the mandibular foramen.",
+ "wiki_text": "The function of the sphenomandibular ligament is to limit distension of the mandible in an inferior direction.\n\nIt is slack when the temporomandibular joint (TMJ) is in closed position.\n\nIt is taut as the condyle of the mandible is in front of the temporomandibular ligament.\n\nLateral pterygoid and the auriculotemporal nerve are lateral relations, the chorda tympani nerve lies medial near its upper end and medial pterygoid is an inferomedial relation.\n\nThe sphenomandibular ligament is separated from the neck of the mandible below lateral pterygoid by the maxillary artery and from the ramus of the mandible by the inferior alveolar vessels and nerve and a parotid lobule.\n\nThe ligament is derived from Meckel's cartilage.\n\nhttps://en.wikipedia.org/wiki/Sphenomandibular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

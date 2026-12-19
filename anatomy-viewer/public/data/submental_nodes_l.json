@@ -1,0 +1,32 @@
+{
+ "id": "submental_nodes_l",
+ "name": "Submental nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "submental_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Submental nodes",
+ "description": "SUBMENTAL NODES\n\nThe submental glands (or suprahyoid) are situated between the anterior bellies of the digastric muscle and the hyoid bone.",
+ "wiki_text": "Their afferents drain the central portions of the lower lip and floor of the mouth and the apex of the tongue.\n\nTheir efferents pass partly to the submandibular lymph nodes and partly to a gland of the deep cervical group situated on the internal jugular vein at the level of the cricoid cartilage.\n\nhttps://en.wikipedia.org/wiki/Submental_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

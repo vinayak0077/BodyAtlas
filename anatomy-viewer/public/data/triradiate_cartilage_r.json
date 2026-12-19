@@ -1,0 +1,32 @@
+{
+ "id": "triradiate_cartilage_r",
+ "name": "Triradiate cartilage",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "triradiate_cartilage_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Triradiate cartilage",
+ "description": "TRIRADIATE CARTILAGE\n\nThe triradiate cartilage (in Latin cartilago ypsiloformis) is the 'Y'-shaped epiphyseal plate between the ilium, ischium and pubis to form the acetabulum of the os coxae.",
+ "wiki_text": "===Human development===\n\nIn children, the triradiate cartilage closes at an approximate bone age of 12 years for girls and 14 years for boys.\n\n===Clinical use===\n\nEvaluating the position of the triradiate cartilage on an AP radiograph of the pelvis with both Perkin's line and Hilgenreiner's line can help establish a diagnosis of developmental dysplasia of the hip.\n\nhttps://en.wikipedia.org/wiki/Triradiate_cartilage",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

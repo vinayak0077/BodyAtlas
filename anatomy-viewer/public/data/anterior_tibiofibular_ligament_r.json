@@ -1,0 +1,32 @@
+{
+ "id": "anterior_tibiofibular_ligament_r",
+ "name": "Anterior tibiofibular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "anterior_tibiofibular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior tibiofibular ligament",
+ "description": "ANTERIOR TIBIOFIBULAR LIGAMENT\n\nThe anterior ligament of the lateral malleolus (anterior tibiofibular ligament or anterior inferior ligament) is a flat, trapezoidal band of fibers, broader below than above, which extends obliquely downward and lateralward between the adjacent margins of the tibia and fibula, on the front aspect of the syndesmosis.\nIt is in relation, in front, with the fibularis tertius, the aponeurosis of the leg, and the integument; behind, with the interosseous ligament; and lies in contact with the cartilage covering the talus.",
+ "wiki_text": "== Additional images ==\n\nhttps://en.wikipedia.org/wiki/Anterior_tibiofibular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "anterior_axillary_nodes_l",
+ "name": "Anterior axillary nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "anterior_axillary_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior axillary nodes",
+ "description": "ANTERIOR AXILLARY NODES\n\nAn anterior or pectoral group consists of four or five glands along the lower border of the Pectoralis minor, in relation with the lateral thoracic artery.",
+ "wiki_text": "Their afferents drain the skin and muscles of the anterior and lateral thoracic walls, and the central and lateral parts of the mamma; their efferents pass partly to the central and partly to the subclavicular groups of axillary glands.\n\nhttps://en.wikipedia.org/wiki/Pectoral_axillary_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

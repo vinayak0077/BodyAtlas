@@ -1,0 +1,38 @@
+{
+ "id": "br_olive_r",
+ "name": "Olive",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_olive_r",
+ "group": "Medulla oblongata",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Brainstem",
+  "Medulla oblongata"
+ ],
+ "text_from": "Olive",
+ "description": "OLIVE/\nOLIVARY BODY\n\nIn anatomy, the olivary bodies or simply olives (Latin oliva and olivae, singular and plural, respectively) are a pair of prominent oval structures in the medulla oblongata, the lower portion of the brainstem.",
+ "wiki_text": "They contain the olivary nuclei.\n\n== Structure ==\n\nThe olivary body is located on the anterior surface of the medulla lateral to the pyramid, from which it is separated by the antero-lateral sulcus and the fibers of the hypoglossal nerve.\n\nBehind (dorsally), it is separated from the postero-lateral sulcus by the ventral spinocerebellar fasciculus.\n\nIn the depression between the upper end of the olive and the pons lies the vestibulocochlear nerve.\n\nIn humans, it measures about 1.25 cm. in length, and between its upper end and the pons there is a slight depression to which the roots of the facial nerve are attached.\n\nThe external arcuate fibers wind across the lower part of the pyramid and olive and enter the inferior peduncle.\n\n=== Olivary nuclei ===\n\nThe olive consists of two parts:\n\nThe inferior olivary nucleus (or 'complex'), which is a part of the olivo-cerebellar system and is mainly involved in cerebellar motor-learning and function.\n\nThe superior olivary nucleus, considered part of the pons and part of the auditory system, aiding the perception of sound.\n\nThe inferior olive in itself is divided to 3 main nuclei:\n\nThe primary olivary nucleus (PO) which consist of the major laminar structure.\n\nThe medial accessory olivary nucleus (MAO) lies between the primary olivary nucleus and the pyramid, and forms a curved lamina, the concavity of which is directed laterally.\n\nThe dorsal accessory olivary nucleus (DAO) is the smallest, and appears on transverse section as a curved lamina behind the primary olivary nucleus.\n\nSmall additional inferior olivary structures consist of the dorsal cap of Kooy and the ventrolateral outgrowth.\n\nhttps://en.wikipedia.org/wiki/Olivary_body",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

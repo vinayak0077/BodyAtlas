@@ -1,0 +1,32 @@
+{
+ "id": "bv_infra_orbital_artery_r",
+ "name": "Infra-orbital artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_infra_orbital_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Infra-orbital artery",
+ "description": "INFRA-ORBITAL ARTERY\n\nThe infraorbital artery is an artery in the head that branches off the maxillary artery, emerging through the infraorbital foramen, just under the orbit of the eye.",
+ "wiki_text": "== Course ==\n\nThe infraorbital artery appears, from its direction, to be the continuation of the trunk of the maxillary artery, but often arises in conjunction with the posterior superior alveolar artery.\n\nIt runs along the infraorbital groove and canal with the infraorbital nerve, and emerges on the face through the infraorbital foramen, beneath the infraorbital head of the levator labii superioris muscle.\n\n=== Branches ===\n\nWhile in the canal, it gives off\n\n(a) orbital branches which assist in supplying the inferior rectus and inferior oblique and the lacrimal sac, and\n(b) anterior superior alveolar arteries - branches which descend through the anterior alveolar canals to supply the upper incisor and canine teeth and the mucous membrane of the maxillary sinus.\n\nOn the face, some branches pass upward to the medial angle of the orbit and the lacrimal sac, anastomosing with the angular artery, a branch of the facial artery; others run toward the nose, anastomosing with the dorsal nasal branch of the ophthalmic artery; and others descend between the levator labii superioris and the levator anguli oris, and anastomose with the facial artery, transverse facial artery, and buccal artery.\n\nThe four remaining branches arise from that portion of the maxillary artery which is contained in the pterygopalatine fossa.\n\nhttps://en.wikipedia.org/wiki/Infraorbital_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

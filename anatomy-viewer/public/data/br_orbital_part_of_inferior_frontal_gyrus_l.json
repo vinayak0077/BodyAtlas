@@ -1,0 +1,39 @@
+{
+ "id": "br_orbital_part_of_inferior_frontal_gyrus_l",
+ "name": "Orbital part of  inferior frontal gyrus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_orbital_part_of_inferior_frontal_gyrus_l",
+ "group": "Frontal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Frontal lobe"
+ ],
+ "text_from": "Orbital part of  inferior frontal gyrus",
+ "description": "ORBITAL PART OF INFERIOR FRONTAL GYRUS\n\nOrbital part of inferior frontal gyrus (pars orbitalis) (cortex inferior and anterior to the horizontal ramus of the lateral sulcus).",
+ "wiki_text": "The orbital part of the inferior frontal gyrus is known as Brodmann area 47.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

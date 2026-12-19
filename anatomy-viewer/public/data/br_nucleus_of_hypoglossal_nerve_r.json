@@ -1,0 +1,39 @@
+{
+ "id": "br_nucleus_of_hypoglossal_nerve_r",
+ "name": "Nucleus of hypoglossal nerve",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_nucleus_of_hypoglossal_nerve_r",
+ "group": "Grey matter of medulla oblongata.",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Brainstem",
+  "Medulla oblongata",
+  "Grey matter of medulla oblongata."
+ ],
+ "text_from": "Nucleus of hypoglossal nerve",
+ "description": "NUCLEUS OF HYPOGLOSSAL NERVE\n\nThe hypoglossal nucleus is a cranial nerve nucleus, found within the medulla.",
+ "wiki_text": "Being a motor nucleus, it is close to the midline.\n\nIn the open medulla, it is visible as what is known as the hypoglossal trigone, a raised area (medial to the vagal trigone) protruding slightly into the fourth ventricle.\n\nThe hypoglossal nucleus is located between the dorsal motor nucleus of the vagus and the midline of the medulla.\n\nAxons from the hypoglossal nucleus pass anteriorly through the medulla forming the hypoglossal nerve which exits between the pyramid and olive in a groove called the anterolateral sulcus.\n\nhttps://en.wikipedia.org/wiki/Hypoglossal_nucleus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

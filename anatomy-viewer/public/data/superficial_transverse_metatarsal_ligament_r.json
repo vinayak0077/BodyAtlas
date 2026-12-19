@@ -1,0 +1,38 @@
+{
+  "id": "superficial_transverse_metatarsal_ligament_r",
+  "name": "Superficial transverse metatarsal ligament",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "superficial_transverse_metatarsal_ligament_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of lower limb",
+    "Fasciae"
+  ],
+  "text_from": "Superficial transverse metatarsal ligament",
+  "description": "The transverse metatarsal ligament is a narrow band which runs across and connects together the heads of all the metatarsal bones.\n\nIt is blended anteriorly with the plantar (glenoid) ligaments of the metatarsophalangeal articulations.",
+  "wiki_text": "Its plantar surface is concave where the Flexor tendons run below it.\n\nAbove it, the tendons of the Interossei pass to their insertions.\n\nIts homologue in the hand is the transverse metacarpal ligament, which connects the metacarpals to each other.\n\nhttps://en.wikipedia.org/wiki/Transverse_metatarsal_ligament",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

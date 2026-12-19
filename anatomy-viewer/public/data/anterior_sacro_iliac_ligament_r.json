@@ -1,0 +1,32 @@
+{
+ "id": "anterior_sacro_iliac_ligament_r",
+ "name": "Anterior sacro-iliac ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "anterior_sacro_iliac_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior sacro-iliac ligament",
+ "description": "ANTERIOR SACRO-ILIAC LIGAMENT\n\nThe anterior sacroiliac ligament consists of numerous thin bands, which connect the anterior surface of the lateral part of the sacrum to the margin of the auricular surface of the ilium and to the preauricular sulcus.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

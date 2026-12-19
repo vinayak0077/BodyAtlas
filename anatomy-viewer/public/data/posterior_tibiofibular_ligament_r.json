@@ -1,0 +1,32 @@
+{
+ "id": "posterior_tibiofibular_ligament_r",
+ "name": "Posterior tibiofibular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "posterior_tibiofibular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior tibiofibular ligament",
+ "description": "POSTERIOR TIBIOFIBULAR LIGAMENT\n\nThe posterior ligament of the lateral malleolus (posterior tibiofibular ligament, posterior inferior ligament).",
+ "wiki_text": "It is smaller than the anterior ligament of the lateral malleolus and is disposed in a similar manner on the posterior surface of the syndesmosis.\n\nIt connects the tibia and fibular on the inferior part of both bones.\n\nhttps://en.wikipedia.org/wiki/Posterior_tibiofibular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

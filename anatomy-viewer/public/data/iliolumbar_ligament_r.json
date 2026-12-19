@@ -1,0 +1,32 @@
+{
+ "id": "iliolumbar_ligament_r",
+ "name": "Iliolumbar ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "iliolumbar_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Iliolumbar ligament",
+ "description": "ILIOLUMBAR LIGAMENT\n\nThe iliolumbar ligament is a strong ligament passing from the tip of the transverse process of the fifth lumbar vertebra to the posterior part of the inner lip of the iliac crest (upper margin of ilium).",
+ "wiki_text": "== Course ==\n\nIt forms the thickened lower border of two of the layers of the thoracolumbar fascia.\n\nOccasionally, a small ligamentous band stretches from the tip of the transverse process of the fourth vertebra down to the iliac crest behind the main ligament.\n\nUsually, fibrous strands are found between this latter process and the iliac crest, but these are only considered a true ligament when dense enough.\n\nIt radiates as it passes laterally and is attached by two main bands to the pelvis.\n\nThe lower bands run to the base of the sacrum, blending with the anterior sacroiliac ligament; the upper is attached to the crest of the ilium immediately in front of the sacroiliac articulation, and is continuous above with the lumbodorsal fascia.\n\nIn front, it is in relation with the psoas major; behind, with the muscles occupying the vertebral groove; above, with the Quadratus lumborum.\n\n== Function ==\n\nThe iliolumbar ligament strengthens the lumbosacral joint assisted by the lateral lumbosacral ligament, and, like all other vertebral joints, by the posterior and anterior longitudinal ligaments, the ligamenta flava, and the interspinous and supraspinous ligaments.\n\nIt reduces the range of movement of the lumbosacral joint.\n\nhttps://en.wikipedia.org/wiki/Iliolumbar_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

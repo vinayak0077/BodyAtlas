@@ -1,0 +1,39 @@
+{
+ "id": "br_cuneus_r",
+ "name": "Cuneus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_cuneus_r",
+ "group": "Occipital lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Occipital lobe"
+ ],
+ "text_from": "Cuneus",
+ "description": "CUNEUS\n\nThe cuneus (Latin for \"wedge\"; plural, cunei) is a smaller lobe in the occipital lobe of the brain.",
+ "wiki_text": "The cuneus is bounded anteriorly by the parieto-occipital sulcus, inferiorly by the calcarine sulcus.\n\n== Function ==\n\nThe cuneus (Brodmann area 17) receives visual information from the same-sided superior quadrantic retina (corresponding to contralateral inferior visual field).\n\nIt is most known for its involvement in basic visual processing.\n\nPyramidal cells in the visual cortex (or striate cortex) of the cuneus, project to extrastriate cortices (BA 18,19).\n\nThe mid-level visual processing that occurs in the extrastriate projection fields of the cuneus are modulated by extraretinal effects, like attention, working memory, and reward expectation.\n\n== Clinical research ==\n\nIn addition to its traditional role as a site for basic visual processing, gray matter volume in the cuneus is associated with better inhibitory control in bipolar depression patients.\n\nPathologic gamblers have higher activity in the dorsal visual processing stream including the cuneus relative to controls.\n\nhttps://en.wikipedia.org/wiki/Cuneus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

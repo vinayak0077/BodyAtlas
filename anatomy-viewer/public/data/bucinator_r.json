@@ -1,0 +1,49 @@
+{
+  "id": "bucinator_r",
+  "name": "Bucinator",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "bucinator_r",
+  "group": null,
+  "hierarchy": [
+    "Facial muscles",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Bucinator",
+  "description": "BUCINATOR MUSCLE/\n\nBUCCINATOR MUSCLE",
+  "wiki_text": "The bucinator is a thin quadrilateral muscle occupying the interval between the maxilla and the mandible at the side of the face.\n\nIt forms the anterior part of the cheek or the lateral wall of the oral cavity.\n\n== Structure ==\n\nIt arises from the outer surfaces of the alveolar processes of the maxilla and mandible, corresponding to the three pairs of molar teeth and in the mandible, it is attached upon the buccinator crest posterior to the third molar; and behind, from the anterior border of the pterygomandibular raphe which separates it from the constrictor pharyngis superior.\n\nThe fibers converge toward the angle of the mouth, where the central fibers intersect each other, those from below being continuous with the upper segment of the orbicularis oris, and those from above with the lower segment; the upper and lower fibers are continued forward into the corresponding lip without decussation.\n\n=== Innervation ===\n\nMotor innervation is from the buccal branch of the facial nerve (cranial nerve VII).\n\nSensory innervation is supplied by the buccal branch (one of the muscular branches) of the mandibular part of the trigeminal (cranial nerve V).\n\n== Function ==\n\nIts purpose is to pull back the angle of the mouth and to flatten the cheek area, which aids in holding the cheek to the teeth during chewing.\n\nThis action causes the muscle to keep food pushed back on the occlusal surface of the posterior teeth, as when a person chews.\n\nBy keeping the food in the correct position when chewing, the buccinator assists the muscles of mastication.\n\nIt aids whistling and smiling, and in neonates it is used to suckle.\n\n== Structures piercing the buccinator ==\n\n-Parotid duct (Stenson's duct)\n\n-Molar glands of cheeks\n\n-Buccal branch of mandibular nerve\n\n== Etymology ==\n\nIn the past the buccinator muscle was also written as bucinator muscle.\n\nA bucinator in classical Latin is a trumpeter, or more precisely, the person who blows the bucina.\n\nThe name bucina could refer in Roman antiquity to a crooked horn or trumpet, a shepherd's horn or a war-trumpet.\n\nDespite its similarity to the classical Latin name for cheek, i.e. bucca, the words bucinator, bucina, and bucinere (to blow the bucina) are not related to bucca, hence some disapproved the spelling buccinator.\n\nAlthough the name bucinator is not derived from bucca, this muscle is also called musculus buccae  or musculus buccalis  in Latin and muscle of the cheek  in English.\n\nThe most recent official Latin anatomic nomenclature (Terminologia Anatomica), and preceding editions  (Nomina Anatomica) dictate the spelling 'musculus buccinator' with double 'c', with the exception of the Jena Nomina Anatomica, authorized in 1935, which writes 'musculus bucinatorius'  with a single 'c'.\n\nhttps://en.wikipedia.org/wiki/Buccinator_muscle",
+  "origin": [
+    "Mandible",
+    "Maxilla"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "bucinator__origin1_r",
+    "bucinator__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "mandible_u",
+    "maxilla_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

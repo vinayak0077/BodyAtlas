@@ -1,0 +1,32 @@
+{
+ "id": "basilar_venous_plexus",
+ "name": "Basilar venous plexus",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "basilar_venous_plexus",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Basilar venous plexus",
+ "description": "BASILAR VENOUS PLEXUS\n\nThe basilar plexus (transverse or basilar sinus) consists of several interlacing venous channels between the layers of the dura mater over the basilar part of the occipital bone (the clivus), and serves to connect the two inferior petrosal sinuses.",
+ "wiki_text": "It communicates with the anterior vertebral venous plexus.\n\nhttps://en.wikipedia.org/wiki/Basilar_plexus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

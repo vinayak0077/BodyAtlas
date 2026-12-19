@@ -1,0 +1,32 @@
+{
+ "id": "nv_olfactory_nerve_i_r",
+ "name": "Olfactory nerve (I)",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_olfactory_nerve_i_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Olfactory nerve (I)",
+ "description": "OLFACTORY NERVE (I)\n\nThe olfactory nerve is typically considered the first cranial nerve, or simply CN I, that contains sensory nerve fibers relating to the sense of smell.",
+ "wiki_text": "The afferent nerve fibers of the olfactory receptor neurons transmit nerve impulses about odors to the central nervous system (olfaction).\n\nDerived from the embryonic nasal placode, the olfactory nerve is somewhat unusual among cranial nerves because it is capable of some regeneration if damaged.\n\nThe olfactory nerve is sensory in nature and originates on the olfactory mucosa in the upper part of the nasal cavity.\n\nFrom the olfactory mucosa, the nerve (actually many small nerve fascicles) travels up through the cribriform plate of the ethmoid bone to reach the surface of the brain.\n\nHere the fascicles enter the olfactory bulb and synapse there; from the bulbs (one on each side) the olfactory information is transmitted into the brain via the olfactory tract.\n\nThe fascicles of the olfactory nerve are not visible on a cadaver brain because they are severed upon removal.\n\n== Structure ==\n\nThe specialized olfactory receptor neurons of the olfactory nerve are located in the olfactory mucosa of the upper parts of the nasal cavity.\n\nThe olfactory nerves consist of a collection of many sensory nerve fibers that extend from the olfactory epithelium to the olfactory bulb, passing through the many openings of the cribriform plate, a sieve-like structure of the ethmoid bone.\n\nThe sense of smell arises from the stimulation of receptors by small molecules in inspired air of varying spatial, chemical, and electrical properties that reach the nasal epithelium in the nasal cavity during inhalation.\n\nThese stimulants are transduced into electrical activity in the olfactory neurons, which then transmit these impulses to the olfactory bulb and from there they reach the olfactory areas of the brain via the olfactory tract.\n\nThe olfactory nerve is the shortest of the twelve cranial nerves and, similar to the optic nerve, does not emanate from the brainstem.\n\n== Function ==\n\nThe afferent nerve fibers of the olfactory receptor neurons transmit nerve impulses about odors to the central nervous system, where they are perceived as smell (olfaction).\n\nThe olfactory nerve is special visceral afferent (SVA).\n\n== Clinical significance ==\n\n=== Examination ===\n\nDamage to this nerve leads to impairment or total loss anosmia of the sense of smell To simply test the function of the olfactory nerve, each nostril is tested with a pungent odor.\n\nIf the odor is smelled, the olfactory nerve is likely functioning.\n\nOn the other hand, the nerve is only one of several reasons that could explain if the odor is not smelled.\n\nThere are olfactory testing packets in which strong odors are embedded into cards and the responses of the patient to each odor can be determined.\n\n=== Lesions ===\n\nLesions to the olfactory nerve can occur because of \"blunt trauma\", such as coup-contrecoup damage, meningitis, and tumors of the frontal lobe of the brain.\n\nThese injuries often lead to a reduced ability to taste and smell.\n\nLesions of the olfactory nerve do not lead to a reduced ability to sense pain from the nasal epithelium.\n\nThis is because pain from the nasal epithelium is not carried to the central nervous system by the olfactory nerve - it is carried to the central nervous system by the trigeminal nerve.\n\n=== Aging and smell ===\n\nA decrease in the ability to smell is a normal consequence of human aging, and usually is more pronounced in men than in women.\n\nIt is often unrecognized in patients except that they may note a decreased ability to taste (much of taste is actually based on reception of food odor).\n\nSome of this decrease results from repeated damage to the olfactory nerve receptors due likely to repeated upper respiratory infections.\n\nPatients with Alzheimer's disease almost always have an abnormal sense of smell when tested.\n\n=== Pathway to the brain ===\n\nSome nanoparticles entering the nose are transported to the brain via olfactory nerve.\n\nThis can be useful for nasal administration of medications.\n\nIt can be harmful when the particles are soot or magnetite in air pollution.In naegleriasis, \"brain-eating\" amoeba enter through the olfactory mucosa of the nasal tissues and follow the olfactory nerve fibers into the olfactory bulbs and then the brain.\n\nhttps://en.wikipedia.org/wiki/Olfactory_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

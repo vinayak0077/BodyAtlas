@@ -1,0 +1,32 @@
+{
+ "id": "bv_middle_colic_vein",
+ "name": "Middle colic vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_middle_colic_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Middle colic vein",
+ "description": "MIDDLE COLIC VEIN\n\nThe middle colic vein drains the transverse colon.",
+ "wiki_text": "It is a tributary of the superior mesenteric vein, and follows the path of its corresponding artery, the middle colic artery.\n\nhttps://en.wikipedia.org/wiki/Middle_colic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

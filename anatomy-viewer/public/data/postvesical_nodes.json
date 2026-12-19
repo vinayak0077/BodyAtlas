@@ -1,0 +1,32 @@
+{
+ "id": "postvesical_nodes",
+ "name": "Postvesical nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "postvesical_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Postvesical nodes",
+ "description": "POSTVESICAL NODES\n\nThose of the paravesical nodes located behind the urinary bladder.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

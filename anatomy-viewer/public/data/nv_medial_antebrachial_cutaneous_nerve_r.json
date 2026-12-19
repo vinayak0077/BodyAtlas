@@ -1,0 +1,32 @@
+{
+ "id": "nv_medial_antebrachial_cutaneous_nerve_r",
+ "name": "Medial antebrachial cutaneous nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_medial_antebrachial_cutaneous_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Medial antebrachial cutaneous nerve",
+ "description": "MEDIAL ANTEBRACHIAL CUTANEOUS NERVE/\nMEDIAL CUTANEOUS NERVE OF FOREARM\n\nThe medial cutaneous nerve of the forearm (medial antebrachial cutaneous nerve) branches from the medial cord of the brachial plexus.",
+ "wiki_text": "It contains axons from the ventral rami of the eighth cervical (C8) and first thoracic (T1) nerves.\n\nIt gives off a branch near the axilla, which pierces the fascia and supplies the skin covering the biceps brachii, nearly as far as the elbow.\n\nThe nerve then runs down the ulnar side of the arm medial to the brachial artery, pierces the deep fascia with the basilic vein, about the middle of the arm, and divides into a volar and an ulnar branch.\n\n== Volar branch, also called\nAnterior branch of medial antebrachial cutaneous nerve ==\n\nThe volar branch (ramus volaris; anterior branch), the larger, passes usually in front of, but occasionally behind, the vena mediana cubiti (median basilic vein).\n\nIt then descends on the front of the ulnar side of the forearm, distributing filaments to the skin as far as the wrist, and communicating with the palmar cutaneous branch of the ulnar nerve.\n\n== Ulnar branch, also called\nPosterior branch of medial antebrachial cutaneous nerve ==\n\nThe ulnar branch (ramus ulnaris; posterior branch) passes obliquely downward on the medial side of the basilic vein, in front of the medial epicondyle of the humerus, to the back of the forearm, and descends on its ulnar side as far as the wrist, distributing filaments to the skin.\n\nIt communicates with the medial brachial cutaneous, the dorsal antebrachial cutaneous branch of the radial, and the dorsal branch of the ulnar.\n\nhttps://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_forearm",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

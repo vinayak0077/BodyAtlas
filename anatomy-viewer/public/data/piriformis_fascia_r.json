@@ -1,0 +1,38 @@
+{
+  "id": "piriformis_fascia_r",
+  "name": "Piriformis fascia",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "piriformis_fascia_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of lower limb",
+    "Fasciae"
+  ],
+  "text_from": "Piriformis fascia",
+  "description": "The fascia of the Piriformis is very thin and is attached to the front of the sacrum and the sides of the greater sciatic foramen; it is prolonged on the muscle into the gluteal region.\n\nAt its sacral attachment around the margins of the anterior sacral foramina it comes into intimate association with and ensheathes the nerves emerging from these foramina.",
+  "wiki_text": "Hence the sacral nerves are frequently described as lying behind the fascia.\n\nThe internal iliac artery, internal iliac vein, and their branches, on the other hand, lie in the subperitoneal tissue in front of the fascia, and the branches to the gluteal region emerge in special sheaths of this tissue, above and below the Piriformis muscle.\n\nhttps://en.wikipedia.org/wiki/Piriformis_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

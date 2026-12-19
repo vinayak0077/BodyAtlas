@@ -1,0 +1,40 @@
+{
+  "id": "opponens_pollicis_muscle_r",
+  "name": "Opponens pollicis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "opponens_pollicis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of hand",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Opponens pollicis muscle",
+  "description": "The opponens pollicis is a small, triangular muscle in the hand, which functions to oppose the thumb.\n\nIt is one of the three thenar muscles.",
+  "wiki_text": "It lies deep to the abductor pollicis brevis and lateral to the flexor pollicis brevis.\n\n== Structure ==\n\nThe opponens pollicis muscle is one of the three thenar muscles.\n\nIt originates from the flexor retinaculum of the hand and the tubercle of the trapezium.\n\nIt passes downward and laterally, and is inserted into the whole length of the metacarpal bone of the thumb on its radial side.\n\n=== Innervation ===\n\nLike the other thenar muscles, the opponens pollicis is innervated by the recurrent branch of the median nerve.\n\nIn 20% of the population, opponens pollicis is innervated by the ulnar nerve.\n\n=== Blood supply ===\n\nThe opponens pollicis receives its blood supply from the superficial palmar arch.\n\n== Function ==\n\nOpposition of the thumb is a combination of actions that allows the tip of the thumb to touch the tips of other fingers.\n\nThe part of apposition that this muscle is responsible for is the flexion of the thumb's metacarpal at the first carpometacarpal joint.\n\nThis specific action cups the palm.\n\nMany texts, for simplicity, use the term opposition to represent this component of true apposition.\n\nIn order to truly appose the thumb, the actions of a number of other muscles are needed at the thumb's metacarpophalangeal joint.\n\nNote that the two opponens muscles (opponens pollicis and opponens digiti minimi) are named so because they oppose each other, but their actions appose the bones.\n\nhttps://en.wikipedia.org/wiki/Opponens_pollicis_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

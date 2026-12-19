@@ -1,0 +1,32 @@
+{
+ "id": "posterior_longitudinal_ligament",
+ "name": "Posterior longitudinal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "posterior_longitudinal_ligament",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior longitudinal ligament",
+ "description": "POSTERIOR LONGITUDINAL LIGAMENT\n\nThe posterior longitudinal ligament is a ligament connecting the posterior surfaces of the vertebral bodies of all of the vertebrae.",
+ "wiki_text": "It weakly prevents hyperflexion of the vertebral column.\n\nIt also prevents posterior spinal disc herniation, although problems with the ligament can cause it.\n\n== Structure ==\n\nThe posterior longitudinal ligament is situated within the vertebral canal.\n\nIt extends along the posterior surfaces of the bodies of the vertebrae, from the body of the axis to the sacrum and possibly the coccyx.\n\nIt is continuous with the tectorial membrane of atlanto-axial joint.\n\nThe ligament is thicker in the thoracic than in the cervical and lumbar regions.\n\nIn the thoracic and lumbar regions, it presents a series of dentations with intervening concave margins.\n\nThe posterior longitudinal ligament is narrow at the vertebral bodies, where it covers the basivertebral veins, and widens at the intervertebral disc space.\n\nIt is generally quite wide and thin.\n\nThis ligament is composed of smooth, shining, longitudinal fibers, denser and more compact than those of the anterior ligament, and consists of superficial layers occupying the interval between three or four vertebræ, and deeper layers which extend between adjacent vertebrae.\n\nDeep fibres run between each vertebral body.\n\nSuperficial fibres run between multiple vertebrae.\n\n== Function ==\n\nThe posterior longitudinal ligament weakly prevents hyperflexion of the vertebral column.\n\nIt also limits spinal disc herniation, although it is much narrower than the anterior longitudinal ligament.\n\n== Clinical significance ==\n\nThe posterior longitudinal ligament is much narrower than the anterior longitudinal ligament.\n\nBecause of this, spinal disc herniations usually occur in a posterolateral direction.\n\nThe posterior longitudinal ligament contains a higher density of nociceptors than many ligaments, so can cause back pain.\n\nIt may ossify, particularly around cervical vertebrae.\n\nThe posterior longitudinal ligament has a high density of vasomotor fibres, allowing for increased blood flow to respond to damage to the ligament.\n\nhttps://en.wikipedia.org/wiki/Posterior_longitudinal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

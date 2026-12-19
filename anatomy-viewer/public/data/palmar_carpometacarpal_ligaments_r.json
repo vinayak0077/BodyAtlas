@@ -1,0 +1,32 @@
+{
+ "id": "palmar_carpometacarpal_ligaments_r",
+ "name": "Palmar carpometacarpal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "palmar_carpometacarpal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Palmar carpometacarpal ligaments",
+ "description": "PALMAR CARPOMETACARPAL LIGAMENTS\n\nThe Palmar carpometacarpal ligaments (or volar) are a series of bands on the palmar surface of the carpometacarpal joints that connect the carpal bones to the second through fifth metacarpal bones.",
+ "wiki_text": "The second metacarpal is connected to the trapezium.\n\nThe third metacarpal is connected to the trapezium, to the capitate, and to the hamate.\n\nThe fourth and fifth metacarpals are connected to the hamate.\n\nThe palmar carpometacarpal ligaments have a somewhat similar arrangement to the dorsal carpometacarpal ligaments, with the exception of those of the third metacarpal, which are three in number:\n\n-a lateral one from the greater multangular, situated superficial to the sheath of the tendon of the Flexor carpi radialis;\n-an intermediate one from the capitate;\n-and a medial one from the hamate.\n\nhttps://en.wikipedia.org/wiki/Palmar_carpometacarpal_ligaments",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

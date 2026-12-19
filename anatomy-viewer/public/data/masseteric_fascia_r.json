@@ -1,0 +1,38 @@
+{
+  "id": "masseteric_fascia_r",
+  "name": "Masseteric fascia",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "masseteric_fascia_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of head",
+    "Fasciae"
+  ],
+  "text_from": "Masseteric fascia",
+  "description": "The masseteric fascia (parotideomasseteric fascia) is a strong layer of fascia derived from the deep cervical fascia on the human head and neck.\n\nIt covers the masseter, and is firmly connected to it.",
+  "wiki_text": "Above, this fascia is attached to the lower border of the zygomatic arch, and behind, it invests the parotid gland proceeding into the parotid fascia.\n\nhttps://en.wikipedia.org/wiki/Masseteric_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

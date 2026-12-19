@@ -1,0 +1,38 @@
+{
+  "id": "major_alar_cartilage_r",
+  "name": "Major alar cartilage",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "major_alar_cartilage_r",
+  "group": null,
+  "hierarchy": [
+    "Nasal cartilages",
+    "Skeletal system"
+  ],
+  "text_from": "Major alar cartilage",
+  "description": "The major alar cartilages are positioned with one structure on each side of the nasal tip.\n\nSuperiorly, the major alar cartilages are connected to the lateral nasal cartilage via fibrous tissues.",
+  "wiki_text": "Composed of hyaline cartilage, these structures are very thin and folded to form the lateral and medial crus.\n\nThe medial crus is the inner portion of the major alar cartilages that are situated perpendicularly to the septal nasal cartilage.\n\nThe lateral crus is the outer portion of the major alar cartilages that associate with the ala of the nose.\n\nBoth crus come together to form an oval tip at each nostril.\n\nBoth sides of the major alar cartilages merge together to form a notch at the tip, which is referred to as the apex of the nose.\n\nWith the formation of the medial and lateral walls within the nares, the major alar cartilages function to hold open each naris.\n\nThis allows maximal airflow to reach the nasal valve, allowing optimal respiration.\n\nDue to weakness corresponding with the lateral crus in certain individuals, a technique called sliding alar cartilage (SAC) has been a procedure practiced to restructure and support the nasal tip.",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

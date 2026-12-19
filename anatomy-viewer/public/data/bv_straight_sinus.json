@@ -1,0 +1,32 @@
+{
+ "id": "bv_straight_sinus",
+ "name": "Straight sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_straight_sinus",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Straight sinus",
+ "description": "STRAIGHT SINUS\n\nThe straight sinus, also known as tentorial sinus or the sinus rectus, is an area within the skull beneath the brain.",
+ "wiki_text": "It receives blood from the inferior sagittal sinus and the great cerebral vein, and drains into the confluence of sinuses.\n\n== Structure ==\n\nThe straight sinus is situated within the dura mater, where the falx cerebri meets the midline of tentorium cerebelli.\n\nIt forms from the confluence of the inferior sagittal sinus and the great cerebral vein.\n\nIt may also drain blood from the superior cerebellar veins and veins from the falx cerebri.\n\nIn cross-section, it is triangular, contains a few transverse bands across its interior, and increases in size as it proceeds backward.\n\nIt is usually around 5 cm long.\n\n=== Variation ===\n\nThe straight sinus is usually an unpaired structure.\n\nHowever, there may be two straight sinuses, which may be one on top of the other or parallel.\n\n== Function ==\n\nThe straight sinus allows blood to drain from the inferior center of the head outwards posteriorly.\n\nIt receives blood from the inferior sagittal sinus, great cerebral vein, posterior cerebral veins, superior cerebellar veins and veins from the falx cerebri.\n\nhttps://en.wikipedia.org/wiki/Straight_sinus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

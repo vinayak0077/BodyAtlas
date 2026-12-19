@@ -1,0 +1,32 @@
+{
+ "id": "bv_radial_veins_l",
+ "name": "Radial veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_radial_veins_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Radial veins",
+ "description": "RADIAL VEINS\n\nIn anatomy, the radial veins are paired veins that accompany the radial artery through the back of the hand and the lateral aspect of the forearm.",
+ "wiki_text": "They join the ulnar veins to form the brachial veins.\nThey follow the same course as the radial artery.\n\nhttps://en.wikipedia.org/wiki/Radial_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

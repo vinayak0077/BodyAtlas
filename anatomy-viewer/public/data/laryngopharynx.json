@@ -1,0 +1,32 @@
+{
+ "id": "laryngopharynx",
+ "name": "Laryngopharynx",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "laryngopharynx",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Laryngopharynx",
+ "description": "LARYNGOPHARYNX\n\nThe laryngopharynx, (Latin: pars laryngea pharyngis), also known as hypopharynx, is the caudal part of the pharynx; it is the part of the throat that connects to the esophagus.",
+ "wiki_text": "It lies inferior to the epiglottis and extends to the location where this common pathway diverges into the respiratory (laryngeal) and digestive (esophageal) pathways.\n\nAt that point, the laryngopharynx is continuous with the esophagus posteriorly.\n\nThe esophagus conducts food and fluids to the stomach; air enters the larynx anteriorly.\n\nDuring swallowing, food has the \"right of way\", and air passage temporarily stops.\n\nCorresponding roughly to the area located between the 4th and 6th cervical vertebrae, the superior boundary of the laryngopharynx is at the level of the hyoid bone.\n\nThe laryngopharynx includes three major sites: the pyriform sinus, postcricoid area, and the posterior pharyngeal wall.\n\nLike the oropharynx above it, the laryngopharynx serves as a passageway for food and air and is lined with a stratified squamous epithelium.\n\nIt is innervated by the pharyngeal plexus.\n\nThe vascular supply to the laryngopharynx includes the superior thyroid artery, the lingual artery and the ascending pharyngeal artery.\n\nThe primary neural supply is from both the vagus and glossopharyngeal nerves.\n\nThe vagus nerve provides an auricular branch also termed \"Arnold's nerve\" which also supplies the external auditory canal, thus laryngopharyngeal cancer can result in referred ear pain.\n\nThis nerve is also responsible for the ear-cough reflex in which stimulation of the ear canal results in a person coughing.\n\nhttps://en.wikipedia.org/wiki/Pharynx",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

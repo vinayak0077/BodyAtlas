@@ -1,0 +1,40 @@
+{
+  "id": "synovial_sheaths_of_digits_of_hand_r",
+  "name": "Synovial sheaths of digits of hand",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "synovial_sheaths_of_digits_of_hand_r",
+  "group": null,
+  "hierarchy": [
+    "Tendon sheaths of digits of hand",
+    "Tendon sheaths of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": null,
+  "description": "",
+  "wiki_text": "",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

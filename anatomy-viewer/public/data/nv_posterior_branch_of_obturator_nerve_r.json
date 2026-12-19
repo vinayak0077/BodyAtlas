@@ -1,0 +1,32 @@
+{
+ "id": "nv_posterior_branch_of_obturator_nerve_r",
+ "name": "Posterior branch of obturator nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_posterior_branch_of_obturator_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior branch of obturator nerve",
+ "description": "POSTERIOR BRANCH OF OBTURATOR NERVE\n\nThe posterior branch of the obturator nerve pierces the anterior part of the obturator externus, and supplies this muscle; it then passes behind the adductor brevis on the front of the adductor magnus, where it divides into numerous muscular branches which are distributed to the adductor magnus and the adductor brevis.",
+ "wiki_text": "It usually gives off an articular filament to the knee-joint.\nArticular branch for the knee-joint.\n\nThe articular branch for the knee-joint is sometimes absent; it either perforates the lower part of the Adductor magnus, or passes through the opening which transmits the femoral artery, and enters the popliteal fossa; it then descends upon the popliteal artery, as far as the back part of the knee-joint, where it perforates the oblique popliteal ligament, and is distributed to the synovial membrane.\n\nIt gives filaments to the popliteal artery.\n\nhttps://en.wikipedia.org/wiki/Posterior_branch_of_obturator_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

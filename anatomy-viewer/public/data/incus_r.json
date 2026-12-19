@@ -1,0 +1,38 @@
+{
+  "id": "incus_r",
+  "name": "Incus",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "incus_r",
+  "group": null,
+  "hierarchy": [
+    "Auditory ossicles",
+    "Skeletal system"
+  ],
+  "text_from": "Incus",
+  "description": "The incus or anvil is a bone in the middle ear.\n\nThe anvil-shaped small bone is one of three ossicles in the middle ear.",
+  "wiki_text": "The incus receives vibrations from the malleus, to which it is connected laterally, and transmits these to the stapes medially.\n\nThe incus is so-called because of its resemblance to an anvil (Latin: Incus).\n\n== Structure ==\n\nThe incus is the second of the ossicles, three bones in the middle ear which act to transmit sound.\n\nIt is shaped like an anvil, and has a long and short crus extending from the body, which articulates with the malleus.: 862  The short crus attaches to the posterior ligament of the incus.\n\nThe long crus articulates with the stirrup at the lenticular process.\n\nThe superior ligament of the incus attaches at the body of the incus to the roof of the tympanic cavity.\n\n== Function ==\n\nVibrations in the middle ear are received via the tympanic membrane.\n\nThe malleus, resting on the membrane, conveys vibrations to the incus.\n\nThis in turn conveys vibrations to the stapes.\n\n== History ==\n\n\"Incus\" means \"anvil\" in Latin.\n\nSeveral sources attribute the discovery of the incus to the anatomist and philosopher Alessandro Achillini.\n\nThe first brief written description of the incus was by Berengario da Carpi in his Commentaria super anatomia Mundini (1521).\n\nAndreas Vesalius, in his De humani corporis fabrica, was the first to compare the second element of the ossicles to an anvil, thereby giving it the name incus.\n\nThe final part of the long limb was once described as a \"fourth ossicle\" by Pieter Paaw in 1615.\n\nhttps://en.wikipedia.org/wiki/Incus",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

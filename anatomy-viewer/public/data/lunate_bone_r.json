@@ -1,0 +1,39 @@
+{
+  "id": "lunate_bone_r",
+  "name": "Lunate bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "lunate_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Lunate bone",
+  "description": "The lunate bone (semilunar bone) is a carpal bone in the human hand.\n\nIt is distinguished by its deep concavity and crescentic outline.",
+  "wiki_text": "It is situated in the center of the proximal row carpal bones, which lie between the ulna and radius and the hand.\n\nThe lunate carpal bone is situated between the lateral scaphoid bone and medial triquetral bone.\n\n== Structure ==\n\nThe lunate is a crescent-shaped carpal bone found within the hand.\n\nThe lunate is found within the proximal row of carpal bones.\n\nProximally, it abuts the radius.\n\nLaterally, it articulates with the scaphoid, medially with the triquetral, and distally with the capitate.\n\nThe lunate also articulates on its distal and medial surface with the hamate bone.: 708 The lunate is stabilised by a medial ligament to the scaphoid and a lateral ligament to the triquetrum.\n\nLigaments between the radius and carpal bone also stabilise the position of the lunate, as does its position in the lunate fossa of the radius.\n\n=== Bone ===\n\nThe proximal surface of the lunate bone is smooth and convex, articulating with the radius.\n\nThe lateral surface is flat and narrow, with a crescentic facet for articulation with the scaphoid.\n\nThe medial surface possesses a smooth and quadrilateral facet for articulation with the triquetral.\n\nThe palmar surface is rough, as is the dorsal surface.\n\nThe dorsal surface is broad and rounded.\n\nThe distal surface of the bone is deep and concave.\n\n=== Blood supply ===\n\nThe lunate receives its blood supply from dorsal and palmar branches.\n\n=== Variation ===\n\nThe lunate has a variable shape.\n\nAbout one-third of lunate bones do not possess a medial facet, meaning they do not articulate with the hamate bone.\n\nAdditionally, in about 20% of people, blood supply may arise from palmar vessels alone.\n\n=== Ossification ===\n\nThe ossification of the lunate bone commences between 18 months and 4 years and 3 months.\n\n== Function ==\n\nThe carpal bones function as a unit to provide a bony superstructure for the hand.: 708  As a proximal carpal bone, the lunate is also involved in movement of the wrist.\n\n== Clinical relevance ==\n\nThe lunate bone is the most frequently dislocated carpal bone.\n\nCarpal coalition\n\nKienbock's disease\n\nTeisen classification\n\n== Etymology ==\n\nThe name of the lunate bone derives from the \"crescent-shaped\" (Latin: lunatus), from Latin luna (\"moon\"), from the bone's resemblance to a crescent moon.\n\nIn amphibians and reptiles, the bone is instead referred to as the intermedium, because of its position between the other two proximal carpals.\n\nhttps://en.wikipedia.org/wiki/Lunate_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sacrospinous_ligament_r",
+ "name": "Sacrospinous ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "sacrospinous_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Sacrospinous ligament",
+ "description": "SACROSPINOUS LIGAMENT\n\nThe sacrospinous ligament (small or anterior sacrosciatic ligament) is a thin, triangular ligament in the human pelvis.",
+ "wiki_text": "The base of the ligament is attached to the outer edge of the sacrum and coccyx, and the tip of the ligament attaches to the spine of the ischium, a bony protuberance on the human pelvis.\n\nIts fibres are intermingled with the sacrotuberous ligament.\n\n== Structure ==\n\nThe sacrotuberous ligament passes behind the sacrospinous ligament.\n\nIn its entire length, the sacrospinous ligament covers the equally triangular coccygeus muscle, to which its closely connected.\n\n== Function ==\n\nThe presence of the ligament in the greater sciatic notch creates an opening (foramen), the greater sciatic foramen, and also converts the lesser sciatic notch into the lesser sciatic foramen.\n\nThe greater sciatic foramen lies above the ligament, and the lesser sciatic foramen lies below it.\n\nThe pudendal vessels and nerve pass behind the sacrospinous ligament directly medially and inferiorly to the ischial spine.\n\nThe inferior gluteal artery, from a branch of the internal iliac artery, pass behind the sciatic nerve and the sacrospinous ligament and is left uncovered in a small opening above the top of the sacrospinous ligament.\n\nThe coccygeal branch of the inferior gluteal artery passes behind the mid-portion of the sacrospinous ligament and pierces the sacrotuberous ligament at multiple locations.\n\nThe main body of the inferior gluteal artery leaves the pelvis posteriorly to the upper border of the sacrospinous ligament, to follow the inferior portion of the sciatic nerve out of the greater sciatic foramen.\n\nThe main function of the ligament is to prevent rotation of the ilium past the sacrum.\n\nLaxity of this ligament and the sacrotuberous ligament allows this rotation to occur.\n\nStresses to these ligaments occur most often when leaning forward or getting out of a chair.\n\n== Clinical significance ==\n\nVaginal prolapse or uterine prolapse may occur in women when other pelvic ligaments and supportive structures are weakened.\n\nOne treatment is sacrospinous fixation.\n\nIn this surgery, the apex of the vagina is sutured to the sacrospinous ligament, which may offer a sturdier support than weakened pelvic ligaments, ideally preventing further prolapse.\n\nhttps://en.wikipedia.org/wiki/Sacrospinous_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

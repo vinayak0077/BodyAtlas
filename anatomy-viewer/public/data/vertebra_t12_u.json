@@ -1,0 +1,41 @@
+{
+  "id": "vertebra_t12_u",
+  "name": "Vertebra T12",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "vertebra_t12_u",
+  "group": null,
+  "hierarchy": [
+    "Thoracic vertebrae",
+    "Vertebral column",
+    "Skeletal system"
+  ],
+  "text_from": "Vertebra T12",
+  "description": "TWELFTH THORACIC VERTEBRAE\n\nThe twelfth thoracic vertebra has the same general characteristics as the eleventh, but may be distinguished from it by its inferior articular surfaces being convex and directed lateralward, like those of the lumbar vertebrae; by the general form of the body, laminae, and spinous process, in which it resembles the lumbar vertebrae; and by each transverse process being subdivided into three elevations, the superior, inferior, and lateral tubercles:",
+  "wiki_text": "the superior and inferior correspond to the mammillary and accessory processes of the lumbar vertebrae.\n\nTraces of similar elevations are found on the transverse processes of the tenth and eleventh thoracic vertebrae.\n\nThe thoracic spinal nerve 12 (T12) passes out underneath it.\n\nhttps://en.wikipedia.org/wiki/Thoracic_vertebrae",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "longissimus_thoracis_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

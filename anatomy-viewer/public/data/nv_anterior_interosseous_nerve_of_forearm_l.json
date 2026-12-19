@@ -1,0 +1,32 @@
+{
+ "id": "nv_anterior_interosseous_nerve_of_forearm_l",
+ "name": "Anterior interosseous nerve of forearm",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_anterior_interosseous_nerve_of_forearm_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior interosseous nerve of forearm",
+ "description": "ANTERIOR INTEROSSEOUS NERVE (OF FOREARM)\n\nThe anterior interosseous nerve (volar interosseous nerve) is a branch of the median nerve that supplies the deep muscles on the anterior of the forearm, except the ulnar (medial) half of the flexor digitorum profundus.",
+ "wiki_text": "Its nerve roots come from C8 and T1.\n\nIt accompanies the anterior interosseous artery along the anterior of the interosseous membrane of the forearm, in the interval between the flexor pollicis longus and flexor digitorum profundus, supplying the whole of the former and (most commonly) the radial half of the latter, and ending below in the pronator quadratus and wrist joint.\n\nNote that the median nerve supplies all flexor muscles of the forearm except for the ulnar half of flexor digitorum profundus and the flexor carpi ulnaris, which is a superficial muscle of the forearm.\n\n== Innervation ==\n\nThe anterior interosseous nerve classically innervates 2.5 muscles:\nwhich are deep muscles of the forearm\n\n-flexor pollicis longus\n-pronator quadratus\n-the radial (lateral) half of flexor digitorum profundus (inserting on the second and third digits)and \n-the inferior radioulnar, wrist and carpal joints.\n\n== Injury ==\n\nA branch of the median nerve, the anterior interosseous nerve (AIN) can be affected by either direct penetrating injury, possibly compression in a fashion similar to carpal tunnel syndrome, but most commonly an idiopathic inflammatory process (referred to an Anterior Interosseous Syndrome).\n\nAs might be expected, the symptoms involve weakness in the muscle innervated by the AIN including the flexor digitorum profundus muscle to the index (and sometimes the middle) finger, the flexor pollicis longus muscle to the thumb and the pronator quadratus of the distal forearm.\n\nAIN also has large sensory nerve to the volar wrist bones and compression of the AIN branch of the median nerve at the elbow can cause referred pain in the volar wrist/distal volar forearm.\n\nNon-surgical treatment consists of splinting, proximal tissue massage and anti-inflammatory drugs.\n\nSurgical treatment consists of releasing the compression on the nerve from surrounding structures.\n\nPronator Syndrome is similar, but involves both the AIN as well as the median nerve proper.\n\n== Clinical significance ==\n\nFollowing peripheral nerve injury to the ulnar nerve, the AIN is often used as a donor branch to reinnervate the paralysed muscles innervated by the ulnar nerve.\n\nhttps://en.wikipedia.org/wiki/Anterior_interosseous_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

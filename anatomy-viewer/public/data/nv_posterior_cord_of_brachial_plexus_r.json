@@ -1,0 +1,32 @@
+{
+ "id": "nv_posterior_cord_of_brachial_plexus_r",
+ "name": "Posterior cord of brachial plexus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_posterior_cord_of_brachial_plexus_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior cord of brachial plexus",
+ "description": "POSTERIOR CORD OF BRACHIAL PLEXUS\n\nThe posterior cord is a part of the infraclavicular part of brachial plexus.",
+ "wiki_text": "It consists of contributions from all of the roots of the brachial plexus.\n\nThe posterior cord gives rise to the following nerves:\n\n-The upper subscapular nerve\n \tRoots: C5-C6 \t\n    Supplies: subscapularis muscle of the rotator cuff\n\n-The lower subscapular nerve\n \tRoots: C5-C6 \n    Supplies: subscapularis muscle, teres major muscle\n\n-The thoracodorsal nerve\n \tRoots: C6-C8\n  \tSupplies: latissimus dorsi muscle\n\n-The axillary nerve\n \tRoots: C5-C6\n  \tSupplies: sensation to the shoulder and motor to the deltoid muscle, the teres minor and the triceps brachii (long head) muscle\n\n-The radial nerve\n \tRoots: C5-C8, T1\n  \tSupplies: triceps brachii muscle, the brachioradialis muscle, the extensor muscles of the fingers and wrist (extensor carpi radialis muscle), supinator, and the extensor and abductor muscles of the thumb.\n\nhttps://en.wikipedia.org/wiki/Posterior_cord",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

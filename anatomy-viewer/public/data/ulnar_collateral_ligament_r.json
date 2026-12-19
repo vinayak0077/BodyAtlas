@@ -1,0 +1,32 @@
+{
+ "id": "ulnar_collateral_ligament_r",
+ "name": "Ulnar collateral ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "ulnar_collateral_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Ulnar collateral ligament",
+ "description": "ULNAR COLLATERAL LIGAMENT (OF ELBOW JOINT)\n\nThe ulnar collateral ligament (UCL) or internal lateral ligament is a thick triangular ligament at the medial aspect of the elbow uniting the distal aspect of the humerus to the proximal aspect of the ulna.",
+ "wiki_text": "== Structure ==\n\nIt consists of two portions, an anterior and posterior united by a thinner intermediate portion.\n\nNote that this ligament is also referred to as the medial collateral ligament and should not be confused with the lateral ulnar collateral ligament (LUCL).\n\nThe anterior portion, directed obliquely forward, is attached, above, by its apex, to the front part of the medial epicondyle of the humerus; and, below, by its broad base to the medial margin of the coronoid process of the ulna.\n\nThe posterior portion, also of triangular form, is attached, above, by its apex, to the lower and back part of the medial epicondyle; below, to the medial margin of the olecranon.\n\nBetween these two bands a few intermediate fibers descend from the medial epicondyle to blend with a transverse band which bridges across the notch between the olecranon and the coronoid process.\n\nThis ligament is in relation with the triceps brachii and flexor carpi ulnaris and the ulnar nerve, and gives origin to part of the flexor digitorum superficialis.\n\n== Injury ==\n\nDuring activities such as overhand baseball pitching, this ligament is subjected to extreme tension, which places the overhand-throwing athlete at risk for injury.\n\nAcute or chronic disruption and/or attenuation of the ulnar collateral ligament often result in medial elbow pain, valgus instability, neurologic deficiency, and impaired throwing performance.\n\nThere are both non-surgical and surgical treatment options.\n\nhttps://en.wikipedia.org/wiki/Ulnar_collateral_ligament_of_elbow_joint",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

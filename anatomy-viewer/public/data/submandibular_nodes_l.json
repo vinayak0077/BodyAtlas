@@ -1,0 +1,32 @@
+{
+ "id": "submandibular_nodes_l",
+ "name": "Submandibular nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "submandibular_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Submandibular nodes",
+ "description": "SUBMANDIBULAR NODES\n\nThe submandibular lymph nodes (submaxillary glands in older texts), three to six in number, are lymph nodes beneath the body of the mandible in the submandibular triangle, and rest on the superficial surface of the submandibular gland.",
+ "wiki_text": "One gland, the middle gland of Stahr, which lies on the facial artery as it turns over the mandible, is the most constant of the series; small lymph glands are sometimes found on the deep surface of the submandibular gland.\n\nThe afferents of the submandibular glands drain the medial canthus, the cheek, the side of the nose, the upper lip, the lateral part of the lower lip, the gums, and the anterior part of the margin of the tongue.\n\nEfferent lymph vessels from the facial and submental lymph nodes also enter the submandibular glands. Their efferent vessels pass to the superior deep cervical lymph nodes.\n\nhttps://en.wikipedia.org/wiki/Submandibular_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

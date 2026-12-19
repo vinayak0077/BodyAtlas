@@ -1,0 +1,78 @@
+{
+  "id": "longissimus_thoracis_muscle_r",
+  "name": "Longissimus thoracis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "longissimus_thoracis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Longissimus muscles",
+    "Erector spinae",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Longissimus thoracis muscle",
+  "description": "LONGISSIMUS\n\nThe longissimus (Latin for 'the longest one') is the muscle lateral to the semispinalis muscles.",
+  "wiki_text": "It is the longest subdivision of the erector spinae muscles that extends forward into the transverse processes of the posterior cervical vertebrae.\n\n== Structure ==\n\n=== Longissimus thoracis et lumborum ===\n\nThe longissimus thoracis et lumborum is the intermediate and largest of the continuations of the erector spinae.\n\nIn the lumbar region (longissimus lumborum), where it is as yet blended with the iliocostalis, some of its fibers are attached to the whole length of the posterior surfaces of the transverse processes and the accessory processes of the lumbar vertebrae, and to the anterior layer of the lumbodorsal fascia.\n\nIn the thoracic region (longissimus thoracis), it is inserted, by rounded tendons, into the tips of the transverse processes of all the thoracic vertebrae, and by fleshy processes into the lower nine or ten ribs between their tubercles and angles.\n\n=== Longissimus cervicis ===\n\nThe longissimus cervicis (transversalis cervicis), situated medial to the longissimus thoracis, arises by long, thin tendons from the summits of the transverse processes of thoracic vertebræ 1–5, and is inserted by similar tendons into the posterior tubercles of the transverse processes of cervical vertebrae 2–6.\n\n=== Longissimus capitis ===\n\nThe longissimus capitis (trachelomastoid muscle) lies medial to the longissimus cervicis, between it and the semispinalis capitis.\n\nIt arises by tendons from the transverse processes of the upper four or five thoracic vertebrae, and the articular processes of the lower three or four cervical vertebrae, and is inserted into the posterior margin of the mastoid process, beneath the splenius capitis and sternocleidomastoid.\n\nIt is almost always crossed by a tendinous intersection near its insertion.\n\nhttps://en.wikipedia.org/wiki/Longissimus",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Eleventh rib",
+    "Ninth rib",
+    "Tenth rib",
+    "Vertebra L1",
+    "Vertebra L2",
+    "Vertebra L3",
+    "Vertebra T10",
+    "Vertebra T11",
+    "Vertebra T12",
+    "Vertebra T9"
+  ],
+  "origin_markers": [
+    "erector_spinae__origin_r"
+  ],
+  "insertion_markers": [
+    "longissimus_thoracis_muscle__insertion9_r",
+    "longissimus_thoracis_muscle__insertion7_r",
+    "longissimus_thoracis_muscle__insertion5_r",
+    "longissimus_thoracis_muscle__insertion3_r",
+    "longissimus_thoracis_muscle__insertion2_r",
+    "longissimus_thoracis_muscle__insertion1_r",
+    "longissimus_thoracis_muscle__insertion_r",
+    "longissimus_thoracis_muscle__insertion6_r",
+    "longissimus_thoracis_muscle__insertion8_r",
+    "longissimus_thoracis_muscle__insertion4_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "eleventh_rib_r",
+    "hip_bone_r",
+    "ninth_rib_r",
+    "tenth_rib_r",
+    "vertebra_l1_u",
+    "vertebra_l2_u",
+    "vertebra_l3_u",
+    "vertebra_t10_u",
+    "vertebra_t11_u",
+    "vertebra_t12_u",
+    "vertebra_t9_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

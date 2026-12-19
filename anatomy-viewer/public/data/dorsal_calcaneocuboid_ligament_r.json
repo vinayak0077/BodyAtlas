@@ -1,0 +1,32 @@
+{
+ "id": "dorsal_calcaneocuboid_ligament_r",
+ "name": "Dorsal calcaneocuboid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "dorsal_calcaneocuboid_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal calcaneocuboid ligament",
+ "description": "DORSAL CALCANEOCUBOID LIGAMENT\n\nThe dorsal calcaneocuboid ligament (superior calcaneocuboid ligament) \nis a thin but broad fasciculus, which passes between the contiguous surfaces of the calcaneus and cuboid, on the dorsal surface of the joint.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_calcaneocuboid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

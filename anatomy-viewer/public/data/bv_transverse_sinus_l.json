@@ -1,0 +1,32 @@
+{
+ "id": "bv_transverse_sinus_l",
+ "name": "Transverse sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_transverse_sinus_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Transverse sinus",
+ "description": "TRANSVERSE SINUS\n\nThe transverse sinuses (left and right lateral sinuses), within the human head, are two areas beneath the brain which allow blood to drain from the back of the head.",
+ "wiki_text": "They run laterally in a groove along the interior surface of the occipital bone.\n\nThey drain from the confluence of sinuses (by the internal occipital protuberance) to the sigmoid sinuses, which ultimately connect to the internal jugular vein.\n\nSee diagram (at right): labeled under the brain as \"SIN.\n\nTRANS.\" (for Latin: sinus transversus).\n\nThe transverse sinuses are of large size and begin at the internal occipital protuberance; one, generally the right, being the direct continuation of the superior sagittal sinus, the other of the straight sinus.\n\nEach transverse sinus passes lateral and forward, describing a slight curve with its convexity upward, to the base of the petrous portion of the temporal bone, and lies, in this part of its course, in the attached margin of the tentorium cerebelli; it then leaves the tentorium and curves downward and medialward (an area sometimes referred to as the sigmoid sinus) to reach the jugular foramen, where it ends in the internal jugular vein.\n\nIn its course it rests upon the squama of the occipital, the mastoid angle of the parietal, the mastoid part of the temporal, and, just before its termination, the jugular process of the occipital; the portion which occupies the groove on the mastoid part of the temporal is sometimes termed the sigmoid sinus.\n\nThe transverse sinuses are frequently of unequal size, with the one formed by the superior sagittal sinus being the larger; they increase in size as they proceed, from back to center.\n\nOn transverse section, the horizontal portion exhibits a prismatic form, the curved portion has a semicylindrical form.\n\nThey receive the blood from the superior petrosal sinuses at the base of the petrous portion of the temporal bone; they communicate with the veins of the pericranium by means of the mastoid and condyloid emissary veins; and they receive some of the inferior cerebral and inferior cerebellar veins, and some veins from the diploë.\n\nThe petrosquamous sinus, when present, runs backward along the junction of the squama and petrous portion of the temporal, and opens into the transverse sinus.\n\nhttps://en.wikipedia.org/wiki/Transverse_sinuses",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

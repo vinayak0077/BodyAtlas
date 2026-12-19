@@ -1,0 +1,32 @@
+{
+ "id": "nv_suprascapular_nerve_l",
+ "name": "Suprascapular nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_suprascapular_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Suprascapular nerve",
+ "description": "SUPRASCAPULAR NERVE\n\nThe suprascapular nerve is a nerve that branches from the upper trunk of the brachial plexus.",
+ "wiki_text": "It is responsible for the innervation of two of the muscles that originate from the scapula, namely the supraspinatus and infraspinatus muscles.\n\n== Structure ==\n\nThe suprascapular nerve arises from the upper trunk of the brachial plexus which is formed by the union of the ventral rami of the fifth and sixth cervical nerves.\n\nAfter branching from the upper trunk, the nerve passes across the posterior triangle of the neck parallel to the inferior belly of the omohyoid muscle and deep to the trapezius muscle.\n\nIt then runs along the superior border of the scapula through the suprascapular canal, in which it enters via the suprascapular notch inferior to the superior transverse scapular ligament and enters the supraspinous fossa.\n\nIt then passes beneath the supraspinatus, and curves around the lateral border of the spine of the scapula through spinogleniod notch to the infraspinous fossa.\n\n== Function ==\n\nThe suprascapular nerve is a mixed peripheral nerve containing motor and sensory components.\n\n=== Motor innervation ===\n\nSupraspinatus muscle\nInfraspinatus muscle (through the spinoglenoid notch)\n\n=== Sensory innervation ===\n\nAcromioclavicular joint\nGlenohumeral joint (shoulder joint)In the supraspinous fossa it gives off two branches to the supraspinatus muscle and in the infraspinous fossa it gives off two branches to the infraspinatus muscle.\n\n== Clinical significance ==\n\nSuprascapular paralysis, causing back pain, problems with abduction and external rotation of the humerus, and wasting away of supraspinatus and infraspinatus.\n\nSupraspinatus muscle helps in 0°-15° arm abduction.\n\nAnd Infraspinatus helps in lateral rotation (external rotation) of humerus.\n\nSuprascapular nerve entrapment syndrome, causing shoulder pain and localized muscular atrophy of the supraspinatus and infraspinatus muscles.\n\nThis can potentially develop due to suprascapular nerve being entrapped and compressed within the suprascapular canal potential anatomical entrapment sites.\n\nhttps://en.wikipedia.org/wiki/Suprascapular_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

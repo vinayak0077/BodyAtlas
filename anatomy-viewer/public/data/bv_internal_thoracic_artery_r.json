@@ -1,0 +1,32 @@
+{
+ "id": "bv_internal_thoracic_artery_r",
+ "name": "Internal thoracic artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_internal_thoracic_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Internal thoracic artery",
+ "description": "INTERNAL THORACIC ARTERY\n\nIn human anatomy, the internal thoracic artery (ITA), previously commonly known as the internal mammary artery (a name still common among surgeons), is an artery that supplies the anterior chest wall and the breasts.",
+ "wiki_text": "It is a paired artery, with one running along each side of the sternum, to continue after its bifurcation as the superior epigastric and musculophrenic arteries.\n\n== Structure ==\n\nThe internal thoracic artery arises from the anterior surface of the subclavian artery near its origin.\n\nIt has a width of between 1-2 mm.It travels downward on the inside of the rib cage, approximately 1 cm from the sides of the sternum, and thus medial to the nipple.\n\nIt is accompanied by the internal thoracic vein.\nIt runs deep to the abdominal external oblique muscle, but superficial to the vagus nerve.\nIn adults, internal thoracic artery lies closest to the sternum at the first intercoastal space.\n\nThe gap between the artery and lateral border of the sternum increases when going downwards, up to 1.1cm to 1.3cm at sixth intercoastal space.\n\nIn children, the gap range from 0.5cm to 1.0cm.\n\n=== Branches ===\n\nMediastinal branches\nThymic branches\nPericardiacophrenic artery - travels with the phrenic nerve\nSternal branches\nPerforating branches\nTwelve anterior intercostal branches, two to each of the top six intercostal spaces.\n\nIn a given space, the upper branch travels laterally along the bottom of the rib until it anastomoses with its corresponding posterior intercostal artery.\n\nThe lower branch of the space anastomoses with a collateral branch of the posterior intercostal artery.After passing the sixth intercostal space, the internal thoracic artery splits into the following two terminal branches:\n\nMusculophrenic artery - roughly follows the costal margin\nSuperior epigastric artery - continues the course of the internal thoracic artery, travelling downward into the abdominal wall\n\n== Function ==\n\nThe internal thoracic artery supplies the chest wall and the breasts.\n\n== Clinical significance ==\n\n=== Use in bypass grafts ===\n\nThe internal thoracic artery is the cardiac surgeon's blood vessel of choice for coronary artery bypass grafting.\n\nThe left ITA has a superior long-term patency to saphenous vein grafts and other arterial grafts (e.g. radial artery, gastroepiploic artery) when grafted to the left anterior descending coronary artery, generally the most important vessel, clinically, to revascularize.Plastic surgeons may use either the left or right internal thoracic arteries for autologous free flap reconstruction of the breast after mastectomy.\n\nUsually, a microvascular anastomosis is performed at the second intercostal space to the artery on which the free flap is based.\n\n=== Figures of ITA grafts ===\n\nFigure of heart with two saphenous vein grafts (SVGs) and a LITA graft - texheartsurgeons.com\nDrawing of the heart with a SVG to the right coronary artery (RCA) and a LITA graft to the LAD - darcystudios.com\nDrawing of the heart with a SVG to the RCA and a LITA graft to the LAD - mayoclinic.org\n\nhttps://en.wikipedia.org/wiki/Internal_thoracic_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_long_thoracic_nerve_l",
+ "name": "Long thoracic nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_long_thoracic_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Long thoracic nerve",
+ "description": "LONG THORACIC NERVE\n\nThe long thoracic nerve (external respiratory nerve of Bell; posterior thoracic nerve) innervates the serratus anterior muscle.",
+ "wiki_text": "== Structure ==\n\nThe long thoracic nerve arises from the anterior rami of the C5, C6, and C7 cervical spinal nerve.\n\nThe root from C7 may occasionally be absent.\n\nThe roots from C5 and C6 pierce through the scalenus medius, while the C7 root passes in front of the muscle.\n\nThe long thoracic nerve descends through the cervicoaxillary canal.\n\nIt is posterior to the brachial plexus, and the axillary artery and vein.\n\nThis takes it deep to the clavicle.\n\nIt rests on the outer surface of the serratus anterior muscle.\n\nIt extends along the side of the thorax to the lower border of the serratus anterior muscle.\n\nIt supplies filaments to each of its digitations (finger-like projections).\n\n== Function ==\n\nThe long thoracic nerve innervates the serratus anterior muscle.\n\n== Clinical significance ==\n\nDue to its long, relatively superficial course, the long thoracic nerve is susceptible to injury, either through direct trauma or stretch.\n\nMechanisms of injury include:\n\n-nerve lesions.\n\n-various sports injuries, typically occurring from a blow to the ribs underneath an outstretched arm.\n\n-surgery for breast cancer, specifically radical mastectomies that involve removal of axillary lymph nodes.\n\n-carrying weight, such as heavy bags, over the shoulder for a prolonged time.\n\n-Parsonage Turner Syndrome, an autoimmune disease.\n\n-Symptoms are often minimal – if symptomatic, a posterior shoulder or scapular burning type of pain may be reported.\n\nSome injuries, particularly lesions, can paralyse the serratus anterior muscle to produce a winged scapula.\n\nThis is most prominent when the arm is lifted forward or when the patient pushes the outstretched arm against a wall.\n\nHowever, even winging may not be evident until the trapezius stretches enough to reveal an injury several weeks later.\n\nhttps://en.wikipedia.org/wiki/Long_thoracic_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

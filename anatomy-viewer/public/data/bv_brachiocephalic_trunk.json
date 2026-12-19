@@ -1,0 +1,32 @@
+{
+ "id": "bv_brachiocephalic_trunk",
+ "name": "Brachiocephalic trunk",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_brachiocephalic_trunk",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Brachiocephalic trunk",
+ "description": "BRACHIOCEPHALIC TRUNK\n\nThe brachiocephalic arterial trunk is an artery that arises from the aorta, it is located in the superior mediastinum and carries oxygenated blood to the right upper limb, the head and the neck.",
+ "wiki_text": "It forms, with the left common carotid artery and left subclavian artery, all of the supra-aortic trunks,\n\nThis is the first large-caliber collateral of the aorta (the first collaterals of the aorta being the coronary arteries).\n\nThis artery, shortly after its origin, divides into two collateral arteries:\n\n-the right common carotid artery\n    -and the right subclavian artery.\n\nIt has no counterpart on the left where it is replaced by the left common carotid artery and the left subclavian artery, which start directly and independently from the roof of the aorta.\n\nIn addition, there are two brachiocephalic veins, one right and one left.\n\nIt arises from the horizontal portion of the aorta just after the first curvature, it measures 2.8 to 3 cm and is located in front and to the right of the two other collaterals of the aorta.\n\nThis trunk rises upwards and to the right, passes in front of the trachea where it divides.\n\nThe right subclavian artery is abandoned by the brachiocephalic arterial trunk above the first rib, it is directed upwards and outwards to bring oxygenated blood to the right upper limb.\n\nIt is continued by the axillary artery and gives various collaterals.\n\nThe right common carotid is more medial than the previous one, it runs vertically upwards to supply the head and neck.\n\nIt will divide into the internal carotid artery and the external carotid artery.\n\nhttps://en.wikipedia.org/wiki/Brachiocephalic_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

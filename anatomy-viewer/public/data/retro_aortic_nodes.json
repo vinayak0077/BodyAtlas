@@ -1,0 +1,32 @@
+{
+ "id": "retro_aortic_nodes",
+ "name": "Retro-aortic nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "retro_aortic_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Retro-aortic nodes",
+ "description": "RETRO-AORTIC LYMPH NODES\n\nThe retroaortic lymph nodes (or postaortic lymph nodes) are placed below the cisterna chyli, on the bodies of the third and fourth lumbar vertebrae.",
+ "wiki_text": "They receive lymphatic trunks from the lateral and preaortic glands, while their efferents end in the cisterna chyli.\n\nhttps://en.wikipedia.org/wiki/Retroaortic_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,39 @@
+{
+  "id": "linea_alba_u",
+  "name": "Linea alba",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "other",
+  "side": "u",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "linea_alba_u",
+  "group": null,
+  "hierarchy": [
+    "Muscles of abdomen",
+    "Abdominal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Linea alba",
+  "description": "The linea alba (Latin: for white line) is a fibrous structure that runs down the midline of the abdomen in humans and other vertebrates.\n\n== Structure ==",
+  "wiki_text": "In humans, the linea alba runs from the xiphoid process to the pubic symphysis down the midline of the abdomen.\n\nThe name means white line as it is composed mostly of collagen connective tissue, which has a white appearance.\n\nIt is formed by the fusion of the aponeuroses of the muscles of the anterior abdominal wall.\n\nIt separates the left and right rectus abdominis muscles.\n\nIn muscular individuals, its presence can be seen on the skin, forming the depression between the left and right halves of a \"six pack\".\n\n== Function ==\n\nThe linea alba stabilises the anterior abdominal wall, as it balances contractile forces from the muscles attached to it.\n\n== Clinical significance ==\n\nA median incision through the linea alba is a common surgical approach for abdominal surgery.\n\nThis is because it consists of mostly connective tissue, and does not contain any primary nerves or blood vessels.\n\nhttps://en.wikipedia.org/wiki/Linea_alba_(abdomen)",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

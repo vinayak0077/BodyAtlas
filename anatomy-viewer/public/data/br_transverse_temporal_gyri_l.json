@@ -1,0 +1,39 @@
+{
+ "id": "br_transverse_temporal_gyri_l",
+ "name": "Transverse temporal gyri",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_transverse_temporal_gyri_l",
+ "group": "Temporal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Temporal lobe"
+ ],
+ "text_from": "Transverse temporal gyri",
+ "description": "TRANSVERSE TEMPORAL GYRI\n\nThe transverse temporal gyri, also called Heschl's gyri () or Heschl's convolutions, are gyri found in the area of primary auditory cortex buried within the lateral sulcus of the human brain, occupying Brodmann areas 41 and 42.",
+ "wiki_text": "Transverse temporal gyri are superior to and separated from the planum temporale (cortex involved in language production) by Heschl’s sulcus.\n\nTransverse temporal gyri are found in varying numbers in both the right and left hemispheres of the brain and one study found that this number is not related to the hemisphere or dominance of hemisphere studied in subjects.\n\nTransverse temporal gyri can be viewed in the sagittal plane as either an omega shape (if one gyrus is present) or a heart shape (if two gyri and a sulcus are present).Transverse temporal gyri are the first cortical structures to process incoming auditory information.\n\nAnatomically, the transverse temporal gyri are distinct in that they run mediolaterally (toward the center of the brain), rather than front to back as all other temporal lobe gyri run.\n\nThe Heschl's gyri are named after Richard L. Heschl.\n\n== Processing tone ==\n\nThe transverse temporal gyri are active during auditory processing under fMRI for tone and semantic tasks.\n\nTransverse temporal gyri were found in one study to have significantly faster processing rates (33 Hz) in the left hemisphere compared to those in the right hemisphere (3 Hz).\n\nAdditionally this difference in processing rate was found to be related to the volume of rate-related cortex in the gyri; right transverse temporal gyri were found to be more active during temporal processing, and these gyri were found to have more “rate-related cortex”.\n\nWhite and grey matter volumes of transverse temporal gyri were not found to relate to this processing speed, although larger white matter volumes in subjects are associated with increased sensitivity to “rapid auditory input”.\n\nThe role of transverse temporal gyri in auditory processing of tone is demonstrated by a study by Wong, Warrier et. al. (2008).\n\nThis study revealed the following: subjects who could successfully form an association between Mandarin Chinese “pitch patterns” and word meaning were found to have transverse temporal gyri with larger volume than subjects who had “difficulty learning these associations.”\n\nSuccessful completion of the previous task also was found to be associated with a “greater concentration of white matter” in the left transverse temporal gyri of the subject.\n\nIn general, larger transverse temporal gyri “could be associated with more efficient processing of speech-related cues which could facilitate learning and perceiving new speech sounds.”\n\n== Inner voice ==\n\nResearch on the inner voice perceived by humans led to the identification of these gyri as the area of the brain activated during such dialogue with oneself.\n\nSpecifically, Heschl's gyrus responded to spontaneous inner speech, while it was hypoactive during task-elicited inner speech (repeating words prompted by an experimenter).\n\n== Mismatch negativity ==\n\nOne of the famous event-related potential (ERP) components is mismatch negativity.\n\nThis component is consider to represent a prediction error process in the brain.\n\nThis ERP has probably two generators, one in the right prefrontal lobe, and the other in the primary auditory regions - the transverse temporal gyrus and the superior temporal gyrus.\n\nhttps://en.wikipedia.org/wiki/Transverse_temporal_gyrus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

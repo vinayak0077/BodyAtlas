@@ -1,0 +1,32 @@
+{
+ "id": "nv_anterior_division_of_mandibular_nerve_l",
+ "name": "Anterior division of mandibular nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_anterior_division_of_mandibular_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior division of mandibular nerve",
+ "description": "ANTERIOR DIVISION OF MANDIBULAR NERVE\n\nThe mandibular nerve divides into a small anterior and large posterior trunk after passing between tensor veli palatini, which is medial, and lateral pterygoid, which is lateral, and giving off a meningeal branch (nervus spinosus) and the nerve to medial pterygoid from its medial side.",
+ "wiki_text": "The anterior division gives off branches to three major muscles of mastication and a buccal branch which is sensory to the cheek:\n\n-the nerve to medial pterygoid muscle,\n-the nerve to tensor veli palatini,\n-the nerve to tensor tympani,\n-the masseteric nerve,\n-the deep temporal nerves,\n-the nerve to lateral pterygoid muscle,\n-and the buccal nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

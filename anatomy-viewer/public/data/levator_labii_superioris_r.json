@@ -1,0 +1,46 @@
+{
+  "id": "levator_labii_superioris_r",
+  "name": "Levator labii superioris",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "levator_labii_superioris_r",
+  "group": null,
+  "hierarchy": [
+    "Facial muscles",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Levator labii superioris",
+  "description": "The levator labii superioris (pl. levatores labii superioris, also called quadratus labii superioris, pl. quadrati labii superioris) is a muscle of the human body used in facial expression.\n\nIt is a broad sheet, the origin of which extends from the side of the nose to the zygomatic bone.",
+  "wiki_text": "== Structure ==\n\nIts medial fibers form the angular head (also known as the levator labii superioris alaeque nasi muscle,) which arises by a pointed extremity from the upper part of the frontal process of the maxilla and passing obliquely downward and lateralward divides into two slips.\n\nOne of these is inserted into the greater alar cartilage and skin of the nose; the other is prolonged into the lateral part of the upper lip, blending with the infraorbital head and with the orbicularis oris.\n\nThe intermediate portion or infraorbital head arises from the lower margin of the orbit immediately above the infraorbital foramen, some of its fibers being attached to the maxilla, others to the zygomatic bone.\n\nIts fibers converge, to be inserted into the muscular substance of the upper lip between the angular head and the levator anguli oris.\n\nThe lateral fibers, forming the zygomatic head (also known as the zygomaticus minor muscle) arise from the malar surface of the zygomatic bone immediately behind the zygomaticomaxillary suture and pass downward and medialward to the upper lip.\n\n== Function ==\n\nIts main function is to elevate the upper lip.\n\nhttps://en.wikipedia.org/wiki/Levator_labii_superioris",
+  "origin": [
+    "Maxilla"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "levator_labii_superioris__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "maxilla_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

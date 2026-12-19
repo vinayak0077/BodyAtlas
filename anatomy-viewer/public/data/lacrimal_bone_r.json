@@ -1,0 +1,39 @@
+{
+  "id": "lacrimal_bone_r",
+  "name": "Lacrimal bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "lacrimal_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Lacrimal bone",
+  "description": "The lacrimal bone is a small and fragile bone of the facial skeleton; it is roughly the size of the little fingernail.\n\nIt is situated at the front part of the medial wall of the orbit.",
+  "wiki_text": "It has two surfaces and four borders.\n\nSeveral bony landmarks of the lacrimal bone function in the process of lacrimation or crying.\n\nSpecifically, the lacrimal bone helps form the nasolacrimal canal necessary for tear translocation.\n\nA depression on the anterior inferior portion of the bone, the lacrimal fossa, houses the membranous lacrimal sac.\n\nTears or lacrimal fluid, from the lacrimal glands, collect in this sac during excessive lacrimation.\n\nThe fluid then flows through the nasolacrimal duct and into the nasopharynx.\n\nThis drainage results in what is commonly referred to a runny nose during excessive crying or tear production.\n\nInjury or fracture of the lacrimal bone can result in posttraumatic obstruction of the lacrimal pathways.\n\n== Structure ==\n\n=== Lateral or orbital surface ===\n\nThe lateral or orbital surface is divided by a vertical ridge, the posterior lacrimal crest, into two parts.\n\nIn front of this crest is a longitudinal groove, the lacrimal sulcus (sulcus lacrimalis), the inner margin of which unites with the frontal process of the maxilla, and the lacrimal fossa is thus completed.\n\nThe upper part of this fossa lodges the lacrimal sac, the lower part, the nasolacrimal duct.\n\nThe portion behind the crest is smooth, and forms part of the medial wall of the orbit.\n\nThe crest, with a part of the orbital surface immediately behind it, gives origin to the lacrimal part of the orbicularis oculi and ends below in a small, hook-like projection, the lacrimal hamulus, which articulates with the lacrimal tubercle of the maxilla, and completes the upper orifice of the nasolacrimal canal; the hamulus sometimes exists as a separate piece, and is then called the lesser lacrimal bone.\n\n=== Medial or nasal surface ===\n\nThe medial or nasal surface presents a longitudinal furrow, corresponding to the crest on the lateral surface.\n\nThe area in front of this furrow forms part of the middle meatus of the nose.\n\nThe area behind it articulates with the ethmoid, and completes some of the anterior ethmoidal cells.\n\n=== Borders ===\n\nOf the four borders:\n\nthe anterior articulates with the frontal process of the maxilla;\n\nthe posterior with the lamina papyracea of the ethmoid;\n\nthe superior with the frontal bone.\n\nThe inferior is divided by the lower edge of the posterior lacrimal crest into two parts:\n\nthe posterior part articulates with the orbital plate of the maxilla;\n\nthe anterior is prolonged downward as the descending process, which articulates with the lacrimal process of the inferior nasal concha, and assists in forming the canal for the nasolacrimal duct.\n\n=== Development ===\n\nThe lacrimal is ossified from a single center, which appears about the twelfth week in the membrane covering the cartilaginous nasal capsule.\n\n=== Articulations ===\n\nThe lacrimal articulates with four bones: two of the cranium, the frontal and ethmoid, and two of the face, the maxilla and the inferior nasal concha.\n\n== Other animals ==\n\nIn early lobe-finned fishes and ancestral tetrapods, the lacrimal bone is a relatively large and robust bone, running from the orbit to the nostrils.\n\nIt forms part of the side of the face, between the nasal bones and the maxilla.\n\nIn primitive forms, it is often accompanied by a much smaller septomaxilla bone, lying immediately behind the nasal opening, but this is lost in most modern species.\n\nThe lacrimal bone is often smaller in living vertebrates, and is no longer always directly associated with the nasal opening, although it retains its connection with the orbit.\n\nThe bone is entirely absent in living amphibians, as well as some reptilian species.\n\n=== Dinosaurs ===\n\nIn dinosaurs, the lacrimal bone usually defines the anterior rim of the orbit (eye socket), and the posterior rim of the antorbital fenestra.\n\nIn some theropods (e.g.\n\nAllosaurus, Ceratosaurus, Albertosaurus) the upper part of the lacrimal bone grew in such a manner as to form a horn on the top of the dinosaur's head, usually situated above, and anterior to the eye.\n\nIn many dinosaurs, the lacrimal bone comes into contact with the nasal bone, the jugal bone, the prefrontal bone, and the maxillary and premaxillary bones.\n\nThe boundaries where some of these bones meet with the others are called sutures.\n\nRarely, the lacrimal bones fused with the nasal bones to form a pair of \"nasolacrimal\" crests, which are present in dinosaurs such as Dilophosaurus, Megapnosaurus and Sinosaurus.\n\nhttps://en.wikipedia.org/wiki/Lacrimal_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

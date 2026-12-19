@@ -1,0 +1,39 @@
+{
+  "id": "lower_first_premolar_r",
+  "name": "Lower first premolar",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "lower_first_premolar_r",
+  "group": null,
+  "hierarchy": [
+    "Posterior teeth",
+    "Teeth",
+    "Skeletal system"
+  ],
+  "text_from": "Lower first premolar",
+  "description": "PREMOLAR\n\nThe premolars, also called premolar teeth, or bicuspids, are transitional teeth located between the canine and molar teeth.",
+  "wiki_text": "In humans, there are two premolars per quadrant in the permanent set of teeth, making eight premolars total in the mouth.\n\nThey have at least two cusps.\n\nPremolars can be considered transitional teeth during chewing, or mastication.\n\nThey have properties of both the canines, that lay anterior and molars that lay posterior, and so food can be transferred from the canines to the premolars and finally to the molars for grinding, instead of directly from the canines to the molars.\n\n== Human anatomy ==\n\nThe premolars in humans are the maxillary first premolar, maxillary second premolar, mandibular first premolar, and the mandibular second premolar.\n\nPremolar teeth by definition are permanent teeth distal to the canines, preceded by deciduous molars.\n\n=== Morphology ===\n\nThere is always one large buccal cusp, especially so in the mandibular first premolar.\n\nThe lower second premolar almost always presents with two lingual cusps.The lower premolars and the upper second premolar usually have one root.\n\nThe upper first usually has two roots, but can have just one root, notably in Sinodonts, and can sometimes have three roots.Premolars are unique to the permanent dentition.\n\nPremolars are referred to as bicuspid (has two main cusps), a buccal and a palatal/lingual cusp which are separated by a mesiodistal occlusal fissure.\n\nThe maxillary premolars are trapezoidal in shape.\n\nWhilst the mandibular premolars are rhomboidal in shape.\n\n==== Maxillary first premolar ====\n\nThe crown of the tooth appears ovoid, wider buccally than palatally\n\nFrom a buccal view, the first premolar is similar to the adjacent canine\n\nRoots: Two roots buccal and palatal.\n\nSometimes (40%) there is only one root.\n\n==== Maxillary second premolar ====\n\nSimilar to maxillary first premolar but the mesio-buccal and disto-buccal corners are rounder\n\nThe two cusps are smaller and more equal in size\n\nShorter occlusal fissure\n\nUsually one root\n\n==== Mandibular first premolar ====\n\n-The smallest premolar out of all four\n\n-Dominant buccal cusp and a very small lingual cusp\n\n-The buccal cusp is broad and the lingual cusp is less than half the size of the buccal cusp.\n\n-Two-thirds of the buccal surface can be seen from the occlusal aspect\n\n-A single conical root with an oval/round cross section.\n\n-The root is grooved longitudinally both mesially and distally.\n\n==== Mandibular second premolar ====\n\nThe crown is larger than the mandibular first premolar\n\nLingual cusp is smaller than the buccal cusp but better developed.\n\nThe lingual and buccal cusp is separated by a well defined mesiodistal occlusal fissure\n\nThe lingual cusp is divided into two; the mesiolingual and distolingual cusps with the mesiolingual cusp being higher and wider than the distolingual.\n\nRoot: Single conical root, oval/round in cross section.\n\n== Orthodontics ==\n\nThe four first premolars are the most commonly removed teeth, in 48.8% of cases, when teeth are removed for orthodontic treatment (which is in 45.8% of orthodontic patients).\n\nThe removal of only the maxillary first premolars is the second likeliest option, in 14.5% of cases.\n\n== Other mammals ==\n\nIn primitive placental mammals there are four premolars per quadrant, but the most mesial two (closer to the front of the mouth) have been lost in catarrhines (Old World monkeys and apes, including humans).\n\nPaleontologists therefore refer to human premolars as Pm3 and Pm4.\n\nhttps://en.wikipedia.org/wiki/Premolar",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

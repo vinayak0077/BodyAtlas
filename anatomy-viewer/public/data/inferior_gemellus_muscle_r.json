@@ -1,0 +1,46 @@
+{
+  "id": "inferior_gemellus_muscle_r",
+  "name": "Inferior gemellus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "inferior_gemellus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Deep gluteal muscles",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Inferior gemellus muscle",
+  "description": "GEMELLI MUSCLES\n\nThe gemelli muscles are the inferior gemellus muscle",
+  "wiki_text": "and the superior gemellus muscle, two small accessory fasciculi to the tendon of the internal obturator muscle.\n\nThe gemelli muscles belong to the lateral rotator group of six muscles of the hip that rotate the femur in the hip joint.\n\n== Superior gemellus muscle ==\n\nThe gemelli muscles are two small muscular fasciculi, accessories to the tendon of the internal obturator muscle which is received into a groove between them.\n\nThe superior gemellus muscle is the higher placed gemellus muscle that arises from the outer (gluteal) surface of the ischial spine, and blends with the upper part of the tendon of the internal obturator.\n\nIt is smaller than the inferior gemellus.\n\nIn some people, the fibres of the gemellus superior extend further than average, and are prolonged onto the medial surface of the greater trochanter of the femur.\n\nThe superior and inferior gemelli are supplied by the inferior gluteal artery.\n\nNerve supply to the superior gemellus is from the supply to the internal obturator – L5, S1, and S2.\n\n== Inferior gemellus muscle ==\n\nThe inferior gemellus muscle arises from the upper part of the ischial tuberosity, immediately below the groove for the internal obturator tendon.\n\nIt blends with the lower part of the tendon, and is inserted with it into the medial surface of the greater trochanter.\n\nIt is rarely absent.\n\nLike the internal obturator muscle, the gemellus superior and gemellus inferior help to steady the femoral head in the acetabulum.\n\nBoth muscles also help to laterally rotate the extended thigh and abduct the flexed thigh at the hip by assisting the internal obturator.\n\nThe gemelli muscles act to compensate the reduced power of the internal obturator as it turns around the lesser sciatic notch.Blood supply is from the inferior gluteal artery.\n\nNerve supply is from the supply to the quadratus femoris – L4 to S1.Etymology: Gemellus is the diminutive of \"geminus\" meaning twin, doubled or duplicated.\n\nThe superior and inferior gemellus muscles are paired and perform the same action.\n\nhttps://en.wikipedia.org/wiki/Gemelli_muscles",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "inferior_gemellus_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

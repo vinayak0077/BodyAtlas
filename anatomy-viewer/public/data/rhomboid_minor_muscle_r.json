@@ -1,0 +1,45 @@
+{
+  "id": "rhomboid_minor_muscle_r",
+  "name": "Rhomboid minor muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "rhomboid_minor_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Hypaxial muscles of back",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Rhomboid minor muscle",
+  "description": "In human anatomy, the rhomboid minor is a small skeletal muscle on the back that connects the scapula with the vertebrae of the spinal column.\n\nLocated inferior to levator scapulae and superior to rhomboid major, it acts together with the latter to keep the scapula pressed against the thoracic wall.",
+  "wiki_text": "It lies deep to trapezius but superficial to the long spinal muscles.\n\n== Origin and insertion ==\n\nThe rhomboid minor arises from the inferior border of the nuchal ligament, from the spinous processes of the seventh cervical and first thoracic vertebrae, and from the intervening supraspinous ligaments.\n\nIt is inserted into a small area of the medial border of the scapula at the level of the scapular spine.\n\n== Action ==\n\nTogether with the rhomboid major, the rhomboid minor retracts the scapula when trapezius is contracted.\n\nActing as a synergist to the trapezius, the rhomboid major and minor elevate the medial border of the scapula medially and upward, working in tandem with the levator scapulae muscle to rotate the scapulae downward.\n\nWhile other shoulder muscles are active, the rhomboid major and minor stabilize the scapula.\n\n== Innervation and blood supply ==\n\nThe nerve supply comes from the dorsal scapular nerve, with most of its fibers derived from the C5 nerve root and only minor contribution from C4 or C6.\n\nThe rhomboid minor gets its arterial blood supply from the dorsal scapular artery.\n\n== Variation ==\n\nIt is usually separated from the rhomboid major by a slight interval, but the adjacent margins of the two muscles are occasionally united.\n\nhttps://en.wikipedia.org/wiki/Rhomboid_minor_muscle",
+  "origin": [],
+  "insertion": [
+    "Scapula"
+  ],
+  "origin_markers": [],
+  "insertion_markers": [
+    "rhomboid_minor_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "scapula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,63 @@
+{
+  "id": "plantar_interossei_muscles_r",
+  "name": "Plantar interossei muscles",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "plantar_interossei_muscles_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of foot",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Plantar interossei muscles",
+  "description": "In human anatomy, plantar interossei muscles are three muscles located between the metatarsal bones in the foot.\n\n== Structure ==",
+  "wiki_text": "The three plantar interosseous muscles are unipennate, as opposed to the bipennate structure of dorsal interosseous muscles, and originate on a single metatarsal bone.\n\nThe three muscles originate on the medial aspect of metatarsals III-V.\n\nThe muscles cross the metatarsophalangeal joint of toes III-V so the insertions correspond with the origin and there is no crossing between toes.The muscles then continue distally along the foot and insert in the proximal phalanges III-V.\n\nThe muscles cross the metatarsophalangeal joint of toes III-V so the insertions correspond with the origin and there is no crossing between toes.\n\n=== Innervation ===\n\nAll three plantar interosseous muscles are innervated by the lateral plantar nerve.\n\nThe lateral plantar nerve is a branch from the tibial nerve, which originally branches off the sciatic nerve from the sacral plexus.\n\n== Function ==\n\nSince the intersseous muscles cross on the metatarsophalangeal joint, then they act on that specific joint and cause adduction of toes III, IV, and V.Adduction itself is not of extreme importance to the toes, but these muscles work together with the dorsal interosseous muscles in flexion of the foot.\n\nThey also work together to strengthen the metatarsal arch.\n\nhttps://en.wikipedia.org/wiki/Plantar_interossei_muscles",
+  "origin": [
+    "Fifth metatarsal bone",
+    "Fourth metatarsal bone",
+    "Third metatarsal bone"
+  ],
+  "insertion": [
+    "Proximal phalanx of fifth finger of foot",
+    "Proximal phalanx of fourth finger of foot",
+    "Proximal phalanx of third finger of foot"
+  ],
+  "origin_markers": [
+    "plantar_interossei_muscles__origin_r",
+    "plantar_interossei_muscles__origin1_r",
+    "plantar_interossei_muscles__origin2_r"
+  ],
+  "insertion_markers": [
+    "plantar_interossei_muscles__insertion2_r",
+    "plantar_interossei_muscles__insertion1_r",
+    "plantar_interossei_muscles__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fifth_metatarsal_bone_r",
+    "fourth_metatarsal_bone_r",
+    "proximal_phalanx_of_fifth_finger_of_foot_r",
+    "proximal_phalanx_of_fourth_finger_of_foot_r",
+    "proximal_phalanx_of_third_finger_of_foot_r",
+    "third_metatarsal_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nasopharynx",
+ "name": "Nasopharynx",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "nasopharynx",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Nasopharynx",
+ "description": "NASOPHARYNX\n\nThe upper portion of the pharynx, the nasopharynx, extends from the base of the skull to the upper surface of the soft palate.",
+ "wiki_text": "It includes the space between the internal nares and the soft palate and lies above the oral cavity.\n\nThe adenoids, also known as the pharyngeal tonsils, are lymphoid tissue structures located in the posterior wall of the nasopharynx.\n\nWaldeyer's tonsillar ring is an annular arrangement of lymphoid tissue in both the nasopharynx and oropharynx.\n\nThe nasopharynx is lined by respiratory epithelium that is pseudostratified, columnar, and ciliated.\n\nPolyps or mucus can obstruct the nasopharynx, as can congestion due to an upper respiratory infection.\n\nThe auditory tube, which connects the middle ear to the pharynx, opens into the nasopharynx at the pharyngeal opening of the auditory tube.\n\nThe opening and closing of the auditory tubes serves to equalize the barometric pressure in the middle ear with that of the ambient atmosphere.\n\nDetails of torus tubarius\n\nThe anterior aspect of the nasopharynx communicates through the choanae with the nasal cavities.\n\nOn its lateral wall is the pharyngeal opening of the auditory tube, somewhat triangular in shape and bounded behind by a firm prominence, the torus tubarius or cushion, caused by the medial end of the cartilage of the tube that elevates the mucous membrane.\n\nTwo folds arise from the cartilaginous opening:\n\n-the salpingopharyngeal fold, a vertical fold of mucous membrane extending from the inferior part of the torus and containing the salpingopharyngeus muscle\n\n-the salpingopalatine fold, a smaller fold, in front of the salpingopharyngeal fold, extending from the superior part of the torus to the palate and containing the levator veli palatini muscle.\n\nIt also contains some muscle fibres called salpingopalatine muscle\n\nThe tensor veli palatini is lateral to the levator and does not contribute to the fold, since the origin is deep to the cartilaginous opening.\n\nhttps://en.wikipedia.org/wiki/Pharynx",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

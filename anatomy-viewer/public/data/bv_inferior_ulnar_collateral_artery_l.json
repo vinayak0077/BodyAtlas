@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_ulnar_collateral_artery_l",
+ "name": "Inferior ulnar collateral artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_ulnar_collateral_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior ulnar collateral artery",
+ "description": "INFERIOR ULNAR COLLATERAL ARTERY\n\nThe inferior ulnar collateral artery (anastomotica magna artery) is an artery in the arm.",
+ "wiki_text": "It arises about 5 cm. above the elbow from the brachial artery.\n\n== Course ==\n\nIt passes medialward upon the Brachialis, and piercing the medial intermuscular septum, winds around the back of the humerus between the Triceps brachii and the bone, forming, by its junction with the profunda brachii, an arch above the olecranon fossa.\n\n== Branches and anastomoses ==\n\nAs the vessel lies on the brachialis, it gives off branches which ascend to join the superior ulnar collateral: others descend in front of the medial epicondyle, to anastomose with the anterior ulnar recurrent.\nBehind the medial epicondyle a branch anastomoses with the superior ulnar collateral and posterior ulnar recurrent arteries.\n\nhttps://en.wikipedia.org/wiki/Inferior_ulnar_collateral_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

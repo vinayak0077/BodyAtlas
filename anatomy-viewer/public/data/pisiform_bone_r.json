@@ -1,0 +1,43 @@
+{
+  "id": "pisiform_bone_r",
+  "name": "Pisiform bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "pisiform_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Pisiform bone",
+  "description": "The pisiform bone ( or ), also spelled pisiforme (from the Latin pisifomis, pea-shaped), is a small knobbly, sesamoid bone that is found in the wrist.\n\nIt forms the ulnar border of the carpal tunnel.",
+  "wiki_text": "== Structure ==\n\nThe pisiform is a sesamoid bone, with no covering membrane of periosteum.\n\nIt is the last carpal bone to ossify.\n\nThe pisiform bone is a small bone found in the proximal row of the wrist (carpus).\n\nIt is situated where the ulna joins the wrist, within the tendon of the flexor carpi ulnaris muscle.\n\nIt only has one side that acts as a joint, articulating with the triquetral bone.\n\nIt is on a plane anterior to the other carpal bones and is spheroidal in form.\n\nThe pisiform bone has four surfaces:\n\nThe dorsal surface is smooth and oval, and articulates with the triquetral: this facet approaches the superior, but not the inferior border of the bone.\n\nThe palmar surface is rounded and rough, and gives attachment to the transverse carpal ligament, the flexor carpi ulnaris and the abductor digiti quinti.\n\nThe lateral surface is rough, and concave.\n\nThe medial surface' is rough and usually convex.\n\n== Etymology ==\n\nThe etymology derives from the Latin pīsum which means \"pea\" ultimately derived from the Greek \"pison\" (pea).\n\n== Function ==\n\nThe pisiform bone is most recognizable as an unassuming palmar projection forming the heel of your hand.\n\nThe pisiform bone, along with the hamulus of the hamate, defines the medial boundary of the carpal tunnel because the pisiform body acts as one of the four attachments points of the flexor retinaculum.\n\nIt also acts as an attachment site for tendons of the abductor digiti minimi and for the flexor carpi ulnaris - the tendon in which it develops.\n\nThe pisiform is the only carpal bone with insertions and attachments for the abductor digiti minimi and the flexor carpi ulnaris.\n\nIt is suggested that due to the pisiform's surprisingly large range of movement along its articulation surface with the triquetral bone (about 1 cm of movement is allowed), contraction of the flexor carpi ulnaris is necessary for the pisiform to remain stable enough for the abductor digiti minimi to function effectively.\n\nIn clinical studies, the pisiform has been removed as treatment for osteoarthritis in the pisotriquetral joint.\n\nWhile some studies came to the conclusion that the pisiform \"contributes to the stability of the ulnar column of the wrist\", others suggested that while excision slightly impairs the range of motion of the wrist (especially wrist extension), the forces generated within the wrist are not significantly impacted.\n\nSubjects in the latter study did report impaired function after excision when performing heavy lifting and weightbearing activities, but this is suggested to be subjective considering that they did not have to change occupation or their level of activity as a result of the excision.\n\n== Development ==\n\nCompared with other non-human primates, humans have a short pisiform bone.\n\nThis dramatic size difference is suggested to be the outcome of a lost growth plate in hominins some time between Australopithecus afarensis, who has been shown to have an elongated and ape-like pisiform, and Homo neanderthalensis, who is suggested to have a pisiform resembling the modern human condition.\n\nIt is suggested that the first signs of human pisiform ossification, observed between the ages of 7 and 12, corresponds to the period of secondary pisiform ossification in apes.\n\nThis can point to a couple different changes in development: either this growth plate loss in humans is also accompanied by a developmental shift in the timing of pisiform formation, or it is the primary center that fails to form in humans and as a result our pisiform is homologous to the epiphysis of other mammalian pisiforms.\n\nStudies looking at the effect of Hox gene knockouts on the formation of the pisiform in mice have suggested that the modification of Hoxa11 or Hoxd11 genes, or the downstream targets they affect, could have acted as the mechanism for the reduction we see in the human pisiform condition.\n\n== Evolution ==\n\nThere are several hypotheses that seek to explain why we see pisiform reduction during the course of hominin evolution.\n\nSome suggest that the reduction of the pisiform allowed for ulnar deviation and that allowed for greater extension in the human wrist which increased our capacity for throwing.\n\nScholars with this point of view would believe that these anatomical changes would improve the action of clubbing in our hominin ancestors.\n\nOthers suggest that the pisiform's link with Hoxa11 and Hoxd11 could tie its developmental history to that of the forearm, whose length is determined by Hox gene expression.\n\nWithin the context of this hypothesis, because modern forearm proportions are not seen until Homo erectus at 1.5 million years ago, it is possible that pisiform reduction would have also occurred around this time.\n\nAlternatively, the same group suggests that the reduction could be a reflection of independent selection associated with the production and use of stone tools, but changes in pisiform morphology have yet to be studied in relation to their effect on wrist function.\n\n== Other animals ==\n\nAll other tetrapods have a pisiform, being the most common sesamoid.\n\nIn mammals and non-human primates, the pisiform is an enlarged and elongated bone that articulates with the distal ulna.\n\nIn some taxa, the pisiform even articulates with the hammate or radius.\n\nIn these non-human taxa, the pisiform develops from two ossification centers that are divided by a palmar epiphyseal plate.\n\nBecause in other mammals, the bone does not follow a typical sesamoid development pattern and can be seen articulating with more than one bone, the pisiform is not a true sesamoid bone.\n\nhttps://en.wikipedia.org/wiki/Pisiform_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "abductor_digiti_minimi_of_hand_r",
+    "humeral_head_of_flexor_carpi_ulnaris_r",
+    "ulnar_head_of_flexor_carpi_ulnaris_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

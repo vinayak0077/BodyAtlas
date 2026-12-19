@@ -1,0 +1,32 @@
+{
+ "id": "radiate_carpal_ligament_r",
+ "name": "Radiate carpal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "radiate_carpal_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Radiate carpal ligament",
+ "description": "RADIATE CARPAL LIGAMENT\n\nThe radiate carpal ligament is a group of about seven fibrous bands which diverge in all directions on the palmar surface of the carpal bones.",
+ "wiki_text": "The majority of the bands radiate from the capitate to the scaphoid, lunate, and triquetral bones.\n\nhttps://en.wikipedia.org/wiki/Radiate_carpal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

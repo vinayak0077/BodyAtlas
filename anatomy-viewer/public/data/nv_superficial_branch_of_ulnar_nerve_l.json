@@ -1,0 +1,32 @@
+{
+ "id": "nv_superficial_branch_of_ulnar_nerve_l",
+ "name": "Superficial branch of ulnar nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_superficial_branch_of_ulnar_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superficial branch of ulnar nerve",
+ "description": "SUPERFICIAL BRANCH OF ULNAR NERVE\n\nThe superficial branch of the ulnar nerve is a terminal branch of the ulnar nerve.",
+ "wiki_text": "It supplies the palmaris brevis and the skin on the ulnar side of the hand.\n\nIt also divides into a common palmar digital nerve and a proper palmar digital nerve.\n\nThe proper digital branches are distributed to the fingers in the same manner as those of the median nerve.\n\nhttps://en.wikipedia.org/wiki/Superficial_branch_of_ulnar_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

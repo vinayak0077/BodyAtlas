@@ -1,0 +1,32 @@
+{
+ "id": "bv_colic_branch_of_ileocolic_artery",
+ "name": "Colic branch of ileocolic artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_colic_branch_of_ileocolic_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Colic branch of ileocolic artery",
+ "description": "COLIC BRANCH OF ILEOCOLIC ARTERY\n\nThe colic branch of ileocolic artery is a small artery in the abdomen.",
+ "wiki_text": "The ileocolic artery of the superior mesenteric artery branches off into the ascending colic artery, the anterior and posterior cecal arteries, the appendicular artery, and the ileal branches.\n\nhttps://en.wikipedia.org/wiki/Colic_branch_of_ileocolic_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

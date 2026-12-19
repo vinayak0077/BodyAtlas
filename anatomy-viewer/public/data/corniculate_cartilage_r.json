@@ -1,0 +1,38 @@
+{
+  "id": "corniculate_cartilage_r",
+  "name": "Corniculate cartilage",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "corniculate_cartilage_r",
+  "group": null,
+  "hierarchy": [
+    "Laryngeal cartilages",
+    "Skeletal system"
+  ],
+  "text_from": "Corniculate cartilage",
+  "description": "The corniculate cartilages are two small conical nodules consisting of elastic cartilage, which articulate with the summits of the arytenoid cartilages and serve to prolong them posteriorly and medially.\n\nThey are situated in the posterior parts of the aryepiglottic folds of mucous membrane, and are sometimes fused with the arytenoid cartilages.",
+  "wiki_text": "https://en.wikipedia.org/wiki/Corniculate_cartilages",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

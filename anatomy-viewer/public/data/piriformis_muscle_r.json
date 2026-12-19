@@ -1,0 +1,51 @@
+{
+  "id": "piriformis_muscle_r",
+  "name": "Piriformis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "piriformis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Deep gluteal muscles",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Piriformis muscle",
+  "description": "The piriformis muscle (from Latin piriformis 'pear-shaped') is a muscle in the gluteal region of the lower limbs.\n\nIt is one of the six muscles in the lateral rotator group.",
+  "wiki_text": "== Structure ==\n\nThe piriformis muscle originates from the anterior (front) part of the sacrum, the part of the spine in the gluteal region.\n\nIt uses three fleshy digitations, attached to the second sacral vertebra, the third sacral vertebra, and the fourth sacral vertebra.\n\nIt also arises from the superior margin of the greater sciatic notch (as well as the sacroiliac joint capsule and the sacrotuberous ligament).\n\nA few fibers also arise from the margin of the greater sciatic foramen, and from the anterior surface of the sacrotuberous ligament.\n\nIt exits the pelvis through the greater sciatic foramen.\n\nIt then inserts onto the greater trochanter of the femur.\n\nIts tendon often joins with the tendons of the superior gemellus, inferior gemellus, and obturator internus muscles prior to insertion.\n\nThe piriformis is a flat muscle, pyramidal in shape.\n\nIt lies almost parallel with the posterior margin of the gluteus medius.\n\nIt is situated partly within the pelvis against its posterior wall, and partly at the back of the hip-joint.\n\n=== Innervation ===\n\nThe piriformis muscle is innervated by the piriformis nerve.\n\n=== Variation ===\n\nIn around 80% of the population, the sciatic nerve travels below the piriformis muscle.\n\nIn 17% of people, the piriformis muscle is pierced by parts or all of the sciatic nerve.\n\nSeveral variations occur, but the most common type of anomaly (81% of anomalies) is the Beaton's type B which is when the common peroneal nerve pierces the piriformis muscle.\n\nIt may be united with the gluteus medius, send fibers to the gluteus minimus, or receive fibers from the superior gemellus.\n\nIt may have one or two sacral attachments; or it may be inserted into the capsule of the hip joint.\n\n== Function ==\n\nThe piriformis muscle is part of the lateral rotators of the hip, along with the quadratus femoris, gemellus inferior, gemellus superior, obturator externus, and obturator internus.\n\nThe piriformis laterally rotates the femur with hip extension and abducts the femur with hip flexion.\n\nAbduction of the flexed thigh is important in the action of walking because it shifts the body weight to the opposite side of the foot being lifted, which prevents falling.\n\nThe action of the lateral rotators can be understood by crossing the legs to rest an ankle on the knee of the other leg.\n\nThis causes the femur to rotate and point the knee laterally.\n\nThe lateral rotators also oppose medial rotation by the gluteus medius and gluteus minimus.\n\nWhen the hip is flexed to 90 degrees, piriformis abducts the femur at the hip and reverses primary function, internally rotating the hip when the hip is flexed at 90 degrees or more. (Netter's Clinical Anatomy, 2010)\n\n== Clinical significance ==\n\nPiriformis syndrome occurs when the piriformis irritates the sciatic nerve, which comes into the gluteal region beneath the muscle, causing pain in the buttocks and referred pain along the sciatic nerve.\n\nThis referred pain is known as sciatica.\n\nSeventeen percent of the population has their sciatic nerve coursing through the piriformis muscle.\n\nThis subgroup of the population is predisposed to developing sciatica.\n\nSciatica can be described by pain, tingling, or numbness deep in the buttocks and along the sciatic nerve.\n\nSitting down, stretching, climbing stairs, and performing squats usually increases pain.\n\nDiagnosing the syndrome is usually based on symptoms and on the physical exam.\n\nMore testing, including MRIs, X-rays, and nerve conduction tests can be administered to exclude other possible diseases.\n\nIf diagnosed with piriformis syndrome, the first treatment involves progressive stretching exercises, massage therapy (including neuromuscular therapy) and physical treatment.\n\nCorticosteroids can be injected into the piriformis muscle if pain continues.\n\nFindings suggest the possibility that Botulinum toxin type B may be of potential benefit in the treatment of pain attributed to piriformis syndrome.\n\nA more invasive, but sometimes necessary treatment involves surgical exploration; however, the side effects of the surgery could be much worse than alternative treatments such as physical therapy.\n\nSurgery should always be a last resort.\n\n=== Landmark ===\n\nThe piriformis is a very important landmark in the gluteal region.\n\nAs it travels through the greater sciatic foramen, it effectively divides it into an inferior and superior part.\n\nThis determines the name of the vessels and nerves in this region – the nerve and vessels that emerge superior to the piriformis are the superior gluteal nerve and superior gluteal vessels.\n\nInferiorly, it is the same, and the sciatic nerve also travels inferiorly to the piriformis.\n\n== History ==\n\nThe piriformis muscle was first named by Adriaan van den Spiegel, a professor from the University of Padua in the 16th century.\n\nhttps://en.wikipedia.org/wiki/Piriformis_muscle",
+  "origin": [
+    "Sacrum"
+  ],
+  "insertion": [
+    "Femur"
+  ],
+  "origin_markers": [
+    "piriformis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "piriformis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r",
+    "sacrum_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

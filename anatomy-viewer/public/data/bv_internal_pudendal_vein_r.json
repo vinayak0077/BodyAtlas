@@ -1,0 +1,32 @@
+{
+ "id": "bv_internal_pudendal_vein_r",
+ "name": "Internal pudendal vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_internal_pudendal_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Internal pudendal vein",
+ "description": "INTERNAL PUDENDAL VEINS\n\nThe internal pudendal veins (internal pudic veins) are a set of veins in the pelvis.",
+ "wiki_text": "They are the venae comitantes of the internal pudendal artery.\n\nInternal pudendal veins are enclosed by pudendal canal, with internal pudendal artery and pudendal nerve.\n\nThey begin in the deep veins of the vulva and of the penis, issuing from the bulb of the vestibule and the bulb of the penis, respectively.\n\nThey accompany the internal pudendal artery, and unite to form a single vessel, which ends in the internal iliac vein.\n\nThey receive the veins from the urethral bulb, the perineal and inferior hemorrhoidal veins.\n\nThe deep dorsal vein of the penis communicates with the internal pudendal veins, but ends mainly in the pudendal plexus.\n\nhttps://en.wikipedia.org/wiki/Internal_pudendal_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

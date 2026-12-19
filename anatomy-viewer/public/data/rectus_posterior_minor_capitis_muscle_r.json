@@ -1,0 +1,51 @@
+{
+  "id": "rectus_posterior_minor_capitis_muscle_r",
+  "name": "Rectus posterior minor capitis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "rectus_posterior_minor_capitis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Suboccipital muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Rectus posterior minor capitis muscle",
+  "description": "The rectus posterior minor capitis minor arises by a narrow pointed tendon from the tubercle on the posterior arch of the atlas, and, widening as it ascends, is inserted into the medial part of the inferior nuchal line of the occipital bone and the surface between it and the foramen magnum, and also takes some attachment to the spinal dura mater.\n\nThe synergists are the rectus capitis posterior major and obliquus capitis.",
+  "wiki_text": "Connective tissue bridges were noted at the atlanto-occipital joint between the rectus capitis posterior minor muscle and the dorsal spinal dura.\n\nSimilar connective tissue connections of the rectus capitis posterior major have been reported recently as well.\n\nThe perpendicular arrangement of these fibers appears to restrict dural movement toward the spinal cord.\n\nThe ligamentum nuchae was found to be continuous with the posterior cervical spinal dura and the lateral portion of the occipital bone.\n\nAnatomic structures innervated by cervical nerves C1-C3 have the potential to cause headache pain.\n\nIncluded are the joint complexes of the upper three cervical segments, the dura mater, and spinal cord.\n\nThe dura-muscular, dura-ligamentous connections in the upper cervical spine and occipital areas may provide anatomic and physiologic answers to the cause of the cervicogenic headache.\n\nThis proposal would further explain manipulation's efficacy in the treatment of cervicogenic headache.\n\nhttps://en.wikipedia.org/wiki/Rectus_capitis_posterior_minor_muscle",
+  "origin": [
+    "Occipital bone"
+  ],
+  "insertion": [
+    "Atlas (C1)"
+  ],
+  "origin_markers": [
+    "rectus_posterior_minor_capitis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "rectus_posterior_minor_capitis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "atlas_c1_u",
+    "occipital_bone_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

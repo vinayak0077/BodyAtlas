@@ -1,0 +1,51 @@
+{
+  "id": "semimembranosus_muscle_r",
+  "name": "Semimembranosus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "semimembranosus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Posterior compartment of thigh",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Semimembranosus muscle",
+  "description": "The semimembranosus muscle () is the most medial of the three hamstring muscles in the thigh.\n\nIt is so named because it has a flat tendon of origin.",
+  "wiki_text": "It lies posteromedially in the thigh, deep to the semitendinosus muscle.\n\nIt extends the hip joint and flexes the knee joint.\n\n== Structure ==\n\nThe semimembranosus muscle, so called from its membranous tendon of origin, is situated at the back and medial side of the thigh.\n\nIt is wider, flatter, and deeper than the semitendinosus (with which it shares very close insertion and attachment points).\n\nThe muscle overlaps the upper part of the popliteal vessels.\n\n=== Origin ===\n\nThe semimembranosus muscle originates by a thick tendon from the superolateral aspect of the ischial tuberosity.\n\nIt arises above and medial to the biceps femoris muscle and semitendinosus muscle.\n\nThe tendon of origin expands into an aponeurosis, which covers the upper part of the anterior surface of the muscle; from this aponeurosis, muscular fibers arise, and converge to another aponeurosis which covers the lower part of the posterior surface of the muscle and contracts into the tendon of insertion.\n\n=== Insertion ===\n\nThe semimembranosus muscle inserts on the:\n\n-medial condyle of the tibia.\n\n-medial margin of the tibia.\n\n-intercondylar fossa of femur.\n\n-lateral condyle of femur.\n\n-fascia of the popliteus muscle.\n\nThe tendon of insertion gives off certain fibrous expansions: one, of considerable size, passes upward and laterally to be inserted into the posterior lateral condyle of the femur, forming part of the oblique popliteal ligament of the knee-joint; a second is continued downward to the fascia which covers the popliteus muscle; while a few fibers join the medial collateral ligament of the joint and the fascia of the leg.\n\n=== Nerve supply ===\n\nThe semimembranosus is innervated by the tibial part of the sciatic nerve.\n\nThe sciatic nerve consists of the anterior divisions of ventral nerve roots from L4 through S3.\n\nThese nerve roots are part of the larger nerve network–the sacral plexus.\n\nThe tibial part of the sciatic nerve is also responsible for innervation of semitendinosus and the long head of biceps femoris.\n\n=== Variation ===\n\nThe semimembranosus muscle may be reduced or absent, or double, arising mainly from the sacrotuberous ligament and giving a slip to the femur or adductor magnus.\n\n== Function ==\n\nThe semimembranosus muscle extends (straightens) the hip joint.\n\nIt also flexes (bends) the knee joint.\n\nIt also helps to medially rotate the knee: the tibia medially rotates on the femur when the knee is flexed.\n\nIt medially rotates the femur when the hip is extended.\n\nThe muscle can also aid in counteracting the forward bending at the hip joint.\n\n== Clinical significance ==\n\nThe semitendinosus muscle may be dry needled.\n\nhttps://en.wikipedia.org/wiki/Semimembranosus_muscle",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Tibia"
+  ],
+  "origin_markers": [
+    "semimembranosus_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "semimembranosus_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r",
+    "tibia_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

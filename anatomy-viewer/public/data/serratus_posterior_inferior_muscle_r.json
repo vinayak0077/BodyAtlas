@@ -1,0 +1,54 @@
+{
+  "id": "serratus_posterior_inferior_muscle_r",
+  "name": "Serratus posterior inferior muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "serratus_posterior_inferior_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Hypaxial muscles of back",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Serratus posterior inferior muscle",
+  "description": "The serratus posterior inferior muscle, also known as the posterior serratus muscle, is a muscle of the human body.\n\n== Structure ==",
+  "wiki_text": "The muscle is situated at the junction of the thoracic and lumbar regions.\n\nIt has an irregularly quadrilateral form, broader than the serratus posterior superior muscle, and separated from it by a wide interval.\n\nIt arises by a thin aponeurosis from the spinous processes of the lower two thoracic and upper two or three lumbar vertebrae.\n\nPassing obliquely upward and lateralward, it becomes fleshy, and divides into four flat digitations.\n\nThese are inserted into the inferior borders of the lower four ribs, a little beyond their angles.\n\nThe thin aponeurosis of origin is intimately blended with the thoracolumbar fascia, and aponeurosis of the latissimus dorsi muscle.\n\n== Function ==\n\nThe serratus posterior inferior draws the lower ribs backward and downward to assist in rotation and extension of the trunk.\n\nThis movement of the ribs may also contribute to inhalation and forced expiration of air from the lungs.\n\nhttps://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle",
+  "origin": [],
+  "insertion": [
+    "Eleventh rib",
+    "Ninth rib",
+    "Tenth rib",
+    "Twelfth rib"
+  ],
+  "origin_markers": [],
+  "insertion_markers": [
+    "serratus_posterior_inferior_muscle__insertion1_r",
+    "serratus_posterior_inferior_muscle__insertion_r",
+    "serratus_posterior_inferior_muscle__insertion2_r",
+    "serratus_posterior_inferior_muscle__insertion3_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "eleventh_rib_r",
+    "ninth_rib_r",
+    "tenth_rib_r",
+    "twelfth_rib_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_maxillary_veins_r",
+ "name": "Maxillary veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_maxillary_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Maxillary veins",
+ "description": "MAXILLARY VEINS\n\nThe maxillary vein, or internal maxillary vein, is a vein of the head.",
+ "wiki_text": "It is a short trunk which accompanies the first part of the maxillary artery.\n\nIt is formed by a confluence of the veins of the pterygoid plexus and the interpterygoid emissary vein, and passes posteriorly between the sphenomandibular ligament and the neck of the mandible.\n\nIt unites with the superficial temporal vein to form the retromandibular vein.\n\n== Structure ==\n\nThe maxillary vein is a short trunk which accompanies the first part of the maxillary artery.\n\nIt is formed from the merging of the veins of the pterygoid plexus, and the interpterygoid emissary vein.\n\nIt passes posteriorly between the sphenomandibular ligament and the neck of the mandible.\n\nIt unites with the superficial temporal vein.\n\nIt drains into the retromandibular vein (posterior facial vein).The maxillary vein anastomoses with the retroglenoid vein.\n\n=== Development ===\n\nThe maxillary vein may be the embryological origin of the central retinal vein.\n\n== History ==\n\nThe maxillary vein may also be known as the internal maxillary vein.\n\n== Other animals ==\n\nThe maxillary vein is found in many other mammals.\n\nhttps://en.wikipedia.org/wiki/Maxillary_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

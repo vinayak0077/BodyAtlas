@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_ophthalmic_vein_r",
+ "name": "Superior ophthalmic vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_ophthalmic_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior ophthalmic vein",
+ "description": "SUPERIOR OPHTHALMIC VEIN\n\nThe superior ophthalmic vein is a vein of the orbit around the eye.",
+ "wiki_text": "It begins from the angular vein and the supraorbital vein, and passes through the superior orbital fissure to drain into the cavernous sinus.\n\nIt drains the ethmoidal veins, the lacrimal vein, the central retinal vein, some vorticose veins, and veins from two rectus muscles.\n\nIt can be a path for the spread of infection from the danger triangle of the face to the cavernous sinus and the pterygoid plexus.\n\nIt may also be affected by an arteriovenous fistula of the cavernous sinus, treated with embolization.\n\n== Structure ==\n\nThe superior ophthalmic vein begins from the angular vein (through the orbital septum) and the supraorbital vein (through the supraorbital notch).\n\nThe superior ophthalmic vein does not pursue the exact same course as the ophthalmic artery (which instead passes through the optic canal).\n\nInstead, it forms a short single trunk.\n\nIt passes below the superior rectus muscle, and between the two heads of the lateral rectus muscle.\n\nIt must cross the optic nerve (CN II) from lateral to medial.\n\nIt passes through the upper part of the superior orbital fissure.\n\nIt drains into the cavernous sinus.\n\nIt is usually between 2 mm and 10 mm in diameter.The superior ophthalmic vein is larger than the inferior ophthalmic vein.\n\nIt receives tributaries corresponding to the branches of that vessel.\n\nThe anterior ethmoidal vein and the posterior ethmoidal vein drain into the superior ophthalmic vein.\n\nThe lacrimal vein, the central retinal vein, and some vorticose veins also drain into the superior ophthalmic vein.\n\nVeins from the superior rectus muscle and the medial rectus muscle also join it.\n\n== Function ==\n\nThe superior ophthalmic vein drains the orbit.\n\nThese include the superior rectus muscle, the medial rectus muscle, the lacrimal gland, and the retina.\n\nThe inferior ophthalmic vein also helps to drain the orbit.\n\n== Clinical significance ==\n\n=== Cavernous sinus thrombosis ===\n\nThe medial angle of the eye, nose and lips (known as the danger triangle of the face) usually drain through the facial vein, via the superior ophthalmic vein through the cavernous sinus.\n\nAn infection of the face may spread to the cavernous sinus through the superior ophthalmic vein.\n\nThis can cause cavernous sinus thrombosis.\n\nThis can lead to damage of the nerves running through the cavernous sinus.\n\n=== Arteriovenous fistula ===\n\nWhen arteriovenous fistula affects the cavernous sinus, blood flow may occur backwards in the superior ophthalmic vein.\n\nThis can cause exophthalmos.\n\nThis may be treated by embolising the superior ophthalmic vein.\n\nhttps://en.wikipedia.org/wiki/Superior_ophthalmic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

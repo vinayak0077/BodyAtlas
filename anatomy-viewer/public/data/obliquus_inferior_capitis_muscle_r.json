@@ -1,0 +1,51 @@
+{
+  "id": "obliquus_inferior_capitis_muscle_r",
+  "name": "Obliquus inferior capitis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "obliquus_inferior_capitis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Suboccipital muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Obliquus inferior capitis muscle",
+  "description": "The obliquus capitis inferior muscle (/əˈblaɪkwəs ˈkæpɪtɪs/) is the larger of the two oblique muscles of the neck.\n\nIt arises from the apex of the spinous process of the axis and passes laterally and slightly upward, to be inserted into the lower and back part of the transverse process of the atlas.",
+  "wiki_text": "It lies deep to the semispinalis capitis and trapezius muscles.\n\nThe muscle is responsible for rotation of the head and first cervical vertebra (atlanto-axial joint).\n\nIt forms the lower boundary of the suboccipital triangle of the neck.\n\nThe naming of this muscle may be confusing, as it is the only capitis (L. \"head\") muscle that does NOT attach to the cranium.\n\nhttps://en.wikipedia.org/wiki/Obliquus_capitis_inferior_muscle",
+  "origin": [
+    "Atlas (C1)"
+  ],
+  "insertion": [
+    "Axis (C2)"
+  ],
+  "origin_markers": [
+    "obliquus_inferior_capitis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "obliquus_inferior_capitis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "atlas_c1_u",
+    "axis_c2_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

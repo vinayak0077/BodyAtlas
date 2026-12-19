@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_sagittal_sinus",
+ "name": "Superior sagittal sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_sagittal_sinus",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior sagittal sinus",
+ "description": "SUPERIOR SAGITTAL SINUS\n\nThe superior sagittal sinus (also known as the superior longitudinal sinus), within the human head, is an unpaired area along the attached margin of the falx cerebri.",
+ "wiki_text": "It allows blood to drain from the lateral aspects of anterior cerebral hemispheres to the confluence of sinuses.\n\nCerebrospinal fluid drains through arachnoid granulations into the superior sagittal sinus and is returned to venous circulation.\n\n== Structure ==\n\nCommencing at the foramen cecum, through which it receives emissary veins from the nasal cavity, it runs from anterior to posterior, grooving the inner surface of the frontal, the adjacent margins of the two parietal lobes, and the superior division of the cruciate eminence of the occipital lobe.\n\nNear the internal occipital protuberance, it drains into the confluence of sinuses and deviates to either side (usually the right).\n\nAt this point it is continued as the corresponding transverse sinus.\n\nThe superior sagittal sinus is usually divided into three parts: anterior (foramen cecum to bregma), middle (bregma to lambda), posterior (lambda to confluence).It is triangular in section, narrow in front, and gradually increases in size as it passes backward.\nIts inner surface presents the openings of the superior cerebral veins, which run, for the most part, obliquely forward, and open chiefly at the back part of the sinus, their orifices being concealed by fibrous folds; numerous fibrous bands (chordae Willisii) extend transversely across the inferior angle of the sinus; and, lastly, small openings communicate with irregularly shaped venous spaces (venous lacunae) in the dura mater near the sinus.\nThere are usually three lacunae on either side of the sinus: a small frontal, a large parietal, and an occipital, intermediate in size between the other two.\nMost of the cerebral veins from the outer surface of the hemisphere open into these lacunæ, and numerous arachnoid granulations (Pacchionian bodies) project into them from below.\nThe superior sagittal sinus receives the superior cerebral veins, veins from the diploë and dura mater, and, near the posterior extremity of the sagittal suture, veins from the pericranium, which pass through the parietal foramina.\n\n== Function ==\n\nCerebrospinal fluid drains through arachnoid granulations into the superior sagittal sinus and is returned to venous circulation.\n\nhttps://en.wikipedia.org/wiki/Superior_sagittal_sinus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

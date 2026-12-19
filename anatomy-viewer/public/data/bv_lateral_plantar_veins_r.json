@@ -1,0 +1,32 @@
+{
+ "id": "bv_lateral_plantar_veins_r",
+ "name": "Lateral plantar veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_lateral_plantar_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral plantar veins",
+ "description": "LATERAL PLANTAR VEINS\n\nThe lateral plantar vein lies between the flexor digitorum brevis muscle and quadratus plantae.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_colic_artery",
+ "name": "Right colic artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_colic_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right colic artery",
+ "description": "RIGHT COLIC ARTERY\n\nThe right colic artery is an artery of the abdomen.",
+ "wiki_text": "It is a branch of the superior mesenteric artery.\n\nIt supplies the ascending colon.\n\nIt may be removed in a right hemicolectomy.\n\n== Structure ==\n\nThe right colic artery is a branch of the superior mesenteric artery.\n\nIt may arise from about the middle of the concavity, or from a stem common to it and the ileocolic.\nIt passes to the right behind the peritoneum, and in front of the right internal spermatic or ovarian vessels, the right ureter and the psoas major muscle, toward the middle of the ascending colon.\n\nSometimes, it lies at a higher level, and crosses the descending part of the duodenum and the lower end of the right kidney.\nAt the colon, it divides into a descending branch and an ascending branch.\n\nThe descending branch anastomoses with the ileocolic artery.\n\nThe ascending branch anastomoses with the middle colic artery.\n\nThese branches form arches, from the convexity of which vessels are distributed to the ascending colon.\n\n=== Variation ===\n\nThe right colic artery is missing in around 10% of people.\n\n== Function ==\n\nThe right colic artery supplies the ascending colon.\n\n== Clinical significance ==\n\nIn a right hemicolectomy to remove the caecum and the ascending colon, the right colic artery is ligated and removed.\n\nLigation is performed close to the origin of the right colic artery from the superior mesenteric artery.If part of the superior mesenteric artery is missing due to a congenital abnormality, the right colic artery may supply part of the ileum.\n\nhttps://en.wikipedia.org/wiki/Right_colic_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

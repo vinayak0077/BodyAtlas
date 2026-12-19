@@ -1,0 +1,32 @@
+{
+ "id": "plantar_calcaneocuboid_ligament_r",
+ "name": "Plantar calcaneocuboid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "plantar_calcaneocuboid_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar calcaneocuboid ligament",
+ "description": "PLANTAR CALCANEOCUBOID LIGAMENT\n\nThe plantar calcaneocuboid ligament (short calcaneocuboid ligament; short plantar ligament) is a ligament on the bottom of the foot that connects the calcaneus to the cuboid bone.",
+ "wiki_text": "It lies deep to the long plantar ligament.\n\n== Structure ==\n\nThe plantar calcaneocuboid ligament lies nearer to the bones than the long plantar ligament, from which it is separated by a little areolar tissue.\nIt is a short but wide band of great strength, and extends from the anterior tubercle of calcaneus and the depression in front of it, on the forepart of the plantar surface of the calcaneus, to the plantar surface of the cuboid posterior to the groove for the fibularis longus tendon.\n\nhttps://en.wikipedia.org/wiki/Plantar_calcaneocuboid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

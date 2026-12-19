@@ -1,0 +1,51 @@
+{
+  "id": "rectus_abdominis_muscle_r",
+  "name": "Rectus abdominis muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "rectus_abdominis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of abdomen",
+    "Abdominal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Rectus abdominis muscle",
+  "description": "The rectus abdominis muscle, also known as the \"abdominal muscle\", is a paired muscle running vertically on each side of the anterior wall of the human abdomen, as well as that of some other mammals.\n\nThere are two parallel muscles, separated by a midline band of connective tissue called the linea alba.",
+  "wiki_text": "It extends from the pubic symphysis, pubic crest and pubic tubercle inferiorly, to the xiphoid process and costal cartilages of ribs V to VII superiorly.\n\nThe proximal attachments are the pubic crest and the pubic symphysis.\n\nIt attaches distally at the costal cartilages of ribs 5-7 and the xiphoid process of the sternum.The rectus abdominis muscle is contained in the rectus sheath, which consists of the aponeuroses of the lateral abdominal muscles.\n\nThe outer, most lateral line, defining the rectus is the linea semilunaris.\n\nBands of connective tissue traverse the rectus abdominis, separating it into distinct muscle bellies.\n\nIn the abdomens of people with low body fat, these muscle bellies can be viewed externally.\n\nThey can appear in sets of as few as two to as many as twelve.\n\nAlthough, six is the most common.\n\n== Structure ==\n\nThe rectus abdominis is a very long flat muscle, which extends along the whole length of the front of the abdomen, and is separated from its fellow of the opposite side by the linea alba.\n\nTendinous intersections (intersectiones tendineae) further subdivide each rectus abdominis muscle into a series of smaller muscle bellies.\n\nTensing of the rectus abdominis causes the muscle to expand between each tendinous intersection.The upper portion, attached principally to the cartilage of the fifth rib, usually has some fibers of insertion into the anterior extremity of the rib itself.\n\n=== Size ===\n\nIt is typically around 10 mm thick.\n\nAlthough, some athletes can have a rectus up to 20 mm thick.\n\nTypical volume is around 300 cm³ in non-active individuals and 500 cm³ in athletes.\n\n=== Blood supply ===\n\nThe rectus abdominis has many sources of arterial blood supply.\n\nClassification of the vascular anatomy of muscles: First, the inferior epigastric artery and vein (or veins) run superiorly on the posterior surface of the rectus abdominis, enter the rectus fascia at the arcuate line, and serve the lower part of the muscle.\n\nSecond, the superior epigastric artery, a terminal branch of the internal thoracic artery, supplies blood to the upper portion.\n\nFinally, numerous small segmental contributions come from the lower six intercostal arteries as well.\n\n=== Nerve supply ===\n\nThe muscles are innervated by thoraco-abdominal nerves, these are continuations of the T7-T11 intercostal nerves and pierce the anterior layer of the rectus sheath.\n\nSensory supply is from the 7-12 thoracic nerves.\n\n=== Variation ===\n\nThe sternalis muscle may be a variant form of the pectoralis major or the rectus abdominis.\n\nSome fibers are occasionally connected with the costoxiphoid ligaments, and the side of the xiphoid process.\n\n== Function ==\n\nThe rectus abdominis is an important postural muscle.\n\nIt is responsible for flexing the lumbar spine, as when doing a crunch.\n\nThe rib cage is brought up to where the pelvis is when the pelvis is fixed, or the pelvis can be brought towards the rib cage (posterior pelvic tilt) when the rib cage is fixed, such as in a leg-hip raise.\n\nThe two can also be brought together simultaneously when neither is fixed in space.\n\nThe rectus abdominis assists with breathing and plays an important role in respiration when forcefully exhaling, as seen after exercise as well as in conditions where exhalation is difficult such as emphysema.\n\nIt also helps in keeping the internal organs intact and in creating intra-abdominal pressure, such as when exercising or lifting heavy weights, during forceful defecation or parturition (childbirth).\n\n== Clinical significance ==\n\nAn abdominal muscle strain, also called a pulled abdominal muscle, is an injury to one of the muscles of the abdominal wall.\n\nA muscle strain occurs when the muscle is stretched too far.\n\nWhen this occurs the muscle fibers are torn.\n\nMost commonly, a strain causes microscopic tears within the muscle, but occasionally, in severe injuries, the muscle can rupture from its attachment.\n\nA rectus sheath hematoma is an accumulation of blood in the sheath of the rectus abdominis muscle.\n\nIt causes abdominal pain with or without a mass.\n\nThe hematoma may be caused by either rupture of the epigastric artery or by a muscular tear.\n\nCauses of this include anticoagulation, coughing, pregnancy, abdominal surgery and trauma.\n\nWith an ageing population and the widespread use of anticoagulant medications, there is evidence that this historically benign condition is becoming more common and more serious.On abdominal examination, people may have a positive Carnett's sign.\n\nMost hematomas resolve without treatment, but they may take several months to resolve.\n\n== Other animals ==\n\nThe rectus abdominis is similar in most vertebrates.\n\nThe most obvious difference between animal and human abdominal musculature is that in animals, there are a different number of tendinous intersections.\n\nhttps://en.wikipedia.org/wiki/Rectus_abdominis_muscle",
+  "origin": [
+    "Costal cartilage of fifth rib"
+  ],
+  "insertion": [
+    "Costal cartilage of seventh rib"
+  ],
+  "origin_markers": [
+    "rectus_abdominis_muscle__origin_r",
+    "rectus_abdominis_muscle__origin_r2"
+  ],
+  "insertion_markers": [
+    "rectus_abdominis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "costal_cartilage_of_fifth_rib_r",
+    "costal_cartilage_of_seventh_rib_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

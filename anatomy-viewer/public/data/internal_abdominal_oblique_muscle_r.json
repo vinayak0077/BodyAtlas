@@ -1,0 +1,57 @@
+{
+  "id": "internal_abdominal_oblique_muscle_r",
+  "name": "Internal abdominal oblique muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "internal_abdominal_oblique_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of abdomen",
+    "Abdominal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Internal abdominal oblique muscle",
+  "description": "The abdominal internal oblique muscle, also internal oblique muscle or interior oblique, is an abdominal muscle in the abdominal wall that lies below the external oblique muscle and just above the transverse abdominal muscle.\n\n== Structure ==",
+  "wiki_text": "Its fibers run perpendicular to the external oblique muscle, beginning in the thoracolumbar fascia of the lower back, the anterior 2/3 of the iliac crest (upper part of hip bone) and the lateral half of the inguinal ligament.\n\nThe muscle fibers run from these points superiomedially (up and towards midline) to the muscle's insertions on the inferior borders of the 10th through 12th ribs and the linea alba.\n\nIn males, the cremaster muscle is also attached to the internal oblique.\n\n=== Nerve supply ===\n\nThe internal oblique is supplied by the lower intercostal nerves, as well as the iliohypogastric nerve and the ilioinguinal nerve.\n\n== Function ==\n\nThe internal oblique performs two major functions.\n\nFirstly as an accessory muscle of respiration, it acts as an antagonist (opponent) to the diaphragm, helping to reduce the volume of the chest cavity during exhalation.\n\nWhen the diaphragm contracts, it pulls the lower wall of the chest cavity down, increasing the volume of the lungs which then fill with air.\n\nConversely, when the internal obliques contract they compress the organs of the abdomen, pushing them up into the diaphragm which intrudes back into the chest cavity reducing the volume of the air-filled lungs, producing an exhalation.\n\nSecondly, its contraction causes ipsilateral rotation and side-bending.\n\nIt acts with the external oblique muscle of the opposite side to achieve this torsional movement of the trunk.\n\nFor example, the right internal oblique and the left external oblique contract as the torso flexes and rotates to bring the left shoulder towards the right hip.\n\nFor this reason, the internal obliques are referred to as \"same-side rotators.\"\n\nhttps://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle",
+  "origin": [
+    "Costal cartilage of tenth rib",
+    "Eleventh rib",
+    "Hip bone",
+    "Tenth rib",
+    "Twelfth rib"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "internal_abdominal_oblique_muscle__origin2_r",
+    "internal_abdominal_oblique_muscle__origin4_r",
+    "internal_abdominal_oblique_muscle__origin_r",
+    "internal_abdominal_oblique_muscle__origin1_r",
+    "internal_abdominal_oblique_muscle__origin3_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "costal_cartilage_of_tenth_rib_r",
+    "eleventh_rib_r",
+    "hip_bone_r",
+    "tenth_rib_r",
+    "twelfth_rib_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

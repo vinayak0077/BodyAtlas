@@ -1,0 +1,32 @@
+{
+ "id": "superior_diaphragmatic_nodes",
+ "name": "Superior diaphragmatic nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "superior_diaphragmatic_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior diaphragmatic nodes",
+ "description": "SUPERIOR DIAPHRAGMATIC LYMPH NODES\n\nThe superior diaphragmatic lymph nodes lie on the thoracic aspect of the diaphragm, and consist of three sets – anterior, middle, and posterior.",
+ "wiki_text": "The anterior set comprises \n(a) two or three small nodes behind the base of the xiphoid process, which receive afferents from the convex surface of the liver, and \n(b) one or two nodes on either side near the junction of the seventh rib with its cartilage, which receive lymphatic vessels from the front part of the diaphragm.\n\nThe efferent vessels of the anterior set pass to the parasternal lymph nodes.\n\nThe middle set consists of two or three nodes on either side close to where the phrenic nerves enter the diaphragm.\n\nOn the right side some of the lymph nodes of this group lie within the fibrous sac of the pericardium, on the front of the termination of the inferior vena cava.\n\nThe afferents of this set are derived from the middle part of the diaphragm, those on the right side also receiving afferents from the convex surface of the liver.\n\nTheir efferents pass to the posterior mediastinal lymph nodes.\nThe posterior set consists of a few nodes situated on the back of the crura of the diaphragm, and connected on one side with the lumbar lymph nodes and on the other with the posterior mediastinal nodes.\n\nhttps://en.wikipedia.org/wiki/Superior_diaphragmatic_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

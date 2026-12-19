@@ -1,0 +1,32 @@
+{
+ "id": "anterior_medial_segment_of_liver_v",
+ "name": "Anterior medial segment of liver (V)",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "anterior_medial_segment_of_liver_v",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior medial segment of liver (V)",
+ "description": "ANTERIOR MEDIAL SEGMENT OF LIVER (V)\n\nIt is located beneath the posterior medial segment of liver (VIII), with which it forms the right medial division of liver.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "intertransverse_ligaments_r",
+ "name": "Intertransverse ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "intertransverse_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Intertransverse ligaments",
+ "description": "INTERTRANSVERSE LIGAMENTS\n\nThe intertransverse ligaments are ligaments that are placed between the transverse processes of the spine.",
+ "wiki_text": "In the cervical region they consist of a few irregular, scattered fibers that are often replaced by muscles.\n\nIn the thoracic region they are rounded cords intimately connected with the deep muscles of the back.\n\nIn the lumbar region they are thin and membranous.\n\nThe intertransverse ligaments often blend with the intertransverse muscles.\n\nThe function of the intertransverse ligaments is to limit lateral flexion of the spine.\n\nhttps://en.wikipedia.org/wiki/Intertransverse_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

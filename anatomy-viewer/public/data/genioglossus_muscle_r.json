@@ -1,0 +1,40 @@
+{
+  "id": "genioglossus_muscle_r",
+  "name": "Genioglossus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "genioglossus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of tongue",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Genioglossus muscle",
+  "description": "The genioglossus is one of the paired extrinsic muscles of the tongue. The genioglossus is the major muscle responsible for protruding (or sticking out) the tongue.\n\n== Structure ==",
+  "wiki_text": "Genioglossus is the fan-shaped extrinsic tongue muscle that forms the majority of the body of the tongue.\n\nIt arises from the mental spine of the mandible and its insertions are the hyoid bone and the bottom of the tongue.\n\nThe genioglossus is innervated by the hypoglossal nerve, as are all muscles of the tongue except for the palatoglossus.\n\nBlood is supplied to the sublingual branch of the lingual artery, a branch of the external carotid artery.\n\nThe canine genioglossus muscle has been divided into horizontal and oblique compartments.\n\n== Function ==\n\nThe left and right genioglossus muscles protrude the tongue and deviate it towards the opposite side.\n\nWhen acting together, the muscles depress the center of the tongue at its back.\n\n== Clinical significance ==\n\nContraction of the genioglossus stabilizes and enlarges the portion of the upper airway that is most vulnerable to collapse.\n\nRelaxation of the genioglossus and geniohyoideus muscles, especially during REM sleep, is implicated in obstructive sleep apnea.\n\nGiven this connection, the mandible can be pulled forward to maximise the airway space, and prevent the tongue from sinking backwards under anaesthesia and obstructing the airway.\n\nThe genioglossus is often used as a proxy to test the function of the hypoglossal nerve, by asking a patient to stick out their tongue.\n\nPeripheral damage to the hypoglossal nerve can result in deviation of the tongue to the damaged side.\n\nhttps://en.wikipedia.org/wiki/Genioglossus",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

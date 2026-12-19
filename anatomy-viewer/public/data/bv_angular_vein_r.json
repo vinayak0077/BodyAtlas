@@ -1,0 +1,32 @@
+{
+ "id": "bv_angular_vein_r",
+ "name": "Angular vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_angular_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Angular vein",
+ "description": "ANGULAR VEIN\n\nThe angular vein is a vein of the face.",
+ "wiki_text": "It is the upper part of the facial vein, above its junction with the superior labial vein.\n\nIt is formed by the junction of the supratrochlear vein and supraorbital vein, and joins with the superior labial vein.\n\nIt drains the medial canthus, and parts of the nose and the upper lip.\n\nIt can be a route of spread of infection from the danger triangle of the face to the cavernous sinus.\n\n== Structure ==\n\nThe angular vein is the upper part of the facial vein, above its junction with the superior labial vein.\n\nIt it anastomoses with the supratrochlear vein, and the supraorbital vein.\n\nIts connection with the supraorbital vein forms the superior ophthalmic vein that drains through the orbit.\n\nThis also connects it with the inferior ophthalmic vein and the cavernous sinus.\n\nThese do not have valves.\n\nIt receives the lateral nasal veins from the ala of the nose, and the inferior palpebral vein.\nThe angular vein lies lateral to the angular nerve.\n\nIt runs obliquely downward by the side of the nose.\n\nIt passes under zygomaticus major muscle.\n\nIt joins with the superior labial vein.\n\n== Function ==\n\nThe angular vein drains the medial canthus, and parts of the nose and the upper lip.\n\n== Clinical significance ==\n\nThe angular vein may be affected by a thrombus.\n\nThis can create problems for endovascular treatment.\n\n=== Cavernous sinus thrombosis ===\n\nAny infection of the mouth or face (such as the danger triangle of the face) can spread to the cavernous sinus via the angular veins.\n\nThis is particularly as the veins are valveless.\n\nThis can cause thrombosis.\n\nSqueezing pimples in this area should be avoided.\n\nhttps://en.wikipedia.org/wiki/Angular_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

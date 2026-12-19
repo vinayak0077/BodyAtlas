@@ -1,0 +1,38 @@
+{
+  "id": "clavipectoral_fascia_r",
+  "name": "Clavipectoral fascia",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "clavipectoral_fascia_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of thorax",
+    "Fasciae"
+  ],
+  "text_from": "Clavipectoral fascia",
+  "description": "The clavipectoral fascia (costocoracoid membrane; coracoclavicular fascia) is a strong fascia situated under cover of the clavicular portion of the pectoralis major.\n\nIt occupies the interval between the pectoralis minor and subclavius, and protects the axillary vein and artery, and axillary nerve.",
+  "wiki_text": "Traced upward, it splits to enclose the subclavius, and its two layers are attached to the clavicle, one in front of and the other behind the muscle; the deep layer fuses with the deep cervical fascia and with the sheath of the axillary vessels.\n\nMedially, it blends with the fascia covering the first two intercostal spaces, and is attached also to the first rib medial to the origin of the subclavius.\n\nLaterally, it is very thick and dense, and is attached to the coracoid process.\n\nThe portion extending from the first rib to the coracoid process is often whiter and denser than the rest, and is sometimes called the costocoracoid membrane.\n\nBelow this it is thin, and at the upper border of the pectoralis minor it splits into two layers to invest the muscle; from the lower border of the pectoralis minor it is continued downward to join the axillary fascia, and lateralward to join the fascia over the short head of the biceps brachii.\n\nThe clavipectoral fascia is pierced by the cephalic vein, thoracoacromial artery and vein, lymphatics and lateral pectoral nerve.\n\nhttps://en.wikipedia.org/wiki/Clavipectoral_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

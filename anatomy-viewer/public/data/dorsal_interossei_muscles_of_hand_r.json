@@ -1,0 +1,58 @@
+{
+  "id": "dorsal_interossei_muscles_of_hand_r",
+  "name": "Dorsal interossei muscles of hand",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "dorsal_interossei_muscles_of_hand_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of hand",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Dorsal interossei muscles of hand",
+  "description": "In human anatomy, the dorsal interossei (DI) are four muscles in the back of the hand that act to abduct (spread) the index, middle, and ring fingers away from hand's midline (ray of middle finger) and assist in flexion at the metacarpophalangeal joints and extension at the interphalangeal joints of the index, middle and ring fingers.\n\n== Structure ==",
+  "wiki_text": "There are four dorsal interossei in each hand.\n\nThey are specified as 'dorsal' to contrast them with the palmar interossei, which are located on the anterior side of the metacarpals.\n\nThe dorsal interosseous muscles are bipennate, with each muscle arising by two heads from the adjacent sides of the metacarpal bones, but more extensively from the metacarpal bone of the finger into which the muscle is inserted.\n\nThey are inserted into the bases of the proximal phalanges and into the extensor expansion of the corresponding extensor digitorum tendon.\n\nThe middle digit has two dorsal interossei insert onto it while the first digit (thumb) and the fifth digit (little finger) have none.\n\nEach finger is provided with two interossei (palmar or dorsal), with the exception of the little finger, in which the abductor digiti minimi muscle takes the place of one of the dorsal interossei.\n\nThe first dorsal interosseous muscle is larger than the others.\n\nBetween its two heads, the radial artery passes from the back of the hand into the palm.\n\nBetween the heads of dorsal interossei two, three, and four, a perforating branch from the deep palmar arch is transmitted.\n\n=== Origins and insertions ===\n\n=== Proximal and distal interossei ===\n\nWith some individual variations, the interossei muscles are attached either proximally or distally on the extensor expansion.\n\nThe first dorsal interosseous, the most consistent, is inserted entirely into the base of its proximal phalanx and the extensor hood there.\n\nThe second, third, and fourth dorsal interossei have insertions both proximally on the base of the metacarpal and hood, and distally on the lateral bands and central tendon of the extensor mechanism.\n\nThe abductor digiti minimi, effectively the \"fifth dorsal interosseus\" or the dorsal interosseus of the little finger, has only a proximal insertion.\n\nThe palmar interossei, in contrast, have only distal insertions.\n\nThe interossei can, thus, be divided into a proximal and a distal group: the proximal interossei are mainly affecting the metacarpophalangeal (MP) joints, whereas the distal interossei are mainly affecting the interphalangeal (IP) joints (but, with continued action, will also affect the MP joints.)\n\n=== Innervation ===\n\nAll interosseous muscles of the hand, with the exception of the first and second lumbricals (the most radial two are innervated by the median nerve), are innervated by the deep branch of the ulnar nerve.\n\n== Function ==\n\nThe dorsal interossei abduct the index, middle, and ring fingers.\n\nThe first dorsal interosseous is also able to rotate the index finger slightly at the metacarpophalangeal joint and assist adductor pollicis in thumb adduction.\n\n=== Metacarpophalangeal joint flexion ===\n\nAll interossei pass dorsal to the transverse metacarpal ligament but slightly volar to the flexion-extension axes of rotation of the MP joints.\n\nIn effect, their ability to flex at the MP joints will depend on the position of the MP joints:When the MP joints are extended, all interossei pass through the flexion-extension axes of the MP joints and their contribution there is therefore negligible, though they still play important roles as joint stabilizers (i.e. preventing MP hyperextension).\n\nAt the same time, the interossei (and abductor digiti minimi) lie relatively far from the anterior-posterior axis of the MP joints and are consequently effective abductors and adductors during MP extension.\n\nBecause the dorsal interossei are predominantly in the proximal group they are more effective at the MP joints than the palmar interossei and, therefore, abduction is stronger than adduction at the MP joints.When the MP joints are being flexed, the position of the interossei moves away volarly from the flexion-extension axes of the MP joints until they are nearly perpendicular to the proximal phalanx.\n\nAt the same time, the increasingly taut collateral ligaments of the MP joints cancel out the abduction-adduction component to increase the force of flexion (resulting in a strong grip).\n\nAt full flexion, the transverse metacarpal ligament restricts the interossei.\n\n=== Interphalangeal joint extension ===\n\nWhen the MP joints are extended, effective IP joint extension can be achieved by all interossei in the distal group (i.e. all except the two outermost muscles, the first interosseus and abductor digiti minimi) because they are attached directly to the extension mechanism.\n\nThis IP extension is therefore stronger than MP abduction/adduction which is produced by continued action except for the index and little fingers.\n\nWhen the MP joints are flexed, the transverse metacarpal ligament enhances the function of the distal interossei by acting as a pulley and preventing them from becoming slack, further increasing the effectiveness of IP extension.\n\n== Clinical relevance ==\n\n=== First dorsal interosseous compartment syndrome ===\n\nCompartment syndrome rarely occurs in the first dorsal interosseous compartment of hand.\n\nThis condition is caused by excessive use of hand, resulting in pain and swelling on the dorsum of the hand.\n\nIt can be treated by simple fasciotomy.\n\nhttps://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand",
+  "origin": [
+    "Fifth metacarpal bone",
+    "First metacarpal bone",
+    "Fourth metacarpal bone",
+    "Second metacarpal bone",
+    "Third metacarpal bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "dorsal_interossei_muscles_of_hand__origin4_r",
+    "dorsal_interossei_muscles_of_hand__origin_r",
+    "dorsal_interossei_muscles_of_hand__origin3_r",
+    "dorsal_interossei_muscles_of_hand__origin2_r",
+    "dorsal_interossei_muscles_of_hand__origin1_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fifth_metacarpal_bone_r",
+    "first_metacarpal_bone_r",
+    "fourth_metacarpal_bone_r",
+    "second_metacarpal_bone_r",
+    "third_metacarpal_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

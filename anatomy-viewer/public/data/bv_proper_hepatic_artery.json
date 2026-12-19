@@ -1,0 +1,32 @@
+{
+ "id": "bv_proper_hepatic_artery",
+ "name": "Proper hepatic artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_proper_hepatic_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Proper hepatic artery",
+ "description": "HEPATIC ARTERY PROPER\n\nThe hepatic artery proper (also proper hepatic artery) is the artery that supplies the liver and gallbladder.",
+ "wiki_text": "It raises from the common hepatic artery, a branch of the celiac artery.\n\n== Structure ==\n\nThe hepatic artery proper arises from the common hepatic artery and runs alongside the portal vein and the common bile duct to form the portal triad.\n\nA branch of the common hepatic artery –the gastroduodenal artery gives off the small supraduodenal artery to the duodenal bulb.\n\nThen the right gastric artery comes off and runs to the left along the lesser curvature of the stomach to meet the left gastric artery, which is a branch of the celiac trunk.\n\nIt subsequently bifurcates into the right and left hepatic arteries.\n\nOf note, the right and left hepatic arteries may demonstrate variant anatomy.\n\nA misplaced right hepatic artery may arise from the superior mesenteric artery (SMA) and a misplaced left hepatic artery may arise from the left gastric artery.\n\nThe cystic artery generally comes from the right hepatic artery.\n\nhttps://en.wikipedia.org/wiki/Hepatic_artery_proper",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "palmar_interphalangeal_ligaments_r",
+ "name": "Palmar interphalangeal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "palmar_interphalangeal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Palmar interphalangeal ligaments",
+ "description": "PALMAR INTERPHALANGEAL LIGAMENTS\n\nMetacarpophalangeal joint and joints of digit.",
+ "wiki_text": "Palmar aspect.\n\nPalmar ligament labelled as volar ligament.\n\nThe palmar ligament is thinner and more flexible in its central-proximal part.\n\nOn both sides it is reinforced by the so-called check rein ligaments.\n\nThe accessory collateral ligaments (ACL) originate at the proximal phalanx and are inserted distally at the base of the middle phalanx below the collateral ligaments.\n\nThe accessory ligament and the proximal margin of the palmar plate are flexible and fold back upon themselves during flexion.\n\nThe flexor tendon sheaths are firmly attached to the proximal and middle phalanges by annular pulleys A2 and A4, while the A3 pulley and the proximal fibres of the C1 ligament attach the sheaths to the mobile volar ligament at the PIP joint.\n\nDuring flexion this arrangement produces a space at the neck of the proximal phalanx which is filled by the folding palmar plate.[2]\n\nThe palmar plate is supported by a ligament on either side of the joint called the collateral ligaments, which prevent deviation of the joint from side to side.\n\nThe ligaments can partially or fully tear and can avulse with a small fracture fragment when the finger is forced backwards into hyperextension.\n\nThis is called a \"palmar plate, or volar plate injury\".\n\nThe palmar plate forms a semi-rigid floor and the collateral ligaments the walls in a mobile box which moves together with the distal part of the joint and provides stability to the joint during its entire range of motion.\n\nBecause the palmar plate adheres to the flexor digitorum superficialis near the distal attachment of the muscle, it also increases the moment of flexor action.\n\nIn the PIP joint, extension is more limited because of the two so called check-rein ligaments, which attach the palmar plate to the proximal phalanx.\n\nhttps://en.wikipedia.org/wiki/Interphalangeal_joints_of_the_hand#Palmar_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "suprapyloric_node",
+ "name": "(Suprapyloric node)",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "suprapyloric_node",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "(Suprapyloric node)",
+ "description": "(SUPRAPYLORIC NODE)\n\nAbove the pyloric part of stomach.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

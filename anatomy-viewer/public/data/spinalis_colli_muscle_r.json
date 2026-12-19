@@ -1,0 +1,46 @@
+{
+  "id": "spinalis_colli_muscle_r",
+  "name": "Spinalis colli muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "spinalis_colli_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Spinalis muscles",
+    "Erector spinae",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Spinalis colli muscle",
+  "description": "Spinalis cervicis, or spinalis colli, is an inconstant muscle, which arises from the lower part of the nuchal ligament, the spinous process of the seventh cervical, and sometimes from the spinous processes of the first and second thoracic vertebrae, and is inserted into the spinous process of the axis, and occasionally into the spinous processes of the two cervical vertebrae below it.\n\nhttps://en.wikipedia.org/wiki/Spinalis",
+  "wiki_text": "",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "erector_spinae__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

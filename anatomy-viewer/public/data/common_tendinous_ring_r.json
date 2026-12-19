@@ -1,0 +1,40 @@
+{
+  "id": "common_tendinous_ring_r",
+  "name": "Common tendinous ring",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "common_tendinous_ring_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Common tendinous ring",
+  "description": "The common tendinous ring, also known as the annulus of Zinn, or annular tendon, is a ring of fibrous tissue surrounding the optic nerve at its entrance at the apex of the orbit.\n\nIt is the common origin of the four recti muscles of the group of extraocular muscles.",
+  "wiki_text": "It can be used to divide the regions of the superior orbital fissure.\n\nThe arteries surrounding the optic nerve form a vascular structure known as the circle of Zinn-Haller, or sometimes as the circle of Zinn.\n\nThe following structures pass through the tendinous ring (superior to inferior):\n\n-Superior division of the oculomotor nerve (CNIII)\n\n-Nasociliary nerve (branch of ophthalmic nerve)\n\n-Inferior division of the oculomotor nerve (CNIII)\n\n-Abducens nerve (CNVI)\n\n-Optic nerve\n\n== Parts ==\n\nThe common tendinous ring spans the superior orbital fissure and can be described as having two parts – an inferior tendon which gives origin to the inferior rectus muscle, and to part of the lateral rectus muscle; and a superior tendon which gives origin to the superior rectus muscle, and to part of the medial and lateral recti muscles.\n\n== Eponym ==\n\nIt is named for Johann Gottfried Zinn.\n\nIt should not be confused with the zonule of Zinn, though it is named after the same person.\n\nhttps://en.wikipedia.org/wiki/Common_tendinous_ring",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

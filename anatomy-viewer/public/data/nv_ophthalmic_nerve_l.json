@@ -1,0 +1,32 @@
+{
+ "id": "nv_ophthalmic_nerve_l",
+ "name": "Ophthalmic nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_ophthalmic_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Ophthalmic nerve",
+ "description": "OPHTHALMIC NERVE\n\nThe ophthalmic nerve (V1) is a sensory nerve of the face.",
+ "wiki_text": "It is one of three divisions of the trigeminal nerve (CN V).\n\nIt has three branches that provide sensory innervation to the eye, the skin of the upper face, and the skin of the anterior scalp.\n\n== Structure ==\n\nThe ophthalmic nerve is the first branch of the trigeminal nerve (CN V).\n\nIt is joined by filaments from the cavernous plexus of the sympathetic, and communicates with the oculomotor, trochlear, and abducent nerves.\n\nIt gives off a recurrent (meningeal) filament which passes between the layers of the tentorium.\n\n=== Branches ===\n\nThe ophthalmic nerve divides into three major branches as it passes through the superior orbital fissure.\nThe nasociliary nerve gives off several sensory branches to the orbit.\n\nIt then continues out through the anterior ethmoidal foramen, where it enters the nasal cavity.\n\nIt provides innervation for much of the anterior nasal mucosa.\n\nIt also gives off a branch which exits through the nasal bones to form the external nasal nerve.\nThe lacrimal nerve passes through the orbit superiorly to innervate the lacrimal gland and part of the upper eyelid.\nThe frontal nerve passes through the orbit superiorly.\n\nIt passes through the supraorbital foramen to provide sensory innervation for the skin of the forehead and scalp through the supraorbital nerve and the supratrochlear nerve.\n\n== Function ==\n\nThe ophthalmic nerve supplies branches to the cornea, ciliary body, and iris; to the lacrimal gland and conjunctiva; to the part of the mucous membrane of the nasal cavity; and to the skin of the eyelids, eyebrow, forehead and nose.\nIt is the smallest of the three divisions of the trigeminal, and arises from the upper part of the trigeminal ganglion as a short, flattened band, about 2.5 cm. long, which passes forward along the lateral wall of the cavernous sinus, below the oculomotor and trochlear nerves; just before entering the orbit, through the superior orbital fissure, it divides into three branches, lacrimal, frontal, and nasociliary.\nIt carries sensory branches from the eyes, conjunctiva, lacrimal gland, nasal cavity, frontal sinus, ethmoidal cells, falx cerebri, dura mater in the anterior cranial fossa, superior parts of the tentorium cerebelli, upper eyelid, dorsum of the nose, and anterior part of the scalp.\nRoughly speaking, the ophthalmic nerve supplies general somatic afferents to the upper face, skull, and eye:\n\nFace: Upper eyelid and associated conjunctiva.\n\nEyebrow, forehead, scalp all the way to the lambdoid suture.\nSkull: Roof of orbit, frontal, ethmoid, and possibly sphenoid sinuses.\nEye: The eye itself (all the intraocular structures such as cornea) and the lacrimal gland and sac.Compare this to the maxillary nerve, which supplies general somatic afferents to the mid-face and skull:\n\nFace: Lower eyelid and associated conjunctiva.\n\nCheek, upper lip.\nSkull: Orbital floor, maxillary sinus, upper teeth, nasal cavity, and palate, cheekbone.\n\n== Clinical significance ==\n\nDamage to the ophthalmic nerve can cause loss of sensation of the structures it supplies in the face.\n\nThe corneal reflex may be lost, which can increase the risk of damage to the cornea.\n\nhttps://en.wikipedia.org/wiki/Ophthalmic_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

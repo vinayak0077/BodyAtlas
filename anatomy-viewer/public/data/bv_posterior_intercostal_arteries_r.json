@@ -1,0 +1,32 @@
+{
+ "id": "bv_posterior_intercostal_arteries_r",
+ "name": "Posterior intercostal arteries",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_posterior_intercostal_arteries_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior intercostal arteries",
+ "description": "INTERCOSTAL ARTERIES\n\nThe intercostal arteries are a group of arteries that supply the area between the ribs (\"costae\"), called the intercostal space.",
+ "wiki_text": "The highest intercostal artery (supreme intercostal artery or superior intercostal artery) is an artery in the human body that usually gives rise to the first and second posterior intercostal arteries, which supply blood to their corresponding intercostal space.\n\nIt usually arises from the costocervical trunk, which is a branch of the subclavian artery.\n\nSome anatomists may contend that there is no supreme intercostal artery, only a supreme intercostal vein.\n\nThe anterior intercostal branches of internal thoracic artery supply the upper five or six intercostal spaces.\n\nThe internal thoracic artery (previously called as internal mammary artery) then divides into the superior epigastric artery and musculophrenic artery.\n\nThe latter gives out the remaining anterior intercostal branches.\n\nTwo in number in each space, these small vessels pass lateralward, one lying near the lower margin of the rib above, and the other near the upper margin of the rib below, and anastomose with the posterior intercostal arteries from the thoracic aorta.\n\nThey are at first situated between the pleurae and the intercostales interni, and then between the intercostales interni and innermost.\n\nThey supply the intercostal muscles and, by branches which perforate the intercostales externi, the pectoral muscles and the mamma.\n\nThe musculophrenic artery arises from the internal thoracic artery, directed obliquely downward and laterally, behind the cartilages of the false ribs; it perforates the diaphragm at the eighth or ninth costal cartilage, and ends, considerably reduced in size, opposite the last intercostal space.\n\nIt gives off intercostal branches to the seventh, eighth, and ninth intercostal spaces; these diminish in size as the spaces decrease in length, and are distributed in a manner precisely similar to the intercostal arteries from the internal thoracic artery.\n\nThe musculophrenic artery also gives branches to the lower part of the pericardium, and others which run backward to the diaphragm, and downward to the abdominal muscles.\n\nThe posterior intercostal arteries are arteries that supply blood to the intercostal spaces.\n\nThere are eleven posterior intercostal arteries on each side.\n\nThe 1st and 2nd posterior intercostal arteries arise from the supreme intercostal artery, a branch of the costocervical trunk of the subclavian artery.\n\nThe lower nine arteries are the aortic intercostals, so called because they arise from the back of the thoracic aorta.\n\nThe right aortic intercostals are longer than the left because of the position of the aorta on the left side of the vertebral column; they pass across the bodies of the vertebrae behind the esophagus, thoracic duct, and azygos vein, and are covered by the right lung and pleura.\n\nThe left aortic intercostals run backward on the sides of the vertebrae and are covered by the left lung and pleura; the upper two vessels are crossed by the left superior intercostal vein, the lower vessels by the hemiazygos vein.\n\nOpposite the heads of the ribs, the sympathetic trunk passes downward in front of them, and the splanchnic nerves also descend in front by the lower arteries.\n\nEach artery then divides into an anterior and a posterior ramus.\nA given posterior intercostal artery travels along the bottom of the rib with its corresponding posterior intercostal vein, as well as the intercostal nerve of the given space.\n\nThe vein is superior to the artery, and the intercostal nerve is inferior to it.\n\nCommonly, the mnemonic, \"Van,\" is used to recall the order of the vein, artery and nerve, from superior to inferior.\n\nhttps://en.wikipedia.org/wiki/Intercostal_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

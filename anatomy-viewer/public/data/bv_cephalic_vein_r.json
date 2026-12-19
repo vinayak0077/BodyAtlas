@@ -1,0 +1,32 @@
+{
+ "id": "bv_cephalic_vein_r",
+ "name": "Cephalic vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_cephalic_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Cephalic vein",
+ "description": "CEPHALIC VEIN\n\nIn human anatomy, the cephalic vein is a superficial vein in the arm.",
+ "wiki_text": "It communicates with the basilic vein via the median cubital vein at the elbow and is located in the superficial fascia along the anterolateral surface of the biceps.\n\nNear the shoulder, the cephalic vein passes between the deltoid and pectoralis major muscles (deltopectoral groove) and through the clavipectoral triangle, where it empties into the axillary vein.\n\n== Clinical significance ==\n\nThe cephalic vein is often visible through the skin, and its location in the deltopectoral groove is fairly consistent, making this site a good candidate for venous access.\n\nPermanent pacemaker leads are often placed in the cephalic vein in the deltopectoral groove.\n\nThe vein may be used for intravenous access, as large bore cannula may be easily placed.\n\nHowever, the cannulation of a vein as close to the radial nerve as the cephalic vein can sometimes lead to nerve damage.\n\n== History ==\n\nOrdinarily the term cephalic refers to anatomy of the head.\n\nWhen the Persian Muslim physician Ibn Sīnā's Canon was translated into medieval Latin, cephalic was mistakenly chosen to render the Arabic term al-kífal, meaning \"outer\".\n\nhttps://en.wikipedia.org/wiki/Cephalic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "transverse_part_of_iliofemoral_ligament_r",
+ "name": "Transverse part of iliofemoral ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "transverse_part_of_iliofemoral_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Transverse part of iliofemoral ligament",
+ "description": "TRANSVERSE PART OF ILIOFEMORAL LIGAMENT\n\nLateral segment with an oblique direction.",
+ "wiki_text": "It limits the external rotation and the abduction.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

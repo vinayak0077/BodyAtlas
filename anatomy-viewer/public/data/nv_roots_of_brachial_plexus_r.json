@@ -1,0 +1,32 @@
+{
+ "id": "nv_roots_of_brachial_plexus_r",
+ "name": "Roots of brachial plexus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_roots_of_brachial_plexus_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Roots of brachial plexus",
+ "description": "ROOTS OF BRACHIAL PLEXUS\n\nThe five roots are the five anterior primary rami of the spinal nerves, after they have given off their segmental supply to the muscles of the neck.",
+ "wiki_text": "The brachial plexus emerges at five different levels: C5, C6, C7, C8, and T1.\n\nC5 and C6 merge to establish the upper trunk, C7 continuously forms the middle trunk, and C8 and T1 merge to establish the lower trunk.\n\nPrefixed or postfixed formations in some cases involve C4 or T2, respectively.\n\nThe dorsal scapular nerve comes from the superior trunk and innervates the rhomboid muscles which retract and downwardly rotate the scapula.\n\nThe subclavian nerve originates in both C5 and C6 and innervates the subclavius, a muscle that involves lifting the first ribs during respiration.\n\nThe long thoracic nerve arises from C5, C6, and C7.\n\nThis nerve innervates the serratus anterior, which draws the scapula laterally and is the prime mover in all forward-reaching and pushing actions.\n\nhttps://en.wikipedia.org/wiki/Brachial_plexus#Roots",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

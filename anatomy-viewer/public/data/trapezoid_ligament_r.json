@@ -1,0 +1,32 @@
+{
+ "id": "trapezoid_ligament_r",
+ "name": "Trapezoid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "trapezoid_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Trapezoid ligament",
+ "description": "TRAPEZOID LIGAMENT\n\nThe trapezoid ligament, the anterior and lateral fasciculus, is broad, thin, and quadrilateral: it is placed obliquely between the coracoid process and the clavicle.",
+ "wiki_text": "It is attached, below, to the upper surface of the coracoid process; above, to the oblique ridge on the under surface of the clavicle.\n\nIts anterior border is free; its posterior border is joined with the conoid ligament, the two forming, by their junction, an angle projecting backward.\n\nhttps://en.wikipedia.org/wiki/Trapezoid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

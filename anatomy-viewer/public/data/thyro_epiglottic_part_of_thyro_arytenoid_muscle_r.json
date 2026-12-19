@@ -1,0 +1,42 @@
+{
+  "id": "thyro_epiglottic_part_of_thyro_arytenoid_muscle_r",
+  "name": "Thyro-epiglottic part of thyro-arytenoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "thyro_epiglottic_part_of_thyro_arytenoid_muscle_r",
+  "group": "Thyro-arytenoid muscle",
+  "hierarchy": [
+    "Laryngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Thyro-epiglottic part of thyro-arytenoid muscle",
+  "description": "Origin: In front, on the internal surface of the thyroid cartilage.\n\nInsertion: epiglottis and quadrangular membrane.",
+  "wiki_text": "Innervation: recurrent laryngeal nerve.",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "external_part_of_thyro_arytenoid_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

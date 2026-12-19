@@ -1,0 +1,38 @@
+{
+  "id": "posterior_layer_of_thoracolumbar_fascia_r",
+  "name": "Posterior layer of thoracolumbar fascia",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "posterior_layer_of_thoracolumbar_fascia_r",
+  "group": null,
+  "hierarchy": [
+    "Thoracolumbar fascia",
+    "Fasciae"
+  ],
+  "text_from": "Posterior layer of thoracolumbar fascia",
+  "description": "THORACOLUMBAR FASCIA\n\nThe thoracolumbar fascia (lumbodorsal fascia or thoracodorsal fascia) is a deep investing membrane throughout most of the posterior thorax and abdomen although it is a thin fibrous lamina in the thoracic region.",
+  "wiki_text": "Above, it is continuous with a similar investing layer on the back of the neck—the nuchal fascia.\n\nIt is formed of longitudinal and transverse fibers that bridge the aponeuroses of internal oblique and transversus, costal angles and iliac crest laterally, to the vertebral column and sacrum medially.\n\nIn doing so, they cover the paravertebral muscles.\n\nIt is made up of three layers, anterior, middle, and posterior.\n\nThe anterior and middle layers insert onto the transverse processes of the vertebral column while the posterior layer inserts onto the tips of the spinous processes, hence it is indirectly continuous with the interspinous ligaments.\n\nThe anterior layer is the thinnest and the posterior layer is the thickest.\n\nTwo spaces are formed between these three layers of the fascia.\n\nPsoas major lies anterior to the anterior layer, with the anterior fascia of this muscle being continuous with the vertebral body and thus the anterior longitudinal ligament.\n\nBetween the anterior and middle layer lies the quadratus lumborum muscle.\n\nThe erector spinae muscles and the transversospinales muscles are then enclosed between the middle and posterior layers.\n\nVarious superficial muscle layers on the posterior thorax and abdomen then arise from the posterior layer.\n\nThese primarily include latissimus dorsi and serratus posterior inferior.\n\nhttps://en.wikipedia.org/wiki/Thoracolumbar_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "supraspinatus_muscle_r",
+  "name": "Supraspinatus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "supraspinatus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Rotator cuff muscles",
+    "Scapulohumeral muscles",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Supraspinatus muscle",
+  "description": "The supraspinatus (plural supraspinati) is a relatively small muscle of the upper back that runs from the supraspinous fossa superior portion of the scapula (shoulder blade) to the greater tubercle of the humerus.\n\nIt is one of the four rotator cuff muscles and also abducts the arm at the shoulder.",
+  "wiki_text": "The spine of the scapula separates the supraspinatus muscle from the infraspinatus muscle, which originates below the spine.\n\n== Structure ==\n\nThe supraspinatus muscle arises from the supraspinous fossa, a shallow depression in the body of the scapula above its spine.\n\nThe supraspinatus muscle tendon passes laterally beneath the cover of the acromion.\n\nResearch in 1996 showed that the postero-lateral origin was more lateral than classically described.The supraspinatus tendon is inserted into the superior facet of the greater tubercle of the humerus.\n\nThe distal attachments of the three rotator cuff muscles that insert into the greater tubercle of the humerus can be abbreviated as SIT when viewed from superior to inferior (for supraspinatus, infraspinatus, and teres minor), or SITS when the subscapularis muscle, which attaches to the lesser tubercle of the humerus, is included.\n\n=== Nerve supply ===\n\nThe suprascapular nerve (C5) innervates the supraspinatus muscle as well as the infraspinatus muscle.\n\nIt comes from the upper trunk of the brachial plexus.\n\nThis nerve can be damaged along its course in fractures of the overlying clavicle, which can reduce the person's ability to initiate the abduction.\n\n== Function ==\n\nThe supraspinatus muscle performs abduction of the arm, and pulls the head of the humerus medially towards the glenoid cavity.\n\nIt independently prevents the head of the humerus to slip inferiorly.\n\nThe supraspinatus works in cooperation with the deltoid muscle to perform abduction, including when the arm is in adducted position.\n\nBeyond 15 degrees the deltoid muscle becomes increasingly more effective at abducting the arm and becomes the main propagator of this action.\n\n== Clinical significance ==\n\n=== Tear ===\n\n=Diagnosis=\n\nAntero-posterior projectional radiography of the shoulder may demonstrate a high-riding humeral head, with an acromiohumeral distance of less than 7 mm.\n\n=Repair=\n\nOne study has indicated that arthroscopic surgery for full-thickness supraspinatus tears is effective for improving shoulder functionality.\n\nA comparative effectiveness review of nonoperative and operative treatments for rotator cuff tears was performed at the University of Alberta Evidence-based Practice Center in 2010.\n\nThe review identified one study which reported that, \"Patients receiving early surgery had superior function compared with the delayed surgical group\".\n\nThe review noted that the level of significance of the study was not reported, and the review chose not to include it as one of their conclusions.\n\nInstead it concluded that \"The paucity of evidence related to early versus delayed surgery is of particular concern, as patients and providers must decide whether to attempt initial nonoperative management or proceed immediately with surgical repair\".\n\nIn terms of operative techniques, differences in neither cuff integrity nor shoulder function were reported in studies comparing single-row versus double-row suture anchor fixation and mattress locking versus absorbable sutures.\n\nPostoperatively, a slight advantage was evident in patients who performed continuous passive motion alongside physical therapy, as opposed to those who solely performed physical therapy.\n\nThere is insufficient evidence to adequately compare the effects of operative against nonoperative interventions.\n\nComplications were reported very seldom, or were not determined to be clinically significant.A 2016 study evaluating the effectiveness of arthroscopic treatment of rotator cuff calcification firmly supported surgical intervention.\n\nCalcification of the supraspinatus tendon is a major contributor to shoulder pain in the general population and is often worsened following a supraspinatus tear.\n\nThe results of the study included the return to sports and original functionality of 95.8% of the patients after a mean of 5.3 post-operative months.\n\nA significant decrease in pain was observed over time following removal of the calcification.\n\nThe study showed the overall effectiveness of arthroscopic procedures on shoulder repair, and the lack of risk experienced.\n\nBefore surgery, supraspinatus tendonitis should be ruled out as the cause of pain.\n\nhttps://en.wikipedia.org/wiki/Supraspinatus_muscle",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [
+    "Humerus"
+  ],
+  "origin_markers": [
+    "supraspinatus_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "supraspinatus_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humerus_r",
+    "scapula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

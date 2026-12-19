@@ -1,0 +1,32 @@
+{
+ "id": "prevesical_nodes",
+ "name": "Prevesical nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "prevesical_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Prevesical nodes",
+ "description": "PREVESICAL NODES\n\nThose of the vesical nodes located between the urinary bladder and the pubic symphysis.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

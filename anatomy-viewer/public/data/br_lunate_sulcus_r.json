@@ -1,0 +1,39 @@
+{
+ "id": "br_lunate_sulcus_r",
+ "name": "Lunate sulcus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_lunate_sulcus_r",
+ "group": "Occipital lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Occipital lobe"
+ ],
+ "text_from": "Lunate sulcus",
+ "description": "LUNATE SULCUS\n\nIn brain anatomy, the lunate sulcus or simian sulcus also known as the sulcus lunatus is a fissure in the occipital lobe variably found in humans and more often larger when present in apes and monkeys.",
+ "wiki_text": "The lunate sulcus marks the transition between V1 and V2.The lunate sulcus lies further back in human brains but has a more forward location in chimpanzees.\n\nThe evolutionary expansion of the frontal areas of the lunate sulcus would have caused a shift in the particular location of the fissure.\n\nIt has been hypothesized that evolutionary pressures resulted in the human brain undergoing internal reorganization to develop the capability of human language.\n\nFurthermore, this reorganization must have been implemented during early maturity and is likely responsible for eidetic imagery in some adolescents.During early development, the neural connections in prefrontal cortex and posterior parietal lobe rapidly expand to allow capability for human language, while visual memory capacity of human brain would become limited.\n\nBiological studies have demonstrated that the lunate sulcus is subject to white matter growth, and dental fossil and tomography studies have shown that the brain organization of Australopithecus africanus is pongid-like.\n\n== History ==\n\nThe lunate sulcus was first identified during the early 1900s in the human brain as a homologue of the Affenspalte, a major sulcus defining the primary visual cortex (V1) in apes and other monkey species, by anatomist and Egyptologist Sir Grafton Elliot Smith.\n\nBased on Smith’s observations from studying over 400 Egyptian and ape brains, he noticed that the sulcal patterns between humans and apes were very similar.\n\nHis methodology involved mapping cortical areas via simple visual inspection of endocasts from mummies, as well as of fresh whole and sectioned brains.\n\nPaleoneurologists and scientists study endocasts in order to gather information about brain size and shape, as well as sulcal patterns resulting from pressure-induced impressions by the brain’s surface.\n\nComparison of data gathered from endocasts and the brains of living hominoids allows scientists to study the evolution of the human brain, both anatomically and cognitively.\n\nUltimately, Smith argued that the lunate sulcus was responsible for delineating the rostrolateral boundary of the V1 in both humans and non-human primates, and even pointed out the specific location of the lunate sulcus in chimpanzee versus human brains.\n\nNotably, Smith noticed that the position of the lunate sulcus was more posterior in human, especially those of European descent, as compared to monkey brains.\n\nBased on this observation, he was the first to hypothesize that the caudal shift of the lunate sulcus in Homo sapiens was due to the evolutionary rapid overgrowth of the cerebral cortex that is unique to human neurodevelopment.\n\nSmith’s observation that the caudal shift of the lunate sulcus could also be used as a predictor for determining both the evolutionary posterolateral shift of the occipital lobes/V1 and the corresponding expansion of the neighboring parietotemporo-occipital visual association cortices was supported by recent research.\n\nHowever, some scientists today disagree with Smith’s assertion that a lunate sulcus exists in humans, arguing that there is only an Affenspalte which is solely unique to apes.\n\nSpecifically, in a high-resolution MRI study conducted by Allen et al. (2006), the researchers scanned and analyzed 220 human brains and found no sign of the lunate sulcus homologue.\n\nBased on this finding, they suggested that the claim asserting humans have a lunate sulcus homologue fails to account for and show appreciation of the extensive evolutionary reorganization of the visual cortex in humans.\n\n== Evolution ==\n\nAnalyzing variability in the location of gross anatomical landmarks, like sulci, is an accepted method for studying evolutionary hominin brain reorganization.\n\nNotably, the position of the lunate sulcus in the occipital lobe has been studied in humans, early hominin endocasts, apes, and other monkey species by researchers seeking to make inferences about the morphological evolution of brain regions associated with human visual versus cognitive behaviors.\n\nHowever, some scientists remain skeptical about whether the lunate sulcus is a valid and reliable indicator for studying volumetric changes in the V1 due to the inconsistencies of the sulcus’ presence and lack of histological correspondence with cytoarchitectonic boundaries in hominoids.\n\nDespite this, previous allometry studies have suggested that the lunate sulcus shifts from a lateral-anterior to a medial-posterior position as brain size increases.\n\nSuch shifts have been accredited with predicting whether the lunate sulcus will occur or not based on an increase or reduction in V1 volume, thus providing an explanation for inconsistencies in its presence and position in the occipital lobes.\n\nMoreover, a study conducted by de Sousa et al. (2010) compared the volumes of the V1 relative to the position of the lunate sulcus in three-dimensional reconstructed non-human hominoid brains in order to determine if an allometric relationship existed between V1 volume and lunate sulcus position.\n\nThe researchers found that the position of the lunate sulcus does accurately predict V1 volume in apes, and that V1 volume in humans is smaller than would be expected based on our large brain size.\n\nFurthermore, other research suggests a more posteriorly positioned lunate sulcus from the early hominin fossil record.\n\nBased on all these findings, de Sousa et al. (2010) concluded V1 reduction began during early hominin evolution given the more lateral-anterior position of the lunate sulcus in human and other primate brains today.\n\nhttps://en.wikipedia.org/wiki/Lunate_sulcus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

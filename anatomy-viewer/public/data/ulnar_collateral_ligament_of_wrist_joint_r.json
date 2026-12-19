@@ -1,0 +1,32 @@
+{
+ "id": "ulnar_collateral_ligament_of_wrist_joint_r",
+ "name": "Ulnar collateral ligament of wrist joint",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "ulnar_collateral_ligament_of_wrist_joint_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Ulnar collateral ligament of wrist joint",
+ "description": "ULNAR COLLATERAL LIGAMENT OF WRIST JOINT\n\nThe ulnar collateral ligament (internal lateral ligament, ulnar carpal collateral ligament or ulnar collateral ligament of the wrist joint) is a rounded cord, attached above to the end of the styloid process of the ulna, and dividing below into two fasciculi, one of which is attached to the medial side of the triquetral bone, the other to the pisiform and flexor retinaculum.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Ulnar_carpal_collateral_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

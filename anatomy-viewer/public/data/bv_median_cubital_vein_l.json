@@ -1,0 +1,32 @@
+{
+ "id": "bv_median_cubital_vein_l",
+ "name": "Median cubital vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_median_cubital_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Median cubital vein",
+ "description": "MEDIAN CUBITAL VEIN\n\nIn human anatomy, the median cubital vein (or median basilic vein) is a superficial vein of the upper limb.",
+ "wiki_text": "It lies in the cubital fossa superficial to the bicipital aponeurosis.\n\nIt connects the cephalic vein and the basilic vein.\n\nIt becomes prominent when pressure is applied.\n\nIt is routinely used for venipuncture (taking blood) and as a site for an intravenous cannula.\n\nThis is due to its particularly wide lumen, and its tendency to remain stationary upon needle insertion.\n\n== Structure ==\n\nThe median cubital vein is a superficial vein of the upper limb.\n\nIt lies in the cubital fossa superficial to the bicipital aponeurosis.\n\nIt connects the cephalic vein and the basilic vein.\n\nIt becomes prominent when pressure is applied to upstream veins, as venous blood builds up.\n\n=== Variations ===\n\nThe median cubital vein shows a wide range of variations.\n\nMore commonly, the vein forms an H-pattern with the cephalic and basilic veins making up the sides.\n\nOther forms include an M-pattern, where the vein branches to the cephalic and basilic veins.\n\n== Clinical significance ==\n\nThe median cubital vein is routinely used for venipuncture (taking blood) and as a site for an intravenous cannula.\n\nThis is due to its particularly wide lumen, and its tendency to remain stationary upon needle insertion.\n\nIt becomes prominent when pressure is applied upstream, which makes needle insertion easier.\n\nSuch pressure is created using a tourniquet.\n\nhttps://en.wikipedia.org/wiki/Median_cubital_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

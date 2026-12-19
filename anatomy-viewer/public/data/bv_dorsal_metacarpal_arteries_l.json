@@ -1,0 +1,32 @@
+{
+ "id": "bv_dorsal_metacarpal_arteries_l",
+ "name": "Dorsal metacarpal arteries",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_dorsal_metacarpal_arteries_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal metacarpal arteries",
+ "description": "DORSAL METACARPAL ARTERIES\n\nMost of the dorsal metacarpal arteries arise from the dorsal carpal arch and run downward on the second, third, and fourth dorsal interossei of the hand and bifurcate into the dorsal digital arteries.",
+ "wiki_text": "Near their origin, they anastomose with the deep palmar arch by perforating arteries.\n\nThey also anastomose with common palmar digital arteries (from the superficial palmar arch), also via perforating arteries.\nThe first dorsal metacarpal artery arises directly from the radial artery before it crosses through the two heads of the first dorsal interosseous muscle.\n\nhttps://en.wikipedia.org/wiki/Dorsal_metacarpal_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

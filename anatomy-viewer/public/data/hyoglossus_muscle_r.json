@@ -1,0 +1,40 @@
+{
+  "id": "hyoglossus_muscle_r",
+  "name": "Hyoglossus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "hyoglossus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of tongue",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Hyoglossus muscle",
+  "description": "HYOGLOSSUS (MUSCLE)\n\nThe hyoglossus, thin and quadrilateral, arises from the side of the body and from the whole length of the greater cornu of the hyoid bone, and passes almost vertically upward to enter the side of the tongue, between the styloglossus and the inferior longitudinal muscle of the tongue.",
+  "wiki_text": "It forms a part of the floor of submandibular triangle.\n\n== Structure ==\n\nThe fibers arising from the body of the hyoid bone overlap those from the greater cornu.\n\nStructures that are medial/deep to the hyoglossus are the glossopharyngeal nerve (cranial nerve 9), the stylohyoid ligament and the lingual artery and lingual vein.\n\nThe lingual vein passes medial to the hyoglossus, and the lingual artery passes deep to the hyoglossus.\n\nLaterally, in between the hyoglossus muscle and the mylohyoid muscle lay several important structures (from upper to lower): sublingual gland, submandibular duct, lingual nerve, vena comitans of hypoglossal nerve, and the hypoglossal nerve.\n\nNote, posteriorly, the lingual nerve is superior to the submandibular duct and a portion of the submandibular salivary gland protrudes into the space between the hyoglossus and mylohyoid muscles.\n\n== Function ==\n\nThe hyoglossus depresses and retracts the tongue and makes the dorsum more convex.\n\nhttps://en.wikipedia.org/wiki/Hyoglossus",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

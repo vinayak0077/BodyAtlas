@@ -1,0 +1,32 @@
+{
+ "id": "central_axillary_nodes_l",
+ "name": "Central axillary nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "central_axillary_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Central axillary nodes",
+ "description": "CENTRAL AXILLARY NODES\n\nA central or intermediate group of three or four large glands is imbedded in the adipose tissue near the base of the axilla.",
+ "wiki_text": "Its afferent lymphatic vessels are the efferent vessels of all the preceding groups of axillary glands; its efferents pass to the subclavicular group.\n\nhttps://en.wikipedia.org/wiki/Central_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

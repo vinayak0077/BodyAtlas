@@ -1,0 +1,43 @@
+{
+  "id": "frontal_bone_u",
+  "name": "Frontal bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "frontal_bone_u",
+  "group": null,
+  "hierarchy": [
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Frontal bone",
+  "description": "The frontal bone is a bone in the human skull.\n\nThe bone consists of two portions.",
+  "wiki_text": "These are the vertically oriented squamous part, and the horizontally oriented orbital part, making up the bony part of the forehead, part of the bony orbital cavity holding the eye, and part of the bony part of the nose respectively.\n\nThe name comes from the Latin word frons (meaning \"forehead\").\n\n== Structure of the frontal bone ==\n\nThe frontal bone is made up of two main parts.\n\nThese are the squamous part, and the orbital part.\n\nThe squamous part marks the vertical, flat, and also the biggest part, and the main region of the forehead.\n\nThe orbital part is the horizontal and second biggest region of the frontal bone.\n\nIt enters into the formation of the roofs of the orbital and nasal cavities.\n\nSometimes a third part is included as the nasal part of the frontal bone, and sometimes this is included with the squamous part.\n\nThe nasal part is between the brow ridges, and ends in a serrated nasal notch that articulates with the nasal bones inferiorly, and with the lacrimal and maxilla bones laterally.\n\n== Borders ==\n\nThe border of the squamous part is thick, strongly serrated, bevelled at the expense of the inner table above, where it rests upon the parietal bones, and at the expense of the outer table on either side, where it receives the lateral pressure of those bones; this border is continued below into a triangular, rough surface, which articulates with the great wing of the sphenoid.\n\nThe posterior borders of the orbital plates are thin and serrated, and articulate with the small wings of the sphenoid.\n\n== Development ==\n\nThe frontal bone is presumed to be derived from neural crest cells.The frontal bone is ossified in membrane from two primary centers, one for each half, which appear toward the end of the second month of fetal life, one above each supraorbital margin.\n\nFrom each of these centers, ossification extends upward to form the corresponding half of the squama, and backwards to form the orbital plate.\n\nThe spine is ossified from a pair of secondary centers, on either side of the middle line; similar centers appear in the nasal part and zygomatic processes.\n\nAt birth the bone consists of two pieces, separated by the frontal suture, which is usually obliterated by Intramembranous ossification, except at its lower part, by the eighth year, but occasionally persists throughout life.\n\nIt is generally maintained that the development of the frontal sinuses begins at the end of the first or beginning of the second year, but may begin at birth.\n\nThe sinuses are of considerable size by the seventh or eighth year, but do not attain their full proportions until after puberty.\n\n== Other animals ==\n\nIn most vertebrates, the frontal bone is paired, rather than presenting the single, fused structure found in humans (see frontal suture).\n\nIt typically lies on the upper part of the head, between the eyes, but in many non-mammalian animals it does not form part of the orbital cavity.\n\nInstead, in reptiles, bony fish and amphibians it is often separated from the orbits by one or two additional bones not found in mammals.\n\nThese bones, the prefrontals and postfrontals, together form the upper margin of the eye sockets, and lie to either side of the frontal bones.\n\n=== Dinosaurs ===\n\nThe frontal bone is one of the principal paired mid-line bones in dinosaur skulls.\n\nThis bone is part of the skull roof, which is a set of bones that cover the brain, eyes and nostrils.\n\nThe frontal makes contact with several other bones in the skull.\n\nThe anterior part of the bone articulates with the nasal bone and the prefrontal bone.\n\nThe posterior part of the bone articulates with the postorbital bone and the parietal bone.\n\nThis bone defines all of part of the upper margin of the orbit.\n\nhttps://en.wikipedia.org/wiki/Frontal_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "frontalis_muscle_r",
+    "procerus_muscle_r",
+    "temporalis_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

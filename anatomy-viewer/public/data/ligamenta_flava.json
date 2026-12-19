@@ -1,0 +1,32 @@
+{
+ "id": "ligamenta_flava",
+ "name": "Ligamenta flava",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "ligamenta_flava",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Ligamenta flava",
+ "description": "LIGAMENTA FLAVA\n\nThe ligamenta flava (singular, ligamentum flavum, Latin for yellow ligament) are a series of ligaments that connect the ventral parts of the laminae of adjacent vertebrae.",
+ "wiki_text": "They help to preserve upright posture, preventing hyperflexion, and ensuring that the vertebral column straightens after flexion.\n\nHypertrophy can cause spinal stenosis.\n\n== Structure ==\n\nEach ligamentum flavum connects the laminae two adjacent vertebrae.\n\nThey begin with the junction of the axis and third cervical vertebra, continuing down to the junction of the fifth lumbar vertebra and the sacrum.\n\nThey are best seen from the interior of the vertebral canal, when looked at from the outer surface they appear short, being overlapped by the lamina of the vertebral arch.\n\nEach ligament consists of two lateral portions which commence one on either side of the roots of the articular processes, and extend backward to the point where the laminae meet to form the spinous process; the posterior margins of the two portions are in contact and to a certain extent united, slight intervals being left for the passage of small vessels.\n\nEach consists of yellow elastic tissue, the fibers of which, almost perpendicular in direction, are attached to the anterior surface of the lamina above, some distance from its inferior margin, and to the posterior surface and upper margin of the lamina below.\n\nIn the neck region the ligaments are thin, but broad and long; they are thicker in the thoracic region, and thickest in the lumbar region.\n\nThey are thinnest between the atlas bone (C1) and the axis bone (C2), and may not be present in some people.\n\nThey become longer inferiorly in the cervical spine, as the distance between adjacent laminae increases.\n\n== Function ==\n\nThe marked elasticity of the ligamenta flava serves to preserve upright posture, and to assist the vertebral column in resuming it after flexion.\n\nThe elastin, fairly unique to the ligamenta flava among other ligaments, prevents buckling of the ligament into the spinal canal during extension, which would cause spinal cord compression.\n\n== Clinical significance ==\n\nBecause these ligaments lie in the posterior part of the vertebral canal, their hypertrophy can cause spinal stenosis, particularly in patients with diffuse idiopathic skeletal hyperostosis.\n\nThe ligamenta flava may also become fatty or calcify during ageing.\n\nThese cause degeneration of elastin.\n\nSome studies indicate that the hypertrophy of these ligaments may be linked to a fibrotic process associated with increased collagen VI, which could represent an adaptive and reparative process in response to the rupture of elastic fibers.\n\n=== Epidural ===\n\nDuring an epidural, the needle has to be inserted into the spinal space through a ligamentum flavum.\n\nOnce it passes through, this is felt as a decrease in the pressure requited to further advance the needle.\n\nThis makes the ligamentum flavum an important landmark to overcome to ensure proper needle placement.\n\n=== Removal ===\n\nDuring a microdiscectomy, a procedure to reshape an intervertebral disc that is pressing on the spinal nerves, the ligamenta flava may need to be removed or reshaped.\n\nA hook can be placed underneath a ligamentum flavum to ensure it is separated from the dura mater.\n\nhttps://en.wikipedia.org/wiki/Ligamenta_flava",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,39 @@
+{
+ "id": "br_medial_occipitotemporal_gyrus_parahippocampal_l",
+ "name": "Medial occipitotemporal gyrus (Parahippocampal*)",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_medial_occipitotemporal_gyrus_parahippocampal_l",
+ "group": "Temporal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Temporal lobe"
+ ],
+ "text_from": "Medial occipitotemporal gyrus (Parahippocampal*)",
+ "description": "MEDIAL OCCIPITOTEMPORAL GYRUS/\nPARAHIPPOCAMPAL GYRUS\n\nThe parahippocampal gyrus (or hippocampal gyrus) is a grey matter cortical region of the brain that surrounds the hippocampus and is part of the limbic system.",
+ "wiki_text": "The region plays an important role in memory encoding and retrieval.\n\nIt has been involved in some cases of hippocampal sclerosis.\n\nAsymmetry has been observed in schizophrenia.\n\n== Structure ==\n\nThe anterior part of the gyrus includes the perirhinal and entorhinal cortices.\n\nThe term parahippocampal cortex is used to refer to an area that encompasses both the posterior parahippocampal gyrus and the medial portion of the fusiform gyrus.\n\n== Function ==\n\n=== Scene recognition ===\n\nThe parahippocampal place area (PPA) is a sub-region of the parahippocampal cortex that lies medially in the inferior temporo-occipital cortex.\n\nPPA plays an important role in the encoding and recognition of environmental scenes (rather than faces).\n\nfMRI studies indicate that this region of the brain becomes highly active when human subjects view topographical scene stimuli such as images of landscapes, cityscapes, or rooms (i.e. images of \"places\").\n\nFurthermore, according to work by Pierre Mégevand et al. in 2014, stimulation of the region via intracranial electrodes yields intense topographical visual hallucinations of places and situations.\n\nThe region was first described by Russell Epstein and Nancy Kanwisher in 1998 at MIT, see also other similar reports by Geoffrey Aguirre and Alumit Ishai.\n\nDamage to the PPA (for example, due to stroke) often leads to a syndrome in which patients cannot visually recognize scenes even though they can recognize the individual objects in the scenes (such as people, furniture, etc.).\n\nThe PPA is often considered the complement of the fusiform face area (FFA), a nearby cortical region that responds strongly whenever faces are viewed, and that is believed to be important for face recognition.\n\n=== Social context ===\n\nAdditional research has suggested that the right parahippocampal gyrus in particular has functions beyond the contextualizing of visual background.\n\nTests by a California-based group led by Katherine P.\n\nRankin indicate that the lobe may play a crucial role in identifying social context as well, including paralinguistic elements of verbal communication.\n\nFor example, Rankin's research suggests that the right parahippocampal gyrus enables people to detect sarcasm.\n\nhttps://en.wikipedia.org/wiki/Parahippocampal_gyrus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

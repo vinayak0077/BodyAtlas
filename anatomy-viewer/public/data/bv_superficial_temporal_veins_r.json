@@ -1,0 +1,32 @@
+{
+ "id": "bv_superficial_temporal_veins_r",
+ "name": "Superficial temporal veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superficial_temporal_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superficial temporal veins",
+ "description": "SUPERFICIAL TEMPORAL VEINS\n\nThe superficial temporal vein is a vein of the side of the head.",
+ "wiki_text": "It begins on the side and vertex of the skull in a network of veins which communicates with the frontal vein and supraorbital vein, with the corresponding vein of the opposite side, and with the posterior auricular vein and occipital vein.\n\nIt ultimately crosses the posterior root of the zygomatic arch, enters the parotid gland, and unites with the internal maxillary vein to form the posterior facial vein.\n\nStructure\n\nIt begins on the side and vertex of the skull in a network (plexus) which communicates with the frontal vein and supraorbital vein, with the corresponding vein of the opposite side, and with the posterior auricular vein and occipital vein.\n\nFrom this network frontal and parietal branches arise, and join above the zygomatic arch to form the trunk of the vein, which is joined by the middle temporal vein emerging from the temporalis muscle.\n\nIt then crosses the posterior root of the zygomatic arch, enters the substance of the parotid gland, and unites with the internal maxillary vein to form the posterior facial vein.\nTributaries\n\nThe superficial temporal vein receives in its course the following:\n\n-Some parotid veins\n    -Articular veins from the temporomandibular joint\n    -Anterior auricular veins from the auricula\n    -The transverse facial vein from the side of the face\n\nhttps://en.wikipedia.org/wiki/Superficial_temporal_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

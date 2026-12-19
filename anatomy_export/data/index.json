@@ -1,0 +1,121 @@
+[
+  {
+    "id": "acromial_part_of_deltoid_muscle_r",
+    "name": "Acromial part of deltoid muscle",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "clavicular_part_of_deltoid_muscle_r",
+    "name": "Clavicular part of deltoid muscle",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "scapular_spinal_part_of_deltoid_muscle_r",
+    "name": "Scapular spinal part of deltoid muscle",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "long_head_of_biceps_brachii_r",
+    "name": "Long head of biceps brachii",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "short_head_of_biceps_brachii_r",
+    "name": "Short head of biceps brachii",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "long_head_of_triceps_brachii_r",
+    "name": "Long head of triceps brachii",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "lateral_head_of_triceps_brachii_r",
+    "name": "Lateral head of triceps brachii",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "brachioradialis_muscle_r",
+    "name": "Brachioradialis muscle",
+    "layer": 2,
+    "type": "muscle",
+    "file": "arm_muscles_superficial.glb"
+  },
+  {
+    "id": "brachialis_muscle_r",
+    "name": "Brachialis muscle",
+    "layer": 3,
+    "type": "muscle",
+    "file": "arm_muscles_deep.glb"
+  },
+  {
+    "id": "coracobrachialis_muscle_r",
+    "name": "Coracobrachialis muscle",
+    "layer": 3,
+    "type": "muscle",
+    "file": "arm_muscles_deep.glb"
+  },
+  {
+    "id": "medial_head_of_triceps_brachii_r",
+    "name": "Medial head of triceps brachii",
+    "layer": 3,
+    "type": "muscle",
+    "file": "arm_muscles_deep.glb"
+  },
+  {
+    "id": "anconeus_muscle_r",
+    "name": "Anconeus muscle",
+    "layer": 3,
+    "type": "muscle",
+    "file": "arm_muscles_deep.glb"
+  },
+  {
+    "id": "humerus_r",
+    "name": "Humerus",
+    "layer": 4,
+    "type": "bone",
+    "file": "arm_bones.glb"
+  },
+  {
+    "id": "radius_r",
+    "name": "Radius",
+    "layer": 4,
+    "type": "bone",
+    "file": "arm_bones.glb"
+  },
+  {
+    "id": "ulna_r",
+    "name": "Ulna",
+    "layer": 4,
+    "type": "bone",
+    "file": "arm_bones.glb"
+  },
+  {
+    "id": "scapula_r",
+    "name": "Scapula",
+    "layer": 4,
+    "type": "bone",
+    "file": "arm_bones.glb"
+  },
+  {
+    "id": "clavicle_r",
+    "name": "Clavicle",
+    "layer": 4,
+    "type": "bone",
+    "file": "arm_bones.glb"
+  }
+]

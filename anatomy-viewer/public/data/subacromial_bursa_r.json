@@ -1,0 +1,39 @@
+{
+  "id": "subacromial_bursa_r",
+  "name": "Subacromial bursa",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "subacromial_bursa_r",
+  "group": null,
+  "hierarchy": [
+    "Bursae of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Subacromial bursa",
+  "description": "The subacromial bursa is the synovial cavity located just below the acromion, which communicates with the subdeltoid bursa in most individuals, forming the so-called subacromial-subdeltoid bursa (SSB).\n\nThe SSB bursa is located deep to the deltoid muscle and the coracoacromial arch and extends laterally beyond the humeral attachment of the rotator cuff, anteriorly to overlie the intertubercular groove, medially to the acromioclavicular joint, and posteriorly over the rotator cuff.",
+  "wiki_text": "The SSB decreases friction, and allows free motion of the rotator cuff relative to the coracoacromial arch and the deltoid muscle.\n\nSince then, histologic studies have documented that synovial membrane may undergo inflammatory and/or degenerative changes and many now believe that they correspond to different stages in the spectrum of disease, with long-lasting inflammation leading to degeneration and fibrosis.\n\nhttps://en.wikipedia.org/wiki/Subacromial_bursa",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

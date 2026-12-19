@@ -1,0 +1,39 @@
+{
+ "id": "br_superior_frontal_sulcus_r",
+ "name": "Superior frontal sulcus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_superior_frontal_sulcus_r",
+ "group": "Frontal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Frontal lobe"
+ ],
+ "text_from": "Superior frontal sulcus",
+ "description": "SUPERIOR FRONTAL SULCUS\n\nThe superior frontal sulcus is a sulcus between the superior frontal gyrus and the middle frontal gyrus.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Superior_frontal_sulcus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

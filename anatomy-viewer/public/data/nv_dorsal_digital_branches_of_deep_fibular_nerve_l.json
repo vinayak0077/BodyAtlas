@@ -1,0 +1,32 @@
+{
+ "id": "nv_dorsal_digital_branches_of_deep_fibular_nerve_l",
+ "name": "Dorsal digital branches of deep fibular nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_dorsal_digital_branches_of_deep_fibular_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal digital branches of deep fibular nerve",
+ "description": "DORSAL DIGITAL BRANCHES OF DEEP FIBULAR NERVE\n\nSensitive branches of the deep fibular nerve for the faces towards the hallux and the second toe.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

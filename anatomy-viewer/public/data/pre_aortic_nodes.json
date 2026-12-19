@@ -1,0 +1,32 @@
+{
+ "id": "pre_aortic_nodes",
+ "name": "Pre-aortic nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "pre_aortic_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Pre-aortic nodes",
+ "description": "PRE-AORTIC NODES\n\nThe preaortic lymph nodes lie in front of the aorta, and may be divided into celiac lymph nodes, superior mesenteric lymph nodes, and inferior mesenteric lymph nodes groups, arranged around the origins of the corresponding arteries.",
+ "wiki_text": "The celiac lymph nodes are grouped into three sets: the gastric, hepatic and splenic lymph nodes. These groups also form their own subgroups.\n\nThe superior mesenteric lymph nodes are grouped into three sets: the mesenteric, ileocolic and mesocolic lymph nodes.\n\nThe inferior mesenteric lymph nodes have a subgroup of pararectal lymph nodes.\n\nThe preaortic lymph nodes receive a few vessels from the lateral aortic lymph nodes, but their principal afferents are derived from the organs supplied by the three arteries with which they are associated–the celiac, superior and inferior mesenteric arteries.\n\nSome of their efferents pass to the retroaortic lymph nodes, but the majority unite to form the intestinal lymph trunk, which enters the cisterna chyli.\n\nhttps://en.wikipedia.org/wiki/Preaortic_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

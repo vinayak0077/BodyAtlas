@@ -1,0 +1,40 @@
+{
+  "id": "inferior_tarsus_r",
+  "name": "Inferior tarsus",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "inferior_tarsus_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Inferior tarsus",
+  "description": "TARSUS (EYELIDS)\n\nThe tarsi (tarsal plates) are two comparatively thick, elongated plates of dense connective tissue, about 10 mm (0.39 in) in length for the upper eyelid and 5 mm for the lower eyelid; one is found in each eyelid, and contributes to its form and support.",
+  "wiki_text": "They are located directly above the lid margins.\n\nThe tarsus has a lower and upper part making up the palpebrae.\n\n== Inferior ==\n\nThe inferior tarsus (tarsus inferior; inferior tarsal plate) is smaller, is thin, is elliptical in form, and has a vertical diameter of about 5 mm (0.2 in).\n\nThe free or ciliary margins of these plates are thick and straight.\n\n== Relations ==\n\nThe attached or orbital margins are connected to the circumference of the orbit by the orbital septum.\n\nThe lateral angles are attached to the zygomatic bone by the lateral palpebral raphe.\n\nThe medial angles of the two plates end at the lacrimal lake, and are attached to the frontal process of the maxilla by the medial palpebral ligament).\n\nThe sulcus subtarsalis is a groove in the inner surface of each eyelid.\n\nAlong the inner margin of the tarsus are modified sebaceous glands known as tarsal glands (or meibomian glands), aligned vertically within the tarsi: 30 to 40 glands in the upper lid, and 20 to 30 in the lower lid, which secrete a lipid-rich product which helps keep the lacrimal secretions or tears from evaporating too quickly, thus keeping the eye moist.\n\nhttps://en.wikipedia.org/wiki/Tarsus_(eyelids)",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_gluteal_veins_l",
+ "name": "Superior gluteal veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_gluteal_veins_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior gluteal veins",
+ "description": "SUPERIOR GLUTEAL VEINS\n\nThe superior gluteal veins (gluteal veins) are venæ comitantes of the superior gluteal artery; they receive tributaries from the buttock corresponding with the branches of the artery, and enter the pelvis through the greater sciatic foramen, above the piriformis, and frequently unite before ending in the hypogastric vein (internal iliac vein).",
+ "wiki_text": "https://en.wikipedia.org/wiki/Superior_gluteal_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

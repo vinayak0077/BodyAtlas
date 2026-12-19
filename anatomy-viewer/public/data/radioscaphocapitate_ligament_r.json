@@ -1,0 +1,32 @@
+{
+ "id": "radioscaphocapitate_ligament_r",
+ "name": "Radioscaphocapitate ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "radioscaphocapitate_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Radioscaphocapitate ligament",
+ "description": "RADIOSCAPHOCAPITATE LIGAMENT\n\nThe radioscaphocapitate ligament, together with the radiolunate, radiotriquetral form the palmar radiocarpal ligament.",
+ "wiki_text": "This broad membranous band is attached above to the distal end of the radius, and passes downward to the scaphoid, lunate, triquetrum and capitate of the carpal bones in the wrist.\n\nIn addition to this broad membrane, there is a rounded fasciculus, superficial to the rest, which reaches from the base of the styloid process of the ulna to the lunate and triangular bones.\n\n==Perforations==\n\nThe ligament is perforated by apertures for the passage of vessels,\n\n==Relations==\n\nIt is in relation, in front, with the tendons of the flexor digitorum profundus and flexor pollicis longus.\n\nBehind, it is closely adherent to the anterior border of the articular disk of the distal radioulnar articulation.\n\n==Components==\n\nSome sources break down the components of the ligament as follows: radiolunate, radiocapitate, radiotriquetral, and radioscaphoid.\n\nOther sources combine the radioscaphoid and radiocapitate into a \"radioscaphocapitate\".",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

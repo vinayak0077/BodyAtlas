@@ -1,0 +1,32 @@
+{
+ "id": "bv_femoral_vein_r",
+ "name": "Femoral vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_femoral_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Femoral vein",
+ "description": "FEMORAL VEIN\n\nIn the human body, the femoral vein is a blood vessel that accompanies the femoral artery in the femoral sheath.",
+ "wiki_text": "It begins at the adductor hiatus (an opening in the adductor magnus muscle) and is a continuation of the popliteal vein.\n\nIt ends at the inferior margin of the inguinal ligament, where it becomes the external iliac vein.\n\nThe femoral vein bears valves which are mostly bicuspid and whose number is variable between individuals and often between left and right leg.\n\n== Segments ==\n\nThe common femoral vein is the segment of the femoral vein between the branching point of the deep femoral vein and the inferior margin of the inguinal ligament.\nThe subsartorial vein or superficial femoral vein are designations for the segment between the adductor hiatus and the branching point of the deep femoral vein, passing through the subsartorial canal.\n\nHowever, usage of the term superficial femoral vein is discouraged by many physicians because it leads to confusion among general medical practitioners.\n\nIn particular, the femoral vein is clinically a deep vein, where deep vein thrombosis indicates anticoagulant or thrombolytic therapy, but the adjective \"superficial\" leads many physicians to falsely believe it is a superficial vein, which has resulted in patients with femoral thrombosis being denied proper treatment.\n\nTherefore, the term subsartorial vein has been suggested for the femoral vein distally to the branching point of the deep femoral vein.\n\n== Drainage ==\n\nSeveral large veins drain into the femoral vein:\n\nGreat saphenous vein, into the common femoral vein.\nDeep vein of the thigh, whose entry marks the border between the subsartorial vein and common femoral vein.\nPopliteal vein, becoming the subsartorial or superficial femoral vein at the adductor hiatus.\n\n== Clinical significance ==\n\nOcclusion of the femoral vein can be life-threatening due to its size.\n\nFor example, deep vein thrombosis of the femoral vein can cause pulmonary embolism, with a higher risk when the thrombus is located in the common femoral vein than in the subsartorial vein.The femoral vein is often used to place central venous lines.\n\nThis is associated with a significant risk of infection.The practice of delivering recreational drugs intravenously using the femoral vein is relatively common amongst injecting drug users (IDUs).\n\nhttps://en.wikipedia.org/wiki/Femoral_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_thyrocervical_trunk_r",
+ "name": "Thyrocervical trunk",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_thyrocervical_trunk_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Thyrocervical trunk",
+ "description": "THYROCERVICAL TRUNK\n\nThe thyrocervical trunk is an artery of the neck.",
+ "wiki_text": "It is a branch of the subclavian artery.\n\nIt arises from the first portion of this vessel, between the origin of the subclavian artery and the inner border of the scalenus anterior muscle.\n\nIt is located distally to the vertebral artery and proximally to the costocervical trunk.\n\nIt gives off a number of branches to the neck.\n\nIt helps to supply blood to the muscles of the neck.\n\n== Structure ==\n\nThe thyrocervical trunk is a branch of the subclavian artery.\n\nIt arises from the first portion of this vessel, between the origin of the subclavian artery and the inner border of the scalenus anterior muscle.\n\nIt is located distally to the vertebral artery and proximally to the costocervical trunk.\n\nIt is short and thick.\n\n=== Branches ===\n\nThe thyrocervical trunk divides soon after its origin into a number of branches.\n\nInferior thyroid artery.\nSuprascapular artery.\nAscending cervical artery.\nTransverse cervical artery.\n\nThis is present in about 1/3 of cases.\n\nIn the rest, the dorsal scapular and superficial cervical arteries arise separately.The suprascapular artery and transverse cervical artery both head laterally and cross in front of (anterior to) the scalenus anterior muscle and the phrenic nerve.\n\nThe inferior thyroid artery runs superiorly from the thyrocervical trunk to the inferior portion of the thyroid gland.\n\nThere is significant variation in the origin of these vessels.These branches explain the alternative name for this blood vessel: the \"truncus thyrobicervicoscapularis\".\n\n== Function ==\n\nThe thyrocervical trunk helps to supply blood to the muscles of the neck.\n\nhttps://en.wikipedia.org/wiki/Thyrocervical_trunk",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

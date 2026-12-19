@@ -1,0 +1,32 @@
+{
+ "id": "bv_great_cardiac_vein",
+ "name": "Great cardiac vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_great_cardiac_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Great cardiac vein",
+ "description": "GREAT CARDIAC VEIN\n\nThe great cardiac vein (left coronary vein) begins at the apex of the heart and ascends along the anterior longitudinal sulcus to the base of the ventricles.\nIt then curves around the left margin of the heart to reach the posterior surface.",
+ "wiki_text": "It merges with the oblique vein of the left atrium to form the coronary sinus, which drains into the right atrium.\nAt the junction of the great cardiac vein and the coronary sinus, there is typically a valve present.\n\nThis is the Vieussens valve of the coronary sinus.It receives tributaries from the left atrium and from both ventricles: one, the left marginal vein, is of considerable size, and ascends along the left margin of the heart.\n\nhttps://en.wikipedia.org/wiki/Great_cardiac_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

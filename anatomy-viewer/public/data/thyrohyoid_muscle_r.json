@@ -1,0 +1,51 @@
+{
+  "id": "thyrohyoid_muscle_r",
+  "name": "Thyrohyoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "thyrohyoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Infrahyoid muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Thyrohyoid muscle",
+  "description": "The thyrohyoid muscle is a small skeletal muscle on the neck.\n\nIt originates from the lamina of the thyroid cartilage, and inserts into the greater cornu of the hyoid bone.",
+  "wiki_text": "It is supplied by the hypoglossal nerve, and a branch of the ventral rami of the cervical plexus, spinal nerve C1, which travels with the hypoglossal nerve.\n\nThe thyrohyoid muscle depresses the hyoid bone and elevates the larynx.\n\nBy controlling the position and shape of the larynx, it aids in making sound.\n\n== Structure ==\n\nThe thyrohyoid muscle is a quadrilateral muscle in shape.\n\nIt appears like an upward continuation of the sternothyroid muscle.\n\nIt belongs to the infrahyoid muscles group.\n\nIt lies in the carotid triangle.\n\nIt arises from the oblique line on the lamina of the thyroid cartilage.\n\nIt is inserted into the lower border of the greater cornu of the hyoid bone.\n\n=== Nerve supply ===\n\nThe thyrohyoid muscle is supplied by the hypoglossal nerve (XII).\n\nIt is the only infrahyoid muscle that is not supplied by the ansa cervicalis.\n\nIt is also supplied by the thyrohyoid branch of cervical spinal nerve 1 (C1).\n\nThis is via the cervical plexus.\n\nThis nerve branches from the first cervical nerve as it joins the hypoglossal nerve for a short distance.\n\n== Function ==\n\nThe thyrohyoid muscle depresses the hyoid bone and elevates the larynx and the thyroid cartilage, drawing them together.\n\nBy controlling the position and shape of the larynx, it aids in making sound.\n\n== Other animals ==\n\nThe thyrohyoid muscle is found in many other animals, including horses.\n\nhttps://en.wikipedia.org/wiki/Thyrohyoid_muscle",
+  "origin": [
+    "Hyoid bone"
+  ],
+  "insertion": [
+    "Thyroid cartilage"
+  ],
+  "origin_markers": [
+    "thyrohyoid_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "thyrohyoid_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hyoid_bone_u",
+    "thyroid_cartilage_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_intermediate_dorsal_cutaneous_nerve_of_foot_r",
+ "name": "Intermediate dorsal cutaneous nerve of foot",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_intermediate_dorsal_cutaneous_nerve_of_foot_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Intermediate dorsal cutaneous nerve of foot",
+ "description": "INTERMEDIATE DORSAL CUTANEOUS NERVE OF FOOT\n\nThe intermediate dorsal cutaneous nerve (external dorsal cutaneous branch), the smaller, passes along the lateral part of the dorsum of the foot, and divides into dorsal digital branches, which supply the contiguous sides of the third and fourth, and of the fourth and fifth toes.",
+ "wiki_text": "It also supplies the skin of the lateral side of the foot and ankle, and communicates with the sural nerve.\n\nThe branches of the superficial peroneal nerve supply the skin of the dorsal surfaces of all the toes excepting the lateral side of the little toe, and the adjoining sides of the great and second toes, the former being supplied by the lateral dorsal cutaneous nerve from the sural nerve, and the latter by the medial branch of the deep peroneal nerve.\n\nFrequently some of the lateral branches of the superficial peroneal are absent, and their places are then taken by branches of the sural nerve.\n\nhttps://en.wikipedia.org/wiki/Intermediate_dorsal_cutaneous_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

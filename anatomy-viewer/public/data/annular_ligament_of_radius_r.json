@@ -1,0 +1,32 @@
+{
+ "id": "annular_ligament_of_radius_r",
+ "name": "Annular ligament of radius",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "annular_ligament_of_radius_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Annular ligament of radius",
+ "description": "ANNULAR LIGAMENT OF RADIUS\n\nThe annular ligament (orbicular ligament) is a strong band of fibers that encircles the head of the radius, and retains it in contact with the radial notch of the ulna.",
+ "wiki_text": "Per Terminologia Anatomica, the spelling is \"anular\", but the spelling \"annular\" is frequently encountered.\n\n== Anatomy ==\n\nThe annular ligament is attached by both its ends to the anterior and posterior margins of the radial notch of the ulna, together with which it forms the articular surface that surrounds the head and neck of the radius.\n\nThe ligament is strong and well defined, yet its flexibility permits the slightly oval head of the radius to rotate freely during pronation and supination.\n\nThe head of the radius is wider than the bone's neck, and, because the annular ligament embraces both, the radial head is \"trapped\" inside the ligament which thus acts to prevent distal displacement of the radius.\n\nIt helps to stabilise the proximal radial head, and the radioulnar joint.Superiorly, the ligament is supported by attachments to the radial collateral ligament and the fibrous capsule of the elbow joint.\n\nInferiorly, a few fibres attached to the neck of the radius support a fold of the synovial membrane without interfering with the movements at the joint.\n\nThe fibrocartilage on the upper part of the ligament is continuous with the hyaline cartilage of the radial notch.\n\nAt the posterior attachment the ligament widens to reach above and below the radial notch.\n\nA thickened band which extends from the inferior border of the annular ligament below the radial notch to the neck of the radius is known as the quadrate ligament.\n\n== Clinical significance ==\n\nChildren who have not finished fusing their proximal radial epiphyseal plate may suffer dislocations of this joint, called pulled elbow or Nursemaid's elbow.\n\nThis frequently happens when parents sharply jerk their children by their arms, e.g. the act of grabbing a child away from traffic.\n\nhttps://en.wikipedia.org/wiki/Annular_ligament_of_radius",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

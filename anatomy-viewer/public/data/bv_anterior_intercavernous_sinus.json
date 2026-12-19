@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_intercavernous_sinus",
+ "name": "Anterior intercavernous sinus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_intercavernous_sinus",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior intercavernous sinus",
+ "description": "ANTERIOR INTERCAVERNOUS SINUS\n\nThe intercavernous sinuses are two in number, an anterior and a posterior, and connect the two cavernous sinuses[1] across the middle line.",
+ "wiki_text": "Intercavernous sinuses\n\nThe anterior passes in front of the hypophysis cerebri (pituitary gland), the posterior behind it, and they form with the cavernous sinuses a venous circle (circular sinus) around the hypophysis.\n\nThe anterior one is usually the larger of the two, and one or other is occasionally absent.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

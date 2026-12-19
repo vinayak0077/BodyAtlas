@@ -1,0 +1,32 @@
+{
+ "id": "bv_supratrochlear_artery_l",
+ "name": "Supratrochlear artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_supratrochlear_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Supratrochlear artery",
+ "description": "SUPRATROCHLEAR ARTERY\n\nThe supratrochlear artery (or frontal artery) is one of the terminal branches of the ophthalmic artery.",
+ "wiki_text": "It branches from the ophthalmic artery near the trochlea of the superior oblique muscle in the orbit.\n\n== Pathway ==\n\nThe supratrochlear artery branches from the ophthalmic artery and passes anteriorly through the superomedial orbit.\n\nIt travels medial to the trochlear nerve.\n\nWith the supratrochlear nerve, the supratrochlear artery exits the orbit through the supratrochlear notch (variably present), medial to the supraorbital foramen and its artery and nerve.\n\nIt then ascends on the forehead. \nThe supratrochlear artery anastomoses with the ipsilateral supraorbital artery and contralateral supratrochlear artery.\n\nSince the supratrochlear artery is an ultimate branch of the internal carotid artery, this is an example of an internal carotid artery - external carotid artery anastomosis.\n\n== Function ==\n\nThe supratrochlear artery supplies blood to the skin of the medial aspect of the forehead and scalp, as well as the underlying pericranium and frontalis muscle.\n\nhttps://en.wikipedia.org/wiki/Supratrochlear_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

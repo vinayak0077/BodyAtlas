@@ -1,0 +1,53 @@
+{
+  "id": "lateral_head_of_triceps_brachii_r",
+  "name": "Lateral head of triceps brachii",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "upper limb",
+  "file": "arm_muscles_superficial.glb",
+  "node": "lateral_head_of_triceps_brachii_r",
+  "group": "Triceps brachii muscle",
+  "hierarchy": [
+    "Triceps brachii muscle",
+    "Posterior compartment of arm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Lateral head of triceps brachii",
+  "description": "TRICEPS\n\nThe triceps, also triceps brachii (Latin for \"three-headed muscle of the arm\"), is a large muscle on the back of the upper limb of many vertebrates.",
+  "wiki_text": "It consists of 3 parts: the medial, lateral, and long head.\n\nIt is the muscle principally responsible for extension of the elbow joint (straightening of the arm).\n\n== Structure ==\n\nThe long head arises from the infraglenoid tubercle of the scapula.\n\nIt extends distally anterior to the teres minor and posterior to the teres major.\n\nThe medial head arises proximally in the humerus, just inferior to the groove of the radial nerve; from the dorsal (back) surface of the humerus; from the medial intermuscular septum; and its distal part also arises from the lateral intermuscular septum.\n\nThe medial head is mostly covered by the lateral and long heads, and is only visible distally on the humerus.\n\nThe lateral head arises from the dorsal surface of the humerus, lateral and proximal to the groove of the radial nerve, from the greater tubercle down to the region of the lateral intermuscular septum.\n\nEach of the three fascicles has its own motorneuron subnucleus in the motor column in the spinal cord.\n\nThe medial head is formed predominantly by small type I fibers and motor units, the lateral head of large type IIb fibers and motor units and the long head of a mixture of fiber types and motor units.\n\nIt has been suggested that each fascicle \"may be considered an independent muscle with specific functional roles.\n\n\"The fibers converge to a single tendon to insert onto the olecranon process of the ulna (though some research indicates that there may be more than one tendon) and to the posterior wall of the capsule of the elbow joint where bursae (cushion sacks) are often found.\n\nParts of the common tendon radiates into the fascia of the forearm and can almost cover the anconeus muscle.\n\n=== Innervation ===\n\nAll three heads of the triceps brachii are classically believed to be innervated by the radial nerve.\n\nHowever, a study conducted in 2004 determined that, in 20 cadaveric specimens and 15 surgical dissections on participants, the long head was innervated by a branch of the axillary nerve in all cases.\n\n=== Variation ===\n\nA tendinous arch is frequently the origin of the long head and the tendon of latissimus dorsi.\n\nIn rare cases, the long head can originate from the lateral margin of the scapula and from the capsule of the shoulder joint.\n\n== Function ==\n\nThe triceps is an extensor muscle of the elbow joint and an antagonist of the biceps and brachialis muscles.\n\nIt can also fixate the elbow joint when the forearm and hand are used for fine movements, e.g., when writing.\n\nIt has been suggested that the long head fascicle is employed when sustained force generation is demanded, or when there is a need for a synergistic control of the shoulder and elbow or both.\n\nThe lateral head is used for movements requiring occasional high-intensity force, while the medial fascicle enables more precise, low-force movements.\n\nWith its origin on the scapula, the long head also acts on the shoulder joint and is also involved in retroversion and adduction of the arm.\n\nIt helps stabilise the shoulder joint at the top of the humerus.\n\n== Training ==\n\nThe triceps can be worked through either isolation or compound elbow extension movements and can contract statically to keep the arm straightened against resistance.\n\nIsolation movements include cable push-downs, lying triceps extensions and arm extensions behind the back.\n\nExamples of compound elbow extension include pressing movements like the push up, bench press, close grip bench press (flat, incline or decline), military press and dips.\n\nA closer grip targets the triceps more than wider grip movements.\n\nStatic contraction movements include pullovers, straight-arm pulldowns and bent-over lateral raises, which are also used to build the deltoids and latissimus dorsi.\n\nIt is important to work the triceps muscle through its full range of contraction.\n\nGiven that this is a two joint muscle (with attachments that cross both the elbow and shoulder) the most comprehensive training approach will have you train the triceps with exercises that fully straighten the elbow with the arm behind the body (to fully shorten the triceps long head).\n\nRuptures of the triceps muscle are rare, and typically only occur in anabolic steroid users.\n\n== Clinical significance ==\n\nThe triceps reflex, elicited by hitting the triceps, is often used to test the function of the nerves of the arm.\n\nThis tests spinal nerves C6 and C7, predominately C7.\n\n== History ==\n\n=== Etymology ===\n\nIt is sometimes called a three-headed muscle (Latin literally three-headed, tri - three, and ceps, from caput - head), because there are three bundles of muscles, each of different origins, joining together at the elbow.\n\nThough a similarly named muscle, the triceps surae, is found on the lower leg, the triceps brachii is commonly called the triceps.\n\nHistorically, the plural form of triceps was tricipites, a form not in general use today; instead, triceps is both singular and plural (i.e., when referring to both arms).\n\n== Animals ==\n\nIn the horse, 84%, 15%, and 3% of the total triceps muscle weight correspond to the long, lateral and medial heads, respectively.Many mammals, such as dogs, cattle, and pigs, have a fourth head, the accessory head.\n\nIt lies between the lateral and medial heads.\n\nIn humans, the anconeus is sometimes loosely called \"the fourth head of the triceps brachii\".\n\nhttps://en.wikipedia.org/wiki/Triceps",
+  "origin": [
+    "Humerus"
+  ],
+  "insertion": [
+    "Ulna"
+  ],
+  "origin_markers": [
+    "lateral_head_of_triceps_brachii__origin_r"
+  ],
+  "insertion_markers": [
+    "triceps_brachii_muscle__insertion_r"
+  ],
+  "function": "Straightens the elbow, and is mainly used for strong, forceful extension.",
+  "nerve_supply": "Radial nerve (C6-C8).",
+  "blood_supply": "Deep brachial artery (profunda brachii).",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humerus_r",
+    "long_head_of_triceps_brachii_r",
+    "medial_head_of_triceps_brachii_r",
+    "ulna_r"
+  ],
+  "what_you_feel": "The outer part of the bulk on the back of the upper arm, which tightens when you straighten the elbow against resistance.",
+  "clinical_notes": "The triceps reflex tests nerve roots C7-C8.",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

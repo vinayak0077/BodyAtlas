@@ -1,0 +1,32 @@
+{
+ "id": "dorsal_intercarpal_ligaments_r",
+ "name": "Dorsal intercarpal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "dorsal_intercarpal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal intercarpal ligaments",
+ "description": "DORSAL INTERCARPAL LIGAMENTS\n\nThe dorsal intercarpal ligament consists of a series of fibrous bands that extend transversely across the dorsal surfaces of the carpal bones, connecting them to each other.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_intercarpal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

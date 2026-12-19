@@ -1,0 +1,32 @@
+{
+ "id": "pretracheal_nodes_r",
+ "name": "Pretracheal nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "pretracheal_nodes_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Pretracheal nodes",
+ "description": "PRETRACHEAL NODES\n\nThe pretracheal lymph nodes are lymph nodes located anterior to the trachea in the neck.",
+ "wiki_text": "== Structure ==\n\nThe pretracheal lymph nodes lie anterior to the trachea.\n\nThey follow the anterior jugular veins either side of the midline.\n\nThey drain into the deep cervical lymph nodes on the right and the thoracic duct on the left.\n\nhttps://en.wikipedia.org/wiki/Pretracheal_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

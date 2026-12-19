@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_renal_artery",
+ "name": "Right renal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_renal_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right renal artery",
+ "description": "RENAL ARTERY\n\nThe renal arteries are paired arteries that supply the kidneys with blood.",
+ "wiki_text": "Each is directed across the crus of the diaphragm, so as to form nearly a right angle.\n\nThe renal arteries carry a large portion of total blood flow to the kidneys.\n\nUp to a third of total cardiac output can pass through the renal arteries to be filtered by the kidneys.\n\n== Structure ==\n\nThe renal arteries normally arise at a 90° angle off of the left interior side of the abdominal aorta, immediately below the superior mesenteric artery.\n\nThey have a radius of approximately 0.25 cm, 0.26 cm at the root.\n\nThe measured mean diameter can differ depending on the imaging method used.\n\nFor example, the diameter was found to be 5.04 ± 0.74 mm using ultrasound but 5.68 ± 1.19 mm using angiography.Due to the anatomical position of the aorta, the inferior vena cava, and the kidneys, the right renal artery is normally longer than the left renal artery.\n\nThe right passes behind the inferior vena cava, the right renal vein, the head of the pancreas, and the descending part of the duodenum.\n\nIt’s somewhat lower than the left one.\nLeft artery lies behind the left renal vein, the body of the pancreas and the splenic vein, and is crossed by the inferior mesenteric vein.\n\n=== Branches ===\n\nBefore reaching the hilus of the kidney, each artery divides into four or five branches.\n\nThe anterior branches (the upper, middle, lower and apical segmental arteries) lie between the renal vein and ureter, the vein being in front, the ureter behind.\n\nThe posterior branches, which are fewer in number and include the posterior segmental artery, are usually situated behind the ureter.\n\nEach vessel gives off some small inferior suprarenal branches to the suprarenal gland, the ureter, and the surrounding cellular tissue and muscles.\n\nOne or two accessory renal arteries are frequently found, especially on the left side since they usually arise from the aorta, and may come off above (more common) or below the main artery.\n\nInstead of entering the kidney at the hilus, they usually pierce the upper or lower part of the organ.\n\n=== Variation ===\n\nThe arterial supply of the kidneys is variable and there may be one or more renal arteries supplying each kidney.\n\nIt is located above the renal vein.\n\nSupernumerary renal arteries (two or more arteries to a single kidney) are the most common renovascular anomaly, occurrence ranging from 25% to 40% of kidneys.\n\nAberrant renal arteries may be present, and may complicate surgical procedures.\n\n== Clinical significance ==\n\n=== Stenosis ===\n\nRenal artery stenosis, or narrowing of one or both renal arteries will lead to hypertension as the affected kidneys release renin to increase blood pressure to preserve perfusion to the kidneys.\n\nRAS is typically diagnosed with duplex ultrasonography of the renal arteries.\n\nIt is treated with the use of balloon angioplasty and stents, if necessary.\n\n=== Atherosclerosis ===\n\nAtherosclerosis can also affect the renal arteries and can lead to poor perfusion of the kidneys leading to reduced kidney function and, possibly, renal failure.\n\n=== Trauma ===\n\nA renal artery is damaged in 4% of blunt traumas and 7% of penetrating traumas to the abdomen.\n\nhttps://en.wikipedia.org/wiki/Renal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

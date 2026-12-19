@@ -1,0 +1,40 @@
+{
+  "id": "stylopharyngeus_muscle_r",
+  "name": "Stylopharyngeus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "stylopharyngeus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Pharyngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Stylopharyngeus muscle",
+  "description": "The stylopharyngeus is a muscle in the head that stretches between the temporal styloid process and the pharynx.\n\n== Structure ==",
+  "wiki_text": "The stylopharyngeus is a long, slender muscle, cylindrical above, flattened below.\n\nIt arises from the medial side of the base of the temporal styloid process, passes downward along the side of the pharynx between the superior pharyngeal constrictor and the middle pharyngeal constrictor, and spreads out beneath the mucous membrane.\n\nSome of its fibers are lost in the constrictor muscles while others, joining the palatopharyngeus muscle, are inserted into the posterior border of the thyroid cartilage.\n\nThe glossopharyngeal nerve runs on the lateral side of this muscle, and crosses over it to reach the tongue.\n\n=== Nerve supply ===\n\nThe stylopharyngeus is the only muscle in the pharynx innervated by the glossopharyngeal nerve (CN IX) via branchial motor neurons with their cell bodies in the rostral part of the nucleus ambiguus.\n\n=== Development ===\n\nEmbryological origin is the third pharyngeal arch.\n\n== Function ==\n\nThe stylopharyngeus:\n\nelevates the larynx\n\nelevates the pharynx\n\ndilates the pharynx to permit the passage of a large food bolus, thereby facilitating swallowing\n\nhttps://en.wikipedia.org/wiki/Stylopharyngeus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

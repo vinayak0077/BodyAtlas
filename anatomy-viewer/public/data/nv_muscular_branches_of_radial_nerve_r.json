@@ -1,0 +1,32 @@
+{
+ "id": "nv_muscular_branches_of_radial_nerve_r",
+ "name": "Muscular branches of radial nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_muscular_branches_of_radial_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Muscular branches of radial nerve",
+ "description": "MUSCULAR BRANCHES OF (THE) RADIAL NERVE\n\nThe muscular branches of the radial nerve supply the Triceps brachii, Anconæus, Brachioradialis, and Extensor carpi radialis longus, and are grouped as medial, posterior, and lateral.",
+ "wiki_text": "== Medial ==\n\nThe medial muscular branches supply the medial head of the Triceps brachii.\n\nThat to the medial head is a long, slender filament, which lies close to the ulnar nerve as far as the lower third of the arm, and is therefore frequently spoken of as the ulnar collateral nerve.\n\n== Posterior ==\n\nThe posterior muscular branch, of large size, arises from the nerve in the groove between the Triceps brachii and the humerus.\n\nIt divides into filaments, which supply the medial and lateral heads of the Triceps brachii and the Anconæus muscles.\n\nThe branch for the latter muscle is a long, slender filament, which descends in the substance of the medial head of the Triceps brachii.\n\n== Lateral ==\n\nThe lateral muscular branches supply the Brachioradialis, Extensor carpi radialis longus, and the lateral part of the Brachialis.\n\nhttps://en.wikipedia.org/wiki/Muscular_branches_of_the_radial_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

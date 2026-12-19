@@ -1,0 +1,40 @@
+{
+  "id": "rotatores_r",
+  "name": "Rotatores",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "rotatores_r",
+  "group": null,
+  "hierarchy": [
+    "Rotatores",
+    "Transversospinal muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Rotatores",
+  "description": "The rotatores muscles (rotatores spinae muscles) lie beneath the multifidus and are present in all spinal regions but are most prominent in the thoracic region; they are eleven in number on either side.\n\nEach muscle is small and somewhat quadrilateral in form; it arises from the superior and posterior part of the transverse process, and is inserted into the lower border and lateral surface of the lamina of the vertebra above, the fibers extending as far as the root of the spinous process.",
+  "wiki_text": "The first thoracic rotatores muscle is found between the first and second thoracic vertebrae; the last, between the eleventh and twelfth.\n\nSometimes the number of these muscles is diminished by the absence of one or more from the upper or lower end.\n\nThe Rotatores muscles have a high density of proprioceptors and have been implicated in postural control.\n\nhttps://en.wikipedia.org/wiki/Rotatores_muscles",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

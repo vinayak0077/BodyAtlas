@@ -1,0 +1,46 @@
+{
+  "id": "orbital_part_of_orbicularis_oculi_r",
+  "name": "Orbital part of orbicularis oculi",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "orbital_part_of_orbicularis_oculi_r",
+  "group": null,
+  "hierarchy": [
+    "Facial muscles",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Orbital part of orbicularis oculi",
+  "description": "ORBICULARIS OCULI MUSCLE\n\nThe orbicularis oculi is a muscle in the face that closes the eyelids.",
+  "wiki_text": "It arises from the nasal part of the frontal bone, from the frontal process of the maxilla in front of the lacrimal groove, and from the anterior surface and borders of a short fibrous band, the medial palpebral ligament.\n\nFrom this origin, the fibers are directed laterally, forming a broad and thin layer, which occupies the eyelids or palpebræ, surrounds the circumference of the orbit, and spreads over the temple, and downward on the cheek.\n\n== Structure ==\n\nThere are at least 3 clearly defined sections of the orbicularis muscle.\n\nHowever, it is not clear whether the lacrimal section is a separate section, or whether it is just an extension of the preseptal and pretarsal sections.\n\n=== Orbital orbicularis ===\n\nThe orbital portion is thicker and of a reddish color; its fibers form a complete ellipse without interruption at the lateral palpebral commissure; the upper fibers of this portion blend with the frontalis and corrugator.\n\n=== Palpebral orbicularis ===\n\nThe palpebral portion of the muscle is thin and pale; it arises from the bifurcation of the medial palpebral ligament, forms a series of concentric curves, and is inserted into the lateral palpebral raphe at the outer canthus (corner) of the eye.\n\nThe palpebral portion contains the preseptal and pretarsal muscles. The pretarsal orbicularis is thought to be responsible for the spontaneous blink.\n\n=== Lacrimal orbicularis ===\n\nThe lacrimal part is a small, thin muscle, about 6 mm in breadth and 12 mm in length, situated behind the medial palpebral ligament and lacrimal sac.\n\nIt arises from the posterior crest and adjacent part of the orbital surface of the lacrimal bone, and passing behind the lacrimal sac, divides into two slips, upper and lower, which are inserted into the superior and inferior tarsi medial to the puncta lacrimalia; occasionally it is very indistinct.\n\nThe lacrimal orbicularis facilitates the tear pump into the lacrimal sac.\n\n== Function ==\n\nThe muscle acts to close the eye, and is the only muscle capable of doing so.\n\nLoss of function for any reason results in an inability to close the eye, necessitating eye drops at the minimum to surgical closure of the eye in extreme cases.\n\nThe palpebral portion acts involuntarily, closing the lids gently, as in sleep or in blinking; the orbital portion is subject to conscious control.\n\nWhen the entire muscle is brought into action, the skin of the forehead, temple, and cheek is drawn toward the medial angle of the orbit, and the eyelids are firmly closed, as in photophobia.\n\nThe skin thus drawn upon is thrown into folds, especially radiating from the lateral angle of the eyelids; these folds become permanent in senescence, and form the so-called \"crow's feet\".\n\nThe Levator palpebræ superioris is the direct antagonist of this muscle; it raises the upper eyelid and exposes the front of the bulb of the eye.\n\nIn addition, the orbital and palpebral portions can work independent of each other, as in the furrowing of the brows by contraction of the orbital to reduce glare while keeping the eyes open by virtue of the relaxation of the palpebral.\n\nEach time the eyelids are closed through the action of the orbicularis, the medial palpebral ligament is tightened, the wall of the lacrimal sac is thus drawn lateralward and forward, so that a vacuum is made in it and the tears are sucked along the lacrimal canals into it.\n\nThe lacrimal part of the orbicularis oculi draws the eyelids and the ends of the lacrimal canals medialward and compresses them against the surface of the globe of the eye, thus placing them in the most favorable situation for receiving the tears; it also compresses the lacrimal sac.\n\nThis part comprises two pieces: Horner's muscle and the muscle of Riolan, the latter helps hold the eyelids together to keep the lacrimal passage waterproof.\n\nAssociated pathology, such as a lesion of the facial nerve seen in Bell's palsy results in the inability to blink or close the ipsilateral eyelid.\n\nSubsequent lack of irrigation increases the risk of corneal inflammation and ulcers.A number of auxiliary muscles assist in cooperating with the eyelid muscles.\n\nFor example, the corrugator supercilii pulls the eyebrows to the bridge of the nose, making a roof over the middle of the forehead and forehead wrinkles, used mainly to protect the eyes from excess sunlight.\n\nThe procerus (pyramidalis) muscles, in the bridge of the nose, arise from the lower nasal bone to the lower forehead, on each side of the midline.\n\nThe procerus muscles pull the skin into horizontal wrinkles.\n\nThe frontalis muscle, which runs from the upper forehead, halfway between the coronal suture (which traverses the top of the skull) and the top edge of the orbit, attaches to the eyebrow skin.\n\nSince it pulls the eyebrows upward, it is the antagonist of the orbicularis oculi.\n\nIt is used in looking up, and increasing vision if there is insufficient light or when objects are far away.\n\n== Clinical significance ==\n\nIt is involved in the corneal reflex, part of the assessment of the function of the facial nerve.\n\nThis can be used to examine the facial nerve even in unconscious patients.\n\nhttps://en.wikipedia.org/wiki/Orbicularis_oculi_muscle",
+  "origin": [
+    "Maxilla"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "orbital_part_of_orbicularis_oculi__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "maxilla_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

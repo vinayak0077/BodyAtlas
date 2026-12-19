@@ -1,0 +1,32 @@
+{
+ "id": "anterior_longitudinal_ligament",
+ "name": "Anterior longitudinal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "anterior_longitudinal_ligament",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior longitudinal ligament",
+ "description": "ANTERIOR LONGITUDINAL LIGAMENT\n\nThe anterior longitudinal ligament is a ligament that runs down the anterior surface of the spine.",
+ "wiki_text": "It traverses all of the vertebral bodies and intervertebral discs on their ventral side.\n\nIt may be partially to treat certain abnormal curvatures in the vertebral column, such as kyphosis.\n\n== Structure ==\n\nThe anterior longitudinal ligament runs down the vertebral bodies and intervertebral discs of all of the vertebrae on their ventral side.\n\nThe ligament is thick and slightly more narrow over the vertebral bodies and thinner but slightly wider over the intervertebral discs.\n\nThis effect is much less pronounced than that seen in the posterior longitudinal ligament.\n\nIt tends to be narrower and thicker around thoracic vertebrae, but wider and thinner around cervical vertebrae and lumbar vertebrae.\n\nThe anterior longitudinal ligament has three layers: superficial, intermediate and deep.\n\nThe superficial layer traverses 3 – 4 vertebrae, the intermediate layer covers 2 – 3 and the deep layer is only between individual vertebrae.\n\n== Clinical significance ==\n\nThe anterior longitudinal ligament may become calcified, causing back pain.\n\n=== Surgical release ===\n\nThe anterior longitudinal ligament may be \"released\", or partially cut, between two adjacent vertebrae.\n\nThis may be done to treat abnormal curvature in the vertebral column, such as kyphosis.\n\nOsteoporosis, some infections, and past back surgery may prevent this surgery.\n\nhttps://en.wikipedia.org/wiki/Anterior_longitudinal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

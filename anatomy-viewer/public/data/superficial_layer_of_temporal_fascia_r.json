@@ -1,0 +1,38 @@
+{
+  "id": "superficial_layer_of_temporal_fascia_r",
+  "name": "Superficial layer of temporal fascia",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "superficial_layer_of_temporal_fascia_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of head",
+    "Fasciae"
+  ],
+  "text_from": "Superficial layer of temporal fascia",
+  "description": "TEMPORAL FASCIA\n\nThe temporal fascia covers the temporalis muscle.",
+  "wiki_text": "It is a strong, fibrous investment, covered, laterally, by the auricularis anterior and superior, by the galea aponeurotica, and by part of the orbicularis oculi.\n\nThe superficial temporal vessels and the auriculotemporal nerve cross it from below upward.\n\nSuperiorly, it is a single layer, attached to the entire extent of the superior temporal line; but inferiorly, where it is fixed to the zygomatic arch, it consists of two layers, one of which is inserted into the lateral, and the other into the medial border of the arch.\n\nA small quantity of fat, the orbital branch of the superficial temporal artery, and a filament from the zygomatic branch of the maxillary nerve, are contained between these two layers.\n\nIt affords attachment by its deep surface to the superficial fibers of the temporalis.\n\nThe parotid fascia proceeds to the temporal fascia.\n\nhttps://en.wikipedia.org/wiki/Temporal_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

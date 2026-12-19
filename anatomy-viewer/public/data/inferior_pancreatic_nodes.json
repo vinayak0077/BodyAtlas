@@ -1,0 +1,32 @@
+{
+ "id": "inferior_pancreatic_nodes",
+ "name": "Inferior pancreatic nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "inferior_pancreatic_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior pancreatic nodes",
+ "description": "INFERIOR PANCREATIC NODES\n\nOn the inferior border of pancreas.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,60 @@
+{
+  "id": "temporalis_muscle_r",
+  "name": "Temporalis muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "temporalis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Masticatory muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Temporalis muscle",
+  "description": "TEMPORAL/TEMPORALIS MUSCLE\n\nIn anatomy, the temporal muscle, also known as the temporalis, is one of the muscles of mastication.",
+  "wiki_text": "It is a broad, fan-shaped convergent muscle on each side of the head that fills the temporal fossa, superior to the zygomatic arch so it covers much of the temporal bone.Temporal refers to the head's temples.\n\n== Structure ==\n\nIn humans, it arises from the temporal fossa and the deep part of temporal fascia.\n\nIt passes medial to the zygomatic arch and forms a tendon which inserts onto the coronoid process of the mandible, with its insertion extending into the retromolar fossa posterior to the most distal mandibular molar.\n\nIn other mammals, the muscle usually spans the dorsal part of the skull all the way up to the medial line.\n\nThere, it may be attached to a sagittal crest, as can be seen in early hominins such as Paranthropus aethiopicus.\n\nThe temporal muscle is covered by the temporal fascia, also known as the temporal aponeurosis.\n\nThis fascia is commonly used in tympanoplasty, or surgical reconstruction of the eardrum.\n\nThe muscle is accessible on the temples, and can be seen and felt contracting while the jaw is clenching and unclenching.\n\n=== Development ===\n\nThe temporalis is derived from the first pharyngeal arch in development.\n\n=== Innervation ===\n\nAs with the other muscles of mastication, control of the temporal muscle comes from the third (mandibular) branch of the trigeminal nerve.\n\nSpecifically, the muscle is innervated by the deep temporal nerves.\n\n=== Blood supply ===\n\nThe muscle receives its blood supply from the deep temporal arteries which anastomose with the middle temporal artery.\n\n== Function ==\n\nThe temporal muscle is the most powerful muscle of the temporomandibular joint.\n\nThe temporal muscle can be divided into two functional parts; anterior and posterior.\n\nThe anterior portion runs vertically and its contraction results in elevation of the mandible (closing the mouth).\n\nThe posterior portion has fibers which run horizontally and contraction of this portion results in retrusion of the mandible.\n\nThe middle portion which fibers run in an oblique direction towards inferior and anterior are used for both elevation and retraction of the mandible and in a unilateral contraction provoque lateral movement of the mandible.\n\nWhen lower dentures are fitted, they should not extend into the retromolar fossa to prevent trauma of the mucosa due to the contraction of the temporalis muscle.\n\n== Pathology ==\n\nThe temporalis is likely to be involved in jaw pain and headaches.\n\nBruxism, the habitual grinding of teeth typically while sleeping, and clenching of the jaw while stressed can lead to overwork of the temporalis and results in pain.\n\nA myotendinous rupture of the temporalis can occur during a seizure due to extreme clenching of the jaw.\n\nDuring a seizure the contralateral temporalis muscle can enter spastic paralysis, this clenching in extreme cases can lead to a rupture specifically on the myotendinous insertion at the coronoid process of the mandible.\n\nhttps://en.wikipedia.org/wiki/Temporal_muscle",
+  "origin": [
+    "Frontal bone",
+    "Parietal bone",
+    "Sphenoid bone",
+    "Temporal bone"
+  ],
+  "insertion": [
+    "Mandible"
+  ],
+  "origin_markers": [
+    "temporalis_muscle__origin2_r",
+    "temporalis_muscle__origin1_r",
+    "temporalis_muscle__origin3_r",
+    "temporalis_muscle__origin4_r"
+  ],
+  "insertion_markers": [
+    "temporalis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "frontal_bone_u",
+    "mandible_u",
+    "parietal_bone_r",
+    "sphenoid_bone_u",
+    "temporal_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

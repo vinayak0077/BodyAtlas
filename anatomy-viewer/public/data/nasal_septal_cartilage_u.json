@@ -1,0 +1,38 @@
+{
+  "id": "nasal_septal_cartilage_u",
+  "name": "Nasal septal cartilage",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "nasal_septal_cartilage_u",
+  "group": null,
+  "hierarchy": [
+    "Nasal cartilages",
+    "Skeletal system"
+  ],
+  "text_from": "Nasal septal cartilage",
+  "description": "The nasal cartilages are structures within the nose that provide form and support to the nasal cavity.\n\nThe nasal cartilages are made up of a flexible material called hyaline cartilage (packed collagen) in the distal portion of the nose.",
+  "wiki_text": "There are five individual cartilages that make up the nasal cavity: septal nasal cartilage, lateral nasal cartilage, major alar cartilage (greater alar cartilage, or cartilage of the aperture), minor alar cartilage (lesser alar cartilage, sesamoid, or accessory cartilage), and vomeronasal cartilage (Jacobson's cartilage).\n\nThe nasal cartilages associate with other cartilage structures of the nose or with bones of the facial skeleton.\n\nThese associations create vent-like structures within the nose so that air can flow from the nasal cavity to the lungs or vice versa.\n\nTherefore, the nasal cartilages are structures that aid the body in respiratory functions to intake oxygen or expire carbon dioxide.\n\nAbnormalities or defects in the nasal cartilages affect airflow through the nasal cavity, resulting in respiratory issues.\n\nSurgical techniques have been produced to adjust the position or repair the nasal cartilages so that maximal airflow is once again accomplished.\n\n=== Septal Nasal Cartilage ===\n\nThe septal nasal cartilage is a flat, quadrilateral piece of hyaline cartilage that separates both nasal cavities from one another.\n\nThe septal nasal cartilage fits in a place between the perpendicular plate of the ethmoid and vomer bones while also being covered by an internal mucous membrane.\n\nThe superior portion of the septal nasal cartilage attaches to the nasal bones, while the inferior portion attaches to the alar cartilages via fibrous tissues.\n\nThe septal nasal cartilage separates both right and left nasal cavities, which allows air to pass through them.\n\nProviding two cavities generates turbulence within the tight spaces, allowing air to flow quicker bidirectionally.\n\nThe septal nasal cartilage is also the main structure that provides the orientation of the nose, being the midline structure of the organ.\n\nWith an offset septal nasal cartilage, the nose will appear crooked to the viewer.\n\nA crooked nose can block airflow coming from the nares to the lungs or vice versa.\n\nThis can lead to respiratory issues due to low oxygen but high carbon dioxide counts within the body.\n\nA surgical procedure to correct this issue is called septoplasty.\n\n=== Septoplasty ===\n\nSeptoplasty is a surgical procedure that straightens the septal nasal cartilage within the center of the nose.\n\nWith a crooked septum, it is more difficult for an individual to breathe and the risk for getting a sinus infection increases.\n\nAlso called a deviated septum, a crooked nose will block one or both sides of the nose, affecting the quality of life.\n\nHowever, a deviated septum is very common and does not always create respiratory issues.\n\nRespiratory issues usually occur in more severe cases, requiring surgery to repair.\n\nSurgery is also permitted to individuals that seek cosmetic changes due to moderate cases of a deviated septum.\n\nSurgery may require a surgeon to cut and remove parts of the septal nasal cartilages, replacing them later in a reconstructed format.\n\nThis will allow the individual to receive more airflow through the nostrils when the surgery fully heals after 3 to 6 months.\n\nHowever, there are some risks correlated with this surgical procedure.\n\nThese risks include a change in the shape of the nose, excessive bleeding, vacant space in the septum, trouble smelling, blood clots that need to be removed, and numbness by the facial region.\n\nSmoking can also cause further damage during the healing process of septoplastic surgery.\n\nhttps://en.wikipedia.org/wiki/Nasal_cartilages",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

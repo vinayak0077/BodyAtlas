@@ -1,0 +1,32 @@
+{
+ "id": "supratrochlear_nodes_l",
+ "name": "Supratrochlear nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "supratrochlear_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Supratrochlear nodes",
+ "description": "SUPRATROCHLEAR NODES\n\nOne or two supratrochlear lymph nodes are placed above the medial epicondyle of the humerus, medial to the basilic vein.",
+ "wiki_text": "Their afferents drain the middle, ring, and little fingers, the medial portion of the hand, and the superficial area over the ulnar side of the forearm; these vessels are, however, in free communication with the other lymphatic vessels of the forearm.\n\nTheir efferents accompany the basilic vein and join the deeper vessels.\n\nThey are distinguished in Terminologia anatomica from the \"epitrochlear\" (or \"cubital\") lymph nodes, but the region is similar.\n\n==Clinical significance==\n\nThe supratrochlear lymph nodes swell up when an infection is detected in the hand or forearm areas.\n\nThey may be palpable.\n\nhttps://en.wikipedia.org/wiki/Supratrochlear_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

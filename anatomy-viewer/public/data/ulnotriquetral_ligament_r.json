@@ -1,0 +1,32 @@
+{
+ "id": "ulnotriquetral_ligament_r",
+ "name": "Ulnotriquetral ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "ulnotriquetral_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Ulnotriquetral ligament",
+ "description": "ULNOTRIQUETRAL LIGAMENT\n\nTogether with the ulnocapitate ligament, the ulnolunate ligament and the ulnopisiform ligament, they form the palmar ulnocarpal ligament.",
+ "wiki_text": "The palmar ulnocarpal ligament is one of the major ligaments of the wrist joint, as the:\n\n-dorsal radiocarpal ligament\n-palmar radiocarpal ligament\n-dorsal ulnocarpal ligament\n-palmar ulnocarpal ligament\n\nand the\n-ulnar collateral ligament of wrist joint\n-radial collateral ligament of wrist joint",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

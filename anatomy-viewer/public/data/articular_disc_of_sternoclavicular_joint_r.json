@@ -1,0 +1,32 @@
+{
+ "id": "articular_disc_of_sternoclavicular_joint_r",
+ "name": "Articular disc of sternoclavicular joint",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "articular_disc_of_sternoclavicular_joint_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Articular disc of sternoclavicular joint",
+ "description": "ARTICULAR DISC OF STERNOCLAVICULAR JOINT\n\nThe articular disc of the sternoclavicular joint is flat and nearly circular, interposed between the articulating surfaces of the sternum and clavicle.",
+ "wiki_text": "It is attached, above, to the upper and posterior border of the articular surface of the clavicle; below, to the cartilage of the first rib, near its junction with the sternum; and by its circumference to the interclavicular and anterior and posterior sternoclavicular ligaments.\n\nIt is thicker at the circumference, especially its upper and back part, than at its center.\n\nIt divides the joint into two cavities, each of which is furnished with a synovial membrane.\n\nhttps://en.wikipedia.org/wiki/Articular_disc_of_sternoclavicular_joint",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "posterior_axillary_nodes_l",
+ "name": "Posterior axillary nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "posterior_axillary_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior axillary nodes",
+ "description": "POSTERIOR AXILLARY NODES\n\nA posterior or subscapular group of six or seven glands is placed along the lower margin of the posterior wall of the axilla in the course of the subscapular artery.",
+ "wiki_text": "The afferents of this group drain the skin and muscles of the lower part of the back of the neck and of the posterior thoracic wall; their efferents pass to the central group of axillary glands.\n\nhttps://en.wikipedia.org/wiki/Subscapular_axillary_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

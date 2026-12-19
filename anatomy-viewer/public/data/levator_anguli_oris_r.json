@@ -1,0 +1,46 @@
+{
+  "id": "levator_anguli_oris_r",
+  "name": "Levator anguli oris",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "levator_anguli_oris_r",
+  "group": null,
+  "hierarchy": [
+    "Facial muscles",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Levator anguli oris",
+  "description": "The levator anguli oris (caninus) is a facial muscle of the mouth arising from the canine fossa, immediately below the infraorbital foramen. It elevates angle of mouth medially. Its fibers are inserted into the angle of the mouth, intermingling with those of the zygomaticus, triangularis, and orbicularis oris. Specifically, the levator anguli oris is innervated by the buccal branches of the facial nerve.\n\n== Additional images ==",
+  "wiki_text": "== References ==\n\nThis article incorporates text in the public domain from page 383 of the 20th edition of Gray's Anatomy (1918)\n\n== External links ==\n\nPTCentral\n\nhttps://en.wikipedia.org/wiki/Levator_anguli_oris",
+  "origin": [
+    "Maxilla"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "levator_anguli_oris__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "maxilla_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

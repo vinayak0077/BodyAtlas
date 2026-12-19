@@ -1,0 +1,32 @@
+{
+ "id": "bv_perforating_veins_r",
+ "name": "Perforating veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_perforating_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Perforating veins",
+ "description": "PERFORATING VEINS\n\nReach the deep femoral vein",
+ "wiki_text": "Perforator veins are so called because they perforate the deep fascia of muscles, to connect the superficial veins to the deep veins where they drain.\n\nPerforator veins play an essential role in maintaining normal blood draining.\n\nThey have valves which prevent blood flowing back (regurgitation) from deep to superficial veins in muscular systole or contraction.\n\nThey exist along the length of the lower limb, in greater number in the leg (anatomical ref to below knee) than in the thigh.\n\nhttps://en.wikipedia.org/wiki/Perforator_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

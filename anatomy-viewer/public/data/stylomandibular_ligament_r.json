@@ -1,0 +1,32 @@
+{
+ "id": "stylomandibular_ligament_r",
+ "name": "Stylomandibular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "stylomandibular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Stylomandibular ligament",
+ "description": "STYLOMANDIBULAR LIGAMENT\n\nThe stylomandibular ligament is the thickened posterior portion of the investing cervical fascia around the neck.",
+ "wiki_text": "It extends from near the apex of the styloid process of the temporal bone to the angle and posterior border of the angle of the mandible, between the masseter muscle and medial pterygoid muscle.\n\nThe stylomandibular ligament limits mandibular movements, such as preventing excessive opening.\n\n== Structure ==\n\nThe stylomandibular ligament extends from near the apex of the styloid process of the temporal bone to the angle and posterior border of the angle of the mandible, between the masseter muscle and medial pterygoid muscle.\n\nFrom its deep surface, some fibers of the styloglossus muscle originate.\n\nAlthough classed among the ligaments of the temporomandibular joint, it can only be considered as accessory to it.\n\n== Function ==\n\nThe stylomandibular ligament, along with the sphenomandibular ligament, limits mandibular movements, such as preventing excessive opening.\n\n== Clinical significance ==\n\nThe stylomandibular ligament is important for maintaining stability of the mandible after maxillofacial surgery.\n\nhttps://en.wikipedia.org/wiki/Stylomandibular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

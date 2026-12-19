@@ -1,0 +1,32 @@
+{
+ "id": "bv_middle_genicular_artery_r",
+ "name": "Middle genicular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_middle_genicular_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Middle genicular artery",
+ "description": "MIDDLE GENICULAR ARTERY\n\nThe middle genicular artery (azygos articular artery) is a small branch of the popliteal artery.",
+ "wiki_text": "It supplies parts of the knee joint.\n\n== Structure ==\n\nThe middle genicular artery (MGA) arises from the anterolateral surface of the popliteal artery.\n\nThis point of origin is distal to the superior genicular arteries, and between, equidistantly, the medial condyle of femur and the lateral condyle of femur.\n\nAs a normal variation, the MGA may emerge from the popliteal artery at a common point of origin shared with the superior lateral genicular artery, or both vessels may arise at separate, distinct points.\n\nThe angle at which the middle genicular artery leaves the popliteal artery varies with flexion and extension of the knee.\n\nIt may form a near 90° angle when the knee is flexed, but an angle of only between 15° and 30° when the knee is extended.The diameter of the MGA is between 2 and 4 millimetres, and its length between 3 and 5 centimetres.\n\nIt has two venae comitantes along its length.\n\nIt pierces the oblique popliteal ligament and the joint capsule of the knee.\n\n== Function ==\n\nThe middle genicular artery supplies the anterior cruciate ligament and the posterior cruciate ligament.\n\nIt also supplies the synovial membrane at the bottom of the knee.\n\n== Clinical significance ==\n\nThe middle genicular artery may be damaged during knee arthroscopy, particularly using a posterior approach through the popliteal fossa.\n\nIt may also be damaged in traumatic injuries to the knee, often caused by sports.\n\nhttps://en.wikipedia.org/wiki/Middle_genicular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

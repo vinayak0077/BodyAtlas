@@ -1,0 +1,32 @@
+{
+ "id": "bv_superficial_epigastric_artery_r",
+ "name": "Superficial epigastric artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superficial_epigastric_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superficial epigastric artery",
+ "description": "SUPERFICIAL EPIGASTRIC ARTERY\n\nThe superficial epigastric artery (not to be confused with the superior epigastric artery) arises from the front of the femoral artery about 1 cm below the inguinal ligament, and, passing through the femoral sheath and the fascia cribrosa, turns upward in front of the inguinal ligament, and ascends between the two layers of the superficial fascia of the abdominal wall nearly as far as the umbilicus.\nIt distributes branches to the superficial subinguinal lymph glands, the superficial fascia, and the integument; it anastomoses with branches of the inferior epigastric, and with its fellow of the opposite side.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Superficial_epigastric_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

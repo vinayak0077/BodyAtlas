@@ -1,0 +1,32 @@
+{
+ "id": "bv_thoracic_aorta",
+ "name": "Thoracic aorta",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_thoracic_aorta",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Thoracic aorta",
+ "description": "THORACIC AORTA\n\nThe (descending) thoracic aorta is a part of the aorta located in the thorax.",
+ "wiki_text": "It is the third and last part of the thoracic aorta and is a continuation of the aortic arch.\n\nIt is located within the posterior mediastinal cavity, but frequently bulges into the left pleural cavity.\n\nThe descending thoracic aorta begins at the lower border of the fourth thoracic vertebra and ends in front of the lower border of the twelfth thoracic vertebra, at the aortic hiatus in the diaphragm where it becomes the abdominal aorta.\n\nAt its commencement, it is situated on the left of the vertebral column; it approaches the median line as it descends; and, at its termination, lies directly in front of the column.\n\nThe descending thoracic aorta has a curved shape that faces forward, and has small branches.\n\nIt has a radius of approximately 1.16 cm.\n\n== Structure ==\n\nThe descending thoracic aorta is part of the aorta, which has different parts named according to their structure or location.\n\nThe descending thoracic aorta is a continuation of the descending aorta and becomes the abdominal aorta when it passes through the diaphragm.\n\nThe initial part of the aorta, the ascending aorta, rises out of the left ventricle, from which it is separated by the aortic valve.\n\nThe two coronary arteries of the heart arise from the aortic root, just above the cusps of the aortic valve.\n\nThe aorta then arches back over the right pulmonary artery.\n\nThree vessels come out of the aortic arch: the brachiocephalic artery, the left common carotid artery, and the left subclavian artery.\n\nThese vessels supply blood to the head, neck, thorax and upper limbs.\nBehind the descending thoracic aorta is the vertebral column and the hemiazygos vein.\n\nTo the right is the azygos veins and thoracic duct, and to the left is the left pleura and lung.\n\nIn front of the descending thoracic aorta lies the root of the left lung, the pericardium, the esophagus, and the diaphragm.\n\nThe esophagus, which is covered by a nerve plexus lies to the right of the descending thoracic aorta.\n\nLower, the esophagus passes in front of the aorta, and ultimately is situated on the left.\n\n== Function ==\n\nThe aorta is an artery that conveys oxygenated blood from the heart to other parts of the body.\n\nIt is one of the largest arteries in the body.\n\nThe aorta gives off several paired branches as it descends.\n\nIn descending order, these include the\n\n-Bronchial arteries\n-Mediastinal arteries\n-Esophageal arteries\n-Pericardial arteries\n-Superior phrenic arteries\n\nNote: The posterior intercostal arteries are branches that originate throughout the length of the posterior aspect of the descending thoracic aorta.\n\nhttps://en.wikipedia.org/wiki/Descending_thoracic_aorta",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

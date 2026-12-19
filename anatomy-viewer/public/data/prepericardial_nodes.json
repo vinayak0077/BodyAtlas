@@ -1,0 +1,32 @@
+{
+ "id": "prepericardial_nodes",
+ "name": "Prepericardial nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "prepericardial_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Prepericardial nodes",
+ "description": "PREPERICARDIAL NODES\n\nLocated between the sternum and the pericardium, the prepericardial nodes drain the sternum and the anterior part of the pericardium.",
+ "wiki_text": "Evacuation: Parasternal nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

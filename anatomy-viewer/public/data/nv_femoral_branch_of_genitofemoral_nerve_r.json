@@ -1,0 +1,32 @@
+{
+ "id": "nv_femoral_branch_of_genitofemoral_nerve_r",
+ "name": "Femoral branch of genitofemoral nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_femoral_branch_of_genitofemoral_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Femoral branch of genitofemoral nerve",
+ "description": "FEMORAL BRANCH OF GENITOFEMORAL NERVE\n\nThe femoral branch passes underneath the inguinal ligament, travelling through the lateral muscular compartment of the femoral canal where it innervates skin of the upper leg.",
+ "wiki_text": "Passing through the cribriform fascia of the saphenous opening of the fascia lata of the thigh, it then supplies the skin of the upper, anterior and medial side of thigh.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

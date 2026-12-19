@@ -1,0 +1,40 @@
+{
+  "id": "lateral_patellar_retinaculum_r",
+  "name": "Lateral patellar retinaculum",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "lateral_patellar_retinaculum_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior compartment of thigh",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Lateral patellar retinaculum",
+  "description": "The lateral retinaculum is the fibrous tissue on the lateral (outer) side of the kneecap (patella).\n\nThe kneecap has both a medial (on the inner aspect) and a lateral (on the outer side) retinaculum, and these help to support the kneecap in its position in relation to the femur bone underneath it.",
+  "wiki_text": "https://en.wikipedia.org/wiki/Lateral_retinaculum",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

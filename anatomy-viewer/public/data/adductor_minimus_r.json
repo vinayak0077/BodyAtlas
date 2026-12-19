@@ -1,0 +1,51 @@
+{
+  "id": "adductor_minimus_r",
+  "name": "(Adductor minimus)",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "adductor_minimus_r",
+  "group": null,
+  "hierarchy": [
+    "Adductor magnus",
+    "Medial compartment of thigh",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "(Adductor minimus)",
+  "description": "Small and flat skeletal muscle in the thigh which constitutes the upper, lateral part of the adductor magnus muscle.\n\nIt adducts and laterally rotates the femur.",
+  "wiki_text": "The adductor minimus originates on the pelvis at the inferior ramus of the pubis as the anterior-most part of the adductor magnus.\n\nIt is inserted on the back of the femur at the medial lip of the linea aspera and thus crosses the proximal part of the true adductor magnus.\n\n=== Innervation ===\n\n-obturator nerve\n\n-tibial nerve (L3-5),\n\n-a branch of the sciatic nerve\n\nhttps://en.wikipedia.org/wiki/Adductor_minimus_muscle",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Femur"
+  ],
+  "origin_markers": [
+    "adductor_magnus__origin_r"
+  ],
+  "insertion_markers": [
+    "adductor_magnus__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r",
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

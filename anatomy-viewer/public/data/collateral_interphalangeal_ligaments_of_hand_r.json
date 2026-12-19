@@ -1,0 +1,32 @@
+{
+ "id": "collateral_interphalangeal_ligaments_of_hand_r",
+ "name": "Collateral interphalangeal ligaments of hand",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "collateral_interphalangeal_ligaments_of_hand_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Collateral interphalangeal ligaments of hand",
+ "description": "COLLATERAL INTERPHALANGEAL LIGAMENTS OF HAND\n\nOn each side of the interphalangeal joints of the fingers are diagonally placed fibrous bands.",
+ "wiki_text": "The proximal ends of the bands are near the dorsal phalanges of the hand and the distal ends of the bands are near the palmar margins of the digits.\n\nhttps://en.wikipedia.org/wiki/Collateral_ligament_of_interphalangeal_joints_of_hand",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

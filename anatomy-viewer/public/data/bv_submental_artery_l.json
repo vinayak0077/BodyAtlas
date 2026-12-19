@@ -1,0 +1,32 @@
+{
+ "id": "bv_submental_artery_l",
+ "name": "Submental artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_submental_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Submental artery",
+ "description": "SUBMENTAL ARTERY\n\nThe submental artery is a branch of the facial artery that runs on the underside of the chin.",
+ "wiki_text": "== Course ==\n\nThe submental artery is the largest of the cervical branches of the facial artery, given off just as that vessel leaves the submandibular gland: it runs forward upon the mylohyoid, just below the body of the mandible, and beneath the digastric muscle.\nIt supplies the surrounding muscles, and anastomoses with the sublingual artery and with the mylohyoid branch of the inferior alveolar artery; at the symphysis menti it turns upward over the border of the mandible.\nThe submental vessels also supply a territory of skin in the submental area.\n\nSurgeons can use the skin and vessels in reconstruction of the face or the oral cavity.\n\n== Branching ==\n\nWhen the submental artery turns upward over the border of the mandible it divides into a superficial and a deep branch.\n\nThe superficial branch passes between the integument and depressor labii inferioris, and anastomoses with the inferior labial artery.\nThe deep branch runs between the muscle and the bone, supplies the lip, and anastomoses with the inferior labial artery and the mental branch of the inferior alveolar artery.\n\nhttps://en.wikipedia.org/wiki/Submental_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

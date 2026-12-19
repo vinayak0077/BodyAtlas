@@ -1,0 +1,39 @@
+{
+  "id": "platysma_r",
+  "name": "Platysma",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "platysma_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Platysma",
+  "description": "PLATYSMA (MUSCLE)\n\nThe platysma muscle is a superficial muscle of the human neck that overlaps the sternocleidomastoid.",
+  "wiki_text": "It covers the anterior surface of the neck superficially.\n\nWhen it contracts, it produces a slight wrinkling of the neck, and a \"bowstring\" effect on either side of the neck.\n\n== Structure ==\n\nThe platysma muscle is a broad sheet of muscle arising from the fascia covering the upper parts of the pectoralis major muscle and deltoid muscle.\n\nIts fibers cross the clavicle, and proceed obliquely upward and medially along the side of the neck.\n\nThis leaves the inferior part of the neck in the midline deficient of significant muscle cover.Fibres at the front of the muscle from the left and right sides intermingle together below and behind the mandibular symphysis, the junction where the two lateral halves of the mandible are fused at an early period of life (although not a true symphysis).\n\nFibres at the back of the muscle cross the mandible, some being inserted into the bone below the oblique line, others into the skin and subcutaneous tissue of the lower part of the face.\n\nMany of these fibers blend with the muscles about the angle and lower part of the mouth.Sometimes fibers can be traced to the zygomaticus major muscle, or to the margin of the orbicularis oris muscle.\n\nBeneath the platysma, the external jugular vein descends from the angle of the mandible to the clavicle.\n\n=== Nerve supply ===\n\nThe platysma muscle is supplied by the cervical branch of the facial nerve.\n\n=== Blood supply ===\n\nThe platysma muscle is supplied by branches of the submental artery and suprascapular artery.\n\n=== Relations ===\n\nThe platysma muscle lies just deep to the subcutaneous fascia and fat.\n\nIt covers many structures found deeper in the neck, such as the external carotid artery, the external jugular vein, the parotid gland, the lesser occipital nerve, the great auricular nerve, and the marginal mandibular branch of the facial nerve.\n\n=== Variation ===\n\nVariations occur in the extension over the face and over the clavicle and shoulder.\n\nThe platysma muscle may be absent or interdigitate with the muscle of the opposite side in front of the neck; attachment to clavicle, mastoid process or occipital bone occurs.\n\nA more or less independent fasciculus, the occipitalis minor muscle, may extend from the fascia over the trapezius muscle to fascia over the insertion of the sternocleidomastoid muscle.\n\n== Function ==\n\n=== Wrinkling ===\n\nWhen the entire platysma muscle is in action, it produces a slight wrinkling of the surface of the skin of the neck in an oblique direction (at an angle to the midline).\n\nIt creates a distinctive \"bowstring\" effect on either side of the neck, where fibres move away from the midline.\n\n=== Jaw and lip movement ===\n\nThe anterior portion of the platysma muscle, the thickest part of the muscle, depresses the lower jaw.\n\nIt also draws down the lower lip and angle of the mouth in a frown.\n\nHowever, the platysma muscle plays only a minor role in depressing the lower lip, which is primarily performed by the depressor anguli oris muscle and the depressor labii inferioris muscle.\n\n== Clinical significance ==\n\nIn a similar fashion to other muscles, the platysma muscle is vulnerable to tears, strains and muscle atrophy, among many other possible conditions.\n\nTurkey neck / Platysma synkinesis\n\nWrinkly skin of neck caused by decrease in muscle tone leading to thining and shortening of muscle,it is the secondary complication of facialy nerve plasy and can be associated with normal aging process\n\n=== Injury ===\n\nThe platysma muscle is vulnerable to neck injuries that may penetrate it, as it is both superficial and thin.\n\nPenetrating trauma in the neck injuries can be defined as any that completely penetrate the platysma muscle, making it an important landmark.\n\nCTA (computed tomography angiography) may be used to visualise arteries and veins, such as for complex injuries from gunshot wounds or stab wounds, and is useful to image any damage to the muscle.\n\nThis minimises the number of exploratory surgeries that need to be performed, thus improving the handling of the condition.\n\n=== Neck surgery ===\n\nWhen neck surgery is performed, the platysma muscle usually needs to be cut through to access deeper structures.\n\nFibres need to be sutured together accurately to prevent abnormal scar retraction, which may look unsightly.\n\n=== Plastic surgery ===\n\nNeck bands in the area above the platysma muscle become most noticeable with age.\n\nThese may be aggravated by weightlifting or facelift procedures.\n\nConservative management may be used.\n\nAlternatively, interventions include botulinum toxin injection and platysmaplasty.\n\nPlatysmaplasty is a surgery in this area, that can be open or closed, in the latter a specialised instrument called a plastymotome that allow the surgery to be done without incisions.\n\nIt takes approximately 2 weeks for the symptoms to be reduced.Adipose tissue is found above the platysma muscle, so liposuction of the neck may be performed fairly easily without the need to pierce it.\n\nIt is also important to not damage the platysma muscle to prevent bleeding.\n\nhttps://en.wikipedia.org/wiki/Platysma_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

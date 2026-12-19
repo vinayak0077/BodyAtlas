@@ -1,0 +1,32 @@
+{
+ "id": "interpectoral_nodes_r",
+ "name": "Interpectoral nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "interpectoral_nodes_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Interpectoral nodes",
+ "description": "INTERPECTORAL NODES\n\nThe small interpectoral lymph nodes are located between the pectoralis major and pectoralis minor muscles.",
+ "wiki_text": "They receive lymphatic fluid from the muscles and the mammary gland, and deliver lymphatic fluid to the axillary lymphatic plexus.\n\nThese lymph nodes are susceptible to breast cancer, as the cancer sometimes spreads (metastasizes) to the interpectoral lymph nodes.\n\nIt signifies retrograde spread of tumour.\n\nhttps://en.wikipedia.org/wiki/Rotter%27s_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

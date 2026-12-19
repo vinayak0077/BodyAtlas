@@ -1,0 +1,40 @@
+{
+  "id": "extensor_digiti_minimi_r",
+  "name": "Extensor digiti minimi",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "extensor_digiti_minimi_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial part of posterior compartment of forearm",
+    "Posterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Extensor digiti minimi",
+  "description": "The extensor digiti minimi (extensor digiti quinti proprius) is a slender muscle of the forearm, placed on the ulnar side of the extensor digitorum communis, with which it is generally connected.\n\nIt arises from the common extensor tendon by a thin tendinous slip and frequently from the intermuscular septa between it and the adjacent muscles.",
+  "wiki_text": "Its tendon passes through a compartment of the extensor retinaculum, posterior to distal radio-ulnar joint, then divides into two as it crosses the dorsum of the hand, and finally joins the extensor digitorum tendon.\n\nAll three tendons attach to the dorsal digital expansion of the fifth digit (little finger).\n\nThere may be a slip of tendon to the fourth digit.\n\n== Variations ==\n\nAn additional fibrous slip from the lateral epicondyle; the tendon of insertion may not divide or may send a slip to the ring finger.\n\nAbsence of muscle rare; fusion of the belly with the extensor digitorum communis not uncommon.\n\nVariations to the fifth extensor compartment, which the extensor digiti minimi runs through, may cause tenosynovitis and can limit the use of the extensor digiti minimi.\n\nExtensor digiti minimi can also be bifurcated, which means split, at many different points in the muscle.\n\n== Functions ==\n\nThe extensor digiti minimi is a two joint muscle.\n\nIt acts as an extensor in both joints.\n\nIt extends the wrist, which means it moves the back of the hand toward the back of the forearm.\n\nIt also extends the little finger, which means it straightens the little finger from a fist.\n\nhttps://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "semispinalis_colli_muscle_r",
+  "name": "Semispinalis colli muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "semispinalis_colli_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Semispinalis muscles",
+    "Transversospinal muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Semispinalis colli muscle",
+  "description": "/SEMISPINALIS CERVICIS MUSCLES\n\nThe semispinalis cervicis (or semispinalis colli), arises by a series of tendinous and fleshy fibers from the transverse processes of the upper five or six thoracic vertebrae, and is inserted into the cervical spinous processes, from the axis to the fifth cervical vertebrae inclusive.",
+  "wiki_text": "The semispinalis cervicis is thicker than the semispinalis thoracis. The fasciculus connected with the axis is the largest, and is chiefly muscular in structure.\n\nhttps://en.wikipedia.org/wiki/Semispinalis_muscles",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,44 @@
+{
+  "id": "temporal_bone_r",
+  "name": "Temporal bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "temporal_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Temporal bone",
+  "description": "The temporal bones are situated at the sides and base of the skull, and lateral to the temporal lobes of the cerebral cortex.\n\nThe temporal bones are overlaid by the sides of the head known as the temples, and house the structures of the ears.",
+  "wiki_text": "The lower seven cranial nerves and the major vessels to and from the brain traverse the temporal bone.\n\nSTRUCTURE\n\nThe temporal bone consists of four parts— the squamous, mastoid, petrous and tympanic parts.\n\nThe squamous part is the largest and most superiorly positioned relative to the rest of the bone.\n\nThe zygomatic process is a long, arched process projecting from the lower region of the squamous part and it articulates with the zygomatic bone.\n\nPosteroinferior to the squamous is the mastoid part.\n\nFused with the squamous and mastoid parts and between the sphenoid and occipital bones lies the petrous part, which is shaped like a pyramid.\n\nThe tympanic part is relatively small and lies inferior to the squamous part, anterior to the mastoid part, and superior to the styloid process.\n\nThe styloid, from the Greek stylos, is a phallic shaped pillar directed inferiorly and anteromedially between the parotid gland and internal jugular vein.\n\nAn elongated or deviated styloid process can result from calcification of the stylohyoid ligament in a condition known as Eagle syndrome.\n\nBORDERS\n\n-Occipitomastoid suture. It separates occipital bone and mastoid portion of temporal bone.\n\n-Squamosal suture. It separates parietal bone and squama portion of temporal bone.\n\n-Sphenosquamosal suture. It separates sphenoid bone and squama portion of temporal bone.\n\n-Zygomaticotemporal suture. It separates zygomatic bone and zygomatic process of temporal bone.\n\nDEVELOPMENT\n\nThe temporal bone is ossified from eight centers, exclusive of those for the internal ear and the tympanic ossicles:\n\n-one for the squama including the zygomatic process,\n\n-one for the tympanic part,\n\n-four for the petrous and mastoid parts,\n\n-and two for the styloid process.\n\nhttps://en.wikipedia.org/wiki/Temporal_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "deep_part_of_masseter_r",
+    "sternocleidomastoid_muscle_r",
+    "superficial_part_of_masseter_r",
+    "temporalis_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "teres_major_muscle_r",
+  "name": "Teres major muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "teres_major_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Scapulohumeral muscles",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Teres major muscle",
+  "description": "The teres major muscle is a muscle of the upper limb.\n\nIt attaches to the scapula and the humerus and is one of the seven scapulohumeral muscles.",
+  "wiki_text": "It is a thick but somewhat flattened muscle.\n\nThe teres major muscle (from Latin teres, meaning \"rounded\") is positioned above the latissimus dorsi muscle and assists in the extension and medial rotation of the humerus.\n\nThis muscle is commonly confused as a rotator cuff muscle, but it is not because it does not attach to the capsule of the shoulder joint, unlike the teres minor muscle for example.\n\n== Structure ==\n\nThe teres major muscle originates on the dorsal surface of the inferior angle and the lower part of the lateral border of the scapula.\n\nThe fibers of teres major insert into the medial lip of the intertubercular sulcus of the humerus.\n\n=== Relations ===\n\nThe tendon, at its insertion, lies behind that of the latissimus dorsi, from which it is separated by a bursa, the two tendons being, however, united along their lower borders for a short distance.\n\nThe fibers of these two muscles run parallel to each other, and both muscles insert at the crest of the lesser tubercle of the humerus (also described as the medial lip of the intertubercular sulcus).\n\nTogether with teres minor muscle, teres major muscle forms the axillary space, through which several important arteries and veins pass.\n\n=== Innervation ===\n\nTeres major is supplied primarily by the lower subscapular nerve and additionally by the thoracodorsal nerve (middle subscapular nerve).\n\nThese are distal to the upper subscapular nerve.\n\nThese three nerves branch off the posterior cord of the brachial plexus.\n\nThe nerves that innervate teres major consist of fibers from spinal nerves C5-C8.\n\n== Function ==\n\nThe teres major is a medial rotator and adductor of the humerus and assists the latissimus dorsi in drawing the previously raised humerus downwards and backwards (extension, but not hyperextension).\n\nIt also helps stabilise the humeral head in the glenoid cavity.\n\n== Injury ==\n\nIsolated teres major injuries are rare.\n\nThey are almost exclusively encountered in professional and high-level recreational athletes— baseball pitchers in particular.\n\nThese injuries can be debilitating, requiring lengthy rehabilitation periods and missed seasons of athletics.\n\nNo clear indications for surgical treatment exist.\n\nOutcomes have been generally good after both nonoperative and operative treatment.\n\nhttps://en.wikipedia.org/wiki/Teres_major_muscle",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "teres_major_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "scapula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

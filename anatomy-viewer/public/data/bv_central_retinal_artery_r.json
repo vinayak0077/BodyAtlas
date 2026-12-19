@@ -1,0 +1,32 @@
+{
+ "id": "bv_central_retinal_artery_r",
+ "name": "Central retinal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_central_retinal_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Central retinal artery",
+ "description": "CENTRAL RETINAL ARTERY\n\nThe central retinal artery (retinal artery) branches off the ophthalmic artery, running inferior to the optic nerve within its dural sheath to the eyeball.",
+ "wiki_text": "== Structure ==\n\nThe central retinal artery pierces the eyeball close to the optic nerve, sending branches over the internal surface of the retina, and these terminal branches are the only blood supply to the larger part of it.\nThe central part of the retina where the light rays are focused after passing through the pupil and the lens is a circular area called the macula.\n\nThe center of this circular area is the fovea.\n\nThe fovea and a small area surrounding it are not supplied by the central retinal artery or its branches, but instead by the choroid.\nThe central retinal artery is approximately 160 micrometres in diameter.\n\n=== Variation ===\n\nIn some cases - approximately 20% of the population - there is a branch of the ciliary circulation called the cilio-retinal artery which supplies the retina between the macula and the optic nerve, including the nerve fibers from the foveal photoreceptors.\n\nIf this artery is present, the central vision will be preserved even in case of central retinal artery occlusion (CRAO).\n\n=== Development ===\n\nThe central retinal artery is formed from the proximal part of the hyaloid artery after atrophy of its distal part has formed the hyaloid canal.\n\n== Function ==\n\nThe central retinal artery supplies blood to all the nerve fibers that form the optic nerve, which carries the visual information to the lateral geniculate nucleus of the thalamus, including those that reach over the fovea.\n\nIts blood flow can be revealed by fluorescein angiography or laser Doppler imaging.\n\n== Clinical significance ==\n\nThus if the central retinal artery gets occluded, there is complete loss of vision in that eye even though the fovea is not affected.\n\nThe entire retina (with the exception of the fovea) becomes pale and swollen and opaque while the central fovea still appears reddish (this is because the choroid color shows through).\n\nThis is the basis of the famous \"Cherry red spot\" seen on examination of the retina on funduscopy of a central retinal artery occlusion (CRAO).\nHowever it should be remembered that the Cilio retinal artery itself is a branch of the Short Posterior Ciliary Arteries which is derived from the Ophthalmic Artery.\n\nTherefore, its possible for the cilio retinal artery itself to occlude causing significant visual loss in the perfused macula region (surrounding visual field will remain intact).\n\n== Other animals ==\n\nIn dogs, it is the continuation of the long ciliary artery.\n\nhttps://en.wikipedia.org/wiki/Central_retinal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

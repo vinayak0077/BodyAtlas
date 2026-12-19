@@ -1,0 +1,32 @@
+{
+ "id": "nv_subclavian_nerve_l",
+ "name": "Subclavian nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_subclavian_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Subclavian nerve",
+ "description": "SUBCLAVIAN NERVE\n\nThe subclavian nerve, also known as the nerve to the subclavius, is small branch of the upper trunk of the brachial plexus.",
+ "wiki_text": "It contains axons from C5 and C6.\n\nThe subclavian nerve innervates the subclavius muscle.\n\n== Structure ==\n\nThe subclavian nerve is a branch of the upper trunk of the brachial plexus.\n\nIt contains axons derived from the ventral rami of the C5 and C6 cervical spinal nerves.\n\n=== Variation ===\n\nThe subclavian nerve can variably give rise to a branch which innervates the diaphragm called the accessory phrenic nerve.\n\nThe accessory phrenic nerve may rather branch from the ansa cervicalis.\n\nThis nerve usually joins with the phrenic nerve before innervating the diaphragm.\n\n== Function ==\n\nThe subclavian nerve innervates the subclavius muscle.\n\n== References ==\n\nhttps://en.wikipedia.org/wiki/Subclavian_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

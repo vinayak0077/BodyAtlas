@@ -1,0 +1,32 @@
+{
+ "id": "nv_middle_trunk_of_brachial_plexus_r",
+ "name": "Middle trunk of brachial plexus",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_middle_trunk_of_brachial_plexus_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Middle trunk of brachial plexus",
+ "description": "MIDDLE TRUNK OF BRACHIAL PLEXUS\n\n==Trunks==",
+ "wiki_text": "These roots merge to form the trunks:\n\nSuperior trunk of brachial plexus (C5-C6)\n    Middle trunk of brachial plexus (C7)\n    Inferior trunk of brachial plexus (C8, T1)\n\n==Divisions==\n\nEach trunk then splits in two, to form six divisions:\n\n-Anterior divisions of the upper, middle, and inferior trunks\n    -and posterior divisions of the upper, middle, and lower trunks\n    when observing the body in the anatomical position, the anterior divisions are superficial to the posterior divisions\n\n==Cords==\n\nThese six divisions regroup to become the three cords or large fiber bundles.\n\nThe cords are named by their position with respect to the axillary artery.\n\nThe posterior cord is formed from the three posterior divisions of the trunks (C5-C8, T1)\n    The lateral cord is formed from the anterior divisions of the upper and middle trunks (C5-C7)\n    The medial cord is simply a continuation of the anterior division of the lower trunk (C8, T1)\n\nhttps://en.wikipedia.org/wiki/Brachial_plexus#Trunks",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

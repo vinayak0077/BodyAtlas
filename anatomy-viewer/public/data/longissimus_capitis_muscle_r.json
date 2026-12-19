@@ -1,0 +1,46 @@
+{
+  "id": "longissimus_capitis_muscle_r",
+  "name": "Longissimus capitis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "longissimus_capitis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Longissimus muscles",
+    "Erector spinae",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Longissimus capitis muscle",
+  "description": "The longissimus capitis (trachelomastoid muscle) lies medial to the longissimus cervicis, between it and the semispinalis capitis.\n\nIt arises by tendons from the transverse processes of the upper four or five thoracic vertebrae, and the articular processes of the lower three or four cervical vertebrae, and is inserted into the posterior margin of the mastoid process, beneath the splenius capitis and sternocleidomastoid.",
+  "wiki_text": "It is almost always crossed by a tendinous intersection near its insertion.\n\nhttps://en.wikipedia.org/wiki/Longissimus#Longissimus_capitis",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "erector_spinae__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

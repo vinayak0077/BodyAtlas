@@ -1,0 +1,32 @@
+{
+ "id": "bv_basilar_artery",
+ "name": "Basilar artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_basilar_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Basilar artery",
+ "description": "BASILAR ARTERY\n\nThe basilar artery () is one of the arteries that supplies the brain with oxygen-rich blood.\nThe two vertebral arteries and the basilar artery are known as the vertebral basilar system, which supplies blood to the posterior part of the circle of Willis and joins with blood supplied to the anterior part of the circle of Willis from the internal carotid arteries.",
+ "wiki_text": "== Structure ==\n\nThe basilar artery arises from the union of the two vertebral arteries at the junction between the medulla oblongata and the pons between the abducens nerves (CN VI).The diameter of the basilar artery range from 1.5 to 6.6 mm.It ascends superiorly in the basilar sulcus of the ventral pons and divides at the junction of the midbrain and pons into the posterior cerebral arteries.\nIts branches from caudal to rostral include:\n\nanterior inferior cerebellar artery\nlabyrinthine artery (<15% of people, usually branches from the anterior inferior cerebellar artery)\npontine arteries\nsuperior cerebellar artery\n\n== Clinical relevance ==\n\nA basilar artery stroke classically leads to locked-in syndrome.\n\nhttps://en.wikipedia.org/wiki/Basilar_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

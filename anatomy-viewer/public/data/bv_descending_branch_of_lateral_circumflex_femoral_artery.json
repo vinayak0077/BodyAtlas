@@ -1,0 +1,32 @@
+{
+ "id": "bv_descending_branch_of_lateral_circumflex_femoral_artery",
+ "name": "Descending branch of lateral circumflex femoral artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_descending_branch_of_lateral_circumflex_femoral_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Descending branch of lateral circumflex femoral artery",
+ "description": "DESCENDING BRANCH OF LATERAL CIRCUMFLEX FEMORAL ARTERY\n\nThe descending branch of lateral circumflex femoral artery runs downward, behind the rectus femoris, upon the vastus lateralis, to which it gives offsets; one long branch descends in the muscle as far as the knee, and anastomoses with the superior lateral genicular artery.",
+ "wiki_text": "It is accompanied by the branch of the femoral nerve to the vastus lateralis muscle.\n\nhttps://en.wikipedia.org/wiki/Lateral_circumflex_femoral_artery#Branches",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "median_thyrohyoid_ligament",
+ "name": "Median thyrohyoid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "median_thyrohyoid_ligament",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Median thyrohyoid ligament",
+ "description": "MEDIAN THYROHYOID LIGAMENT\n\nThe median thyrohyoid ligament (also middle hyothyroid ligament or middle thyrohyoid ligament) is the thicker, middle part of the thyrohyoid membrane.",
+ "wiki_text": "Its lateral thinner portions are pierced by the superior laryngeal vessels and the internal branch of the superior laryngeal nerve.\n\nIts anterior surface is in relation with the thyrohyoideus, sternohyoideus, and omohyoideus muscles, and with the body of the hyoid bone.\n\nhttps://en.wikipedia.org/wiki/Median_thyrohyoid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

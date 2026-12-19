@@ -1,0 +1,32 @@
+{
+ "id": "bv_genicular_veins_l",
+ "name": "Genicular veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_genicular_veins_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Genicular veins",
+ "description": "GENICULAR VEINS\n\nVeins coming from the knee.",
+ "wiki_text": "There are usualy five of them.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

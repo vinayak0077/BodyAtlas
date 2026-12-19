@@ -1,0 +1,40 @@
+{
+  "id": "lumbrical_muscles_of_foot_r",
+  "name": "Lumbrical muscles of foot",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "lumbrical_muscles_of_foot_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of foot",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Lumbrical muscles of foot",
+  "description": "The lumbricals are four small skeletal muscles, accessory to the tendons of the flexor digitorum longus muscle.\n\nThey are numbered from the medial side of the foot.",
+  "wiki_text": "== Structure ==\n\nThe lumbricals arise from the tendons of the flexor digitorum longus muscle, as far back as their angles of division, each springing from two tendons, except the first.\n\nThe first lumbrical is unipennate, while the second, third and fourth are bipennate.\n\nThe muscles end in tendons, which pass forward on the medial sides of the four lesser toes, and are inserted into the expansions of the tendons of the extensor digitorum longus muscle on the dorsal surfaces of the proximal phalanges.\n\nAll four lumbricals insert into extensor hoods of the phalanges, thus creating extension at the inter-phalangeal (PIP and DIP) joints.\n\nHowever, as the tendons also pass inferior to the metatarsal phalangeal (MTP) joints it creates flexion at this joint.\n\n=== Innervation ===\n\nThe most medial lumbrical is innervated by the medial plantar nerve while the remaining three lumbricals are supplied by the lateral plantar nerve.\n\n=== Variation ===\n\nAbsence of one or more; doubling of the third or fourth even the fifth.\n\nInsertion partly or wholly into the first phalanges.\n\n== History ==\n\nThe term \"lumbrical\" comes from the Latin, meaning \"worm\".\n\nhttps://en.wikipedia.org/wiki/Lumbricals_of_the_foot",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_fibular_veins_l",
+ "name": "Fibular veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_fibular_veins_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Fibular veins",
+ "description": "FIBULAR VEINS\n\nIn anatomy, the fibular veins (also known as peroneal veins) are accompanying veins (venae comitantes) of the fibular artery.",
+ "wiki_text": "== Structure ==\n\nThe fibular veins are deep veins that help carry blood from the lateral compartment of the leg.\n\nThey drain into the posterior tibial veins, which in turn drain into the popliteal vein.\n\nThe fibular veins accompany the fibular artery.\n\n== References ==\n\nhttps://en.wikipedia.org/wiki/Fibular_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

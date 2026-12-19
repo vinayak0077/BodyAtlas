@@ -1,0 +1,43 @@
+{
+  "id": "medial_cuneiform_bone_r",
+  "name": "Medial cuneiform bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Bones of lower limb",
+  "file": "body_bones.glb",
+  "node": "medial_cuneiform_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Tarsal bones",
+    "Bones of foot",
+    "Bones of free part of lower limb",
+    "Bones of lower limb"
+  ],
+  "text_from": "Medial cuneiform bone",
+  "description": "There are three cuneiform (\"wedge-shaped\") bones in the human foot:\n\nthe first or medial cuneiform",
+  "wiki_text": "the second or intermediate cuneiform, also known as the middle cuneiform\n\nthe third or lateral cuneiformThey are located between the navicular bone and the first, second and third metatarsal bones and are medial to the cuboid bone.\n\n== Structure ==\n\nThere are three cuneiform bones:\n\nThe medial cuneiform (also known as first cuneiform) is the largest of the cuneiforms.\n\nIt is situated at the medial side of the foot, anterior to the navicular bone and posterior to the base of the first metatarsal.\n\nIt articulates with four bones: the navicular, second cuneiform, and first and second metatarsals.\n\nThe tibialis anterior and fibularis longus muscle inserts at the medial cuneiform bone.\n\nThe tibialis posterior inserts at the medial cuneiform, while the flexor hallucis brevis originates from it.\n\nLateral to it is the intermediate cuneiform.\n\nhttps://en.wikipedia.org/wiki/Cuneiform_bones",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "lateral_head_of_flexor_hallucis_brevis_r",
+    "tibialis_anterior_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

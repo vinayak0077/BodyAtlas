@@ -1,0 +1,32 @@
+{
+ "id": "bv_lateral_tarsal_artery_l",
+ "name": "Lateral tarsal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_lateral_tarsal_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral tarsal artery",
+ "description": "LATERAL TARSAL ARTERY\n\nThe lateral tarsal artery (tarsal artery) arises from the dorsalis pedis, as that vessel crosses the navicular bone; it passes in an arched direction lateralward, lying upon the tarsal bones, and covered by extensor hallucis brevis and extensor digitorum brevis; it supplies these muscles and the articulations of the tarsus, and receives the arcuate over the base of the fifth metatarsal.",
+ "wiki_text": "It may receive contributions from branches of the anterior lateral malleolar and the perforating branch of the peroneal artery directed towards the joint capsule, and from the lateral plantar arteries through perforating arteries of the foot.\n\nhttps://en.wikipedia.org/wiki/Lateral_tarsal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

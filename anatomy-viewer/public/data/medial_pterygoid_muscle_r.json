@@ -1,0 +1,51 @@
+{
+  "id": "medial_pterygoid_muscle_r",
+  "name": "Medial pterygoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "medial_pterygoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Masticatory muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Medial pterygoid muscle",
+  "description": "The medial pterygoid muscle (or internal pterygoid muscle), is a thick, quadrilateral muscle of the face.\n\nIt is supplied by the mandibular branch of the trigeminal nerve (V).",
+  "wiki_text": "It is important in mastication (chewing).\n\n== Structure ==\n\nThe medial pterygoid muscle consists of two heads.\n\nThe bulk of the muscle arises as a deep head from just above the medial surface of the lateral pterygoid plate.\n\nThe smaller, superficial head originates from the maxillary tuberosity and the pyramidal process of the palatine bone.\n\nIts fibers pass downward, lateral, and posterior, and are inserted, by a strong tendinous lamina, into the lower and back part of the medial surface of the ramus and angle of the mandible, as high as the mandibular foramen.\n\nThe insertion joins the masseter muscle to form a common tendinous sling which allows the medial pterygoid and masseter to be powerful elevators of the jaw.\n\n=== Nerve supply ===\n\nThe medial pterygoid muscle is supplied by the medial pterygoid nerve, a branch of the mandibular nerve, itself a branch of the trigeminal nerve (V).\n\nThis also supplies the tensor tympani muscle and the tensor veli palatini muscle.\n\nThe medial pterygoid nerve is a main trunk from the mandibular nerve, before the division of the trigeminal nerve - this is unlike the lateral pterygoid muscle, and all other muscles of mastication which are supplied by the anterior division of the mandibular nerve.\n\n== Function ==\n\nThe medial pterygoid muscle has functions including elevating the mandible (closing the mouth), protruding the mandible, mastication (especially for when the maxillary teeth and the mandibular teeth are close together), and excursing the mandible (contralateral excursion occurs with unilateral contraction).\n\nhttps://en.wikipedia.org/wiki/Medial_pterygoid_muscle",
+  "origin": [
+    "Sphenoid bone"
+  ],
+  "insertion": [
+    "Mandible"
+  ],
+  "origin_markers": [
+    "medial_pterygoid_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "medial_pterygoid_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "mandible_u",
+    "sphenoid_bone_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

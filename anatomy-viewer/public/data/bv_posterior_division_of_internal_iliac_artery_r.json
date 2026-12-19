@@ -1,0 +1,32 @@
+{
+ "id": "bv_posterior_division_of_internal_iliac_artery_r",
+ "name": "Posterior division of internal iliac artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_posterior_division_of_internal_iliac_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior division of internal iliac artery",
+ "description": "POSTERIOR DIVISION OF INTERNAL ILIAC ARTERY\n\nThe arrangement of branches of the internal iliac artery is variable.",
+ "wiki_text": "Typically, the artery divides into an anterior division and a posterior division, with the posterior division giving rise to the superior gluteal, iliolumbar, and lateral sacral arteries.\n\nhttps://en.wikipedia.org/wiki/Internal_iliac_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

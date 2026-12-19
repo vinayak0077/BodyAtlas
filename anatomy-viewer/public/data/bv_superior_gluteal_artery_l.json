@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_gluteal_artery_l",
+ "name": "Superior gluteal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_gluteal_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior gluteal artery",
+ "description": "SUPERIOR GLUTEAL ARTERY\n\nThe superior gluteal artery is the largest and final branch of the internal iliac artery.",
+ "wiki_text": "It is the continuation of the posterior division of that vessel.\n\nIt is a short artery which runs backward between the lumbosacral trunk and the first sacral nerve.\n\nIt divides into a superficial and a deep branch after passing out of the pelvis above the upper border of the piriformis muscle.\nWithin the pelvis, it gives off branches to the iliacus, piriformis, and obturator internus muscles.\n\nJust previous to exiting the pelvic cavity, it also gives off a nutrient artery which enters the ilium.\n\n== Structure ==\n\nThe superior gluteal artery is the largest and final branch of the internal iliac artery.\n\nIt branches from the posterior division of the internal iliac artery.\n\nIt exits the pelvis through the greater sciatic foramen.\n\nIt divides into a superficial and a deep branch.\n\n=== Superficial branch ===\n\nThe superficial branch passes over the piriformis muscle.\n\nIt enters the deep surface of the gluteus maximus muscle, and divides into numerous branches.\n\nSome branches supply the muscle and anastomose with the inferior gluteal artery, while others perforate its tendinous origin, and supply the integument covering the posterior surface of the sacrum, anastomosing with the posterior branches of the lateral sacral arteries.\n\n=== Deep branch ===\n\nThe deep branch lies under the gluteus medius and almost immediately subdivides into the superior and inferior divisions.\nThe superior division continues the original course of the vessel, passing along the upper border of the gluteus minimus to the anterior superior spine of the ilium (ASIS), anastomosing with the deep iliac circumflex artery and the ascending branch of the lateral femoral circumflex artery.\nThe inferior division crosses the gluteus minimus obliquely to the greater trochanter, distributing branches to the gluteal muscles and anastomoses with the lateral femoral circumflex artery.\nSome branches pierce the gluteus minimus and supply the hip-joint.\n\n== Function ==\n\nThe superior gluteal artery takes part in the trochanteric anastomoses, forming a connection between internal iliac and femoral artery.\n\nhttps://en.wikipedia.org/wiki/Superior_gluteal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,44 @@
+{
+  "id": "second_rib_r",
+  "name": "Second rib",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Thoracic skeleton",
+  "file": "body_bones.glb",
+  "node": "second_rib_r",
+  "group": null,
+  "hierarchy": [
+    "True ribs",
+    "Ribs",
+    "Bones of thorax",
+    "Thoracic skeleton"
+  ],
+  "text_from": "Second rib",
+  "description": "The second rib is the second uppermost rib in humans or second most frontal in animals that walk on four limbs.\n\nIn humans, the second rib is defined as a true rib since it connects with the sternum through the intervention of the costal cartilage anteriorly (at the front).",
+  "wiki_text": "Posteriorly, the second rib is connected with the vertebral column by the second thoracic vertebra.\n\nThe second rib is much longer than the first rib, but has a very similar curvature.\n\nThe non-articular portion of the tubercle is occasionally only feebly marked.\n\nThe angle is slight and situated close to the tubercle.\n\nThe body is not twisted so that both ends touch any plane surface upon which it may be laid; but there is a bend, with its convexity upward, similar to, though smaller than that found in the first rib.\n\nThe body is not flattened horizontally like that of the first rib.\n\nIts external surface is convex, and looks upward and a little outward; near the middle of it is a rough eminence for the origin of the lower part of the first and the whole of the second digitation of the serratus anterior; behind and above this is attached the posterior scalene.\n\nThe internal surface, smooth, and concave, is directed downward and a little inward: on its posterior part there is a short costal groove between the ridge of the internal surface of the rib and the inferior border.\n\nIt protects the intercostal space containing the intercostal veins, intercostal arteries, and intercostal nerves.",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "levatores_longi_costarum_r",
+    "serratus_anterior_muscle_r",
+    "serratus_posterior_superior_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

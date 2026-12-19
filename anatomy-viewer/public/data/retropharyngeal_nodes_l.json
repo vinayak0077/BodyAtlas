@@ -1,0 +1,32 @@
+{
+ "id": "retropharyngeal_nodes_l",
+ "name": "Retropharyngeal nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "retropharyngeal_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Retropharyngeal nodes",
+ "description": "RETROPHARYNGEAL NODES\n\nThe retropharyngeal lymph nodes, from one to three in number, lie in the buccopharyngeal fascia, behind the upper part of the pharynx and in front of the arch of the atlas, being separated, however, from the latter by the Longus capitis.",
+ "wiki_text": "Their afferents drain the nasal cavities, the nasal part of the pharynx, and the auditory tubes.\n\nTheir efferents pass to the superior deep cervical lymph nodes.\n\nThey are in the retropharyngeal space.\n\nThey frequently disappear by age 4-5.\n\n(This is why retropharyngeal abscess is rare in older children.)\n\nhttps://en.wikipedia.org/wiki/Retropharyngeal_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

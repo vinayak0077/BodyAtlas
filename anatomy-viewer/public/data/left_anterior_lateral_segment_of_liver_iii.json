@@ -1,0 +1,32 @@
+{
+ "id": "left_anterior_lateral_segment_of_liver_iii",
+ "name": "Left anterior lateral segment of liver (III)",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "left_anterior_lateral_segment_of_liver_iii",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Left anterior lateral segment of liver (III)",
+ "description": "LEFT ANTERIOR LATERAL SEGMENT OF LIVER (III)\n\nInferior lateral segment of the left lateral division of liver.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

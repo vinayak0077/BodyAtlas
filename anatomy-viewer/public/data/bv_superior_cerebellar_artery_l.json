@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_cerebellar_artery_l",
+ "name": "Superior cerebellar artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_cerebellar_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior cerebellar artery",
+ "description": "SUPERIOR CEREBELLAR ARTERY\n\nThe superior cerebellar artery (SCA) is an artery of the head.",
+ "wiki_text": "It arises near the end of the basilar artery.\n\nIt is a branch of the basilar artery.\n\nIt supplies parts of the cerebellum, the midbrain, and other nearby structures.\n\nIt is the cause of trigeminal neuralgia in some patients.\n\n== Structure ==\n\nThe superior cerebellar artery arises near the end of the basilar artery.\n\nIt passes laterally around the brainstem.\n\nThis is immediately below the oculomotor nerve, which separates it from the posterior cerebral artery.\n\nIt then winds around the cerebral peduncle, close to the trochlear nerve.\n\nIt also lies close to the cerebellar tentorium.\n\nWhen it arrives at the upper surface of the cerebellum, it divides into branches which ramify in the pia mater and anastomose with those of the anterior inferior cerebellar arteries and the posterior inferior cerebellar arteries.\nSeveral branches are given to the pineal body, the anterior medullary velum, and the tela chorioidea of the third ventricle.\n\n== Function ==\n\nThe superior cerebellar artery supplies deep parts and superior parts of the of the cerebellum.\n\nIt supplies parts of the midbrain (tectum, including the cerebral crus).\n\nIt also supplies superior medullary velum, the superior cerebellar peduncle, the middle cerebellar peduncle, and the interpeduncular region.\n\n== Clinical significance ==\n\n=== Trigeminal neuralgia ===\n\nThe superior cerebellar artery is frequently the cause of trigeminal neuralgia.\n\nIt compresses the trigeminal nerve (CN V), causing pain on the patient's face (the distribution of the nerve).\n\nThis may be treated with vascular microsurgery to decompress the trigeminal nerve.\n\nAt autopsy, 50% of people without trigeminal neuralgia will also be noted to have vascular compression of the nerve.\n\n=== Stroke ===\n\nAn infarction of the superior cerebellar artery can cause a cerebellar stroke.\n\nThis can cause a headache and ataxia (with problems walking).\n\nhttps://en.wikipedia.org/wiki/Superior_cerebellar_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,17 @@
+#home
+#info
+#iso
+#level
+#loading
+#lvlName
+#lvlNote
+#other
+#panel
+#q
+#results
+#stops
+#tip
+#view
+'done'
+.search
+.stop

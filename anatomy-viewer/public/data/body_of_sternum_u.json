@@ -1,0 +1,43 @@
+{
+  "id": "body_of_sternum_u",
+  "name": "Body of sternum",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "body_of_sternum_u",
+  "group": null,
+  "hierarchy": [
+    "Sternum",
+    "Bones of thorax",
+    "Thoracic skeleton",
+    "Skeletal system"
+  ],
+  "text_from": "Body of sternum",
+  "description": "The body, or gladiolus, is the longest sternal part.\n\nIt is flat and considered to have only a front and back surface.",
+  "wiki_text": "It is flat on the front, directed upward and forward, and marked by three transverse ridges which cross the bone opposite the third, fourth, and fifth articular depressions.\n\nThe pectoralis major attaches to it on either side.\n\nAt the junction of the third and fourth parts of the body is occasionally seen an orifice, the sternal foramen, of varying size and form.\n\nThe posterior surface, slightly concave, is also marked by three transverse lines, less distinct, however, than those in front; from its lower part, on either side, the transversus thoracis takes origin.\n\nThe sternal angle is located at the point where the body joins the manubrium.\n\nThe sternal angle can be felt at the point where the sternum projects farthest forward.\n\nHowever, in some people the sternal angle is concave or rounded.\n\nDuring physical examinations, the sternal angle is a useful landmark because the second rib attaches here.\n\nEach outer border, at its superior angle, has a small facet, which with a similar facet on the manubrium, forms a cavity for the cartilage of the second rib; below this are four angular depressions which receive the cartilages of the third, fourth, fifth, and sixth ribs.\n\nThe inferior angle has a small facet, which, with a corresponding one on the xiphoid process, forms a notch for the cartilage of the seventh rib.\n\nThese articular depressions are separated by a series of curved interarticular intervals, which diminish in length from above downward, and correspond to the intercostal spaces.\n\nMost of the cartilages belonging to the true ribs, articulate with the sternum at the lines of junction of its primitive component segments.\n\nThis is well seen in some other vertebrates, where the parts of the bone remain separated for longer.\n\nThe upper border is oval and articulates with the manubrium, at the sternal angle.\n\nThe lower border is narrow, and articulates with the xiphoid process.",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "sternocostal_head_of_pectoralis_major_muscle_r",
+    "transversus_thoracis_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

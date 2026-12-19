@@ -1,0 +1,51 @@
+{
+  "id": "flexor_hallucis_longus_r",
+  "name": "Flexor hallucis longus",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "flexor_hallucis_longus_r",
+  "group": null,
+  "hierarchy": [
+    "Deep part of posterior compartment of leg",
+    "Posterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "Flexor hallucis longus",
+  "description": "FLEXOR HALLUCIS LONGUS (MUSCLE)\n\nThe flexor hallucis longus muscle (FHL) is one of the three deep muscles of the posterior compartment of the leg that attaches to the plantar surface of the distal phalanx of the great toe.",
+  "wiki_text": "The other deep muscles are the flexor digitorum longus and tibialis posterior; the tibialis posterior is the most powerful of these deep muscles.\n\nAll three muscles are innervated by the tibial nerve which comprises half of the sciatic nerve.\n\n== Structure ==\n\nThe flexor hallucis longus is situated on the fibular side of the leg.\n\nIt arises from the inferior two-thirds of the posterior surface of the body of the fibula, with the exception of 2.5 cm. at its lowest part; from the lower part of the interosseous membrane; from an intermuscular septum between it and the peronius muscles, laterally, and from the fascia covering the tibialis posterior, medially.\n\nThe fibers pass obliquely downward and backward, where it passes through the tarsal tunnel on the medial side of the foot and end in a tendon which occupies nearly the whole length of the posterior surface of the muscle.\n\nThis tendon lies in a groove which crosses the posterior surface of the lower end of the tibia, between the medial and lateral tubercles of the posterior surface of the talus, and the under surface of the sustentaculum tali of the calcaneus; in the sole of the foot it runs forward between the two heads of the flexor hallucis brevis, and is inserted into the base of the last phalanx of the great toe.\n\nThe grooves on the talus and calcaneus, which contain the tendon of the muscle, are converted by tendinous fibers into distinct canals, lined by a mucous sheath.\n\nAs the tendon passes forward in the sole of the foot, it is situated above, and crosses from the lateral to the medial side of the tendon of the flexor digitorum longus, to which it is connected by a fibrous slip.\n\n=== Variation ===\n\nUsually a slip runs to the flexor digitorum and frequently an additional slip runs from the flexor digitorum to the flexor hallucis.\n\nPeroneocalcaneus internus, rare, arises below or outside the flexor hallucis from the back of the fibula, passes over the sustentaculum tali with the flexor hallucis and inserts into the calcaneum.\n\n== Function ==\n\nSimilar to the flexor digitorum longus and tibialis posterior muscles, the flexor hallucis longus muscle functions to plantar flex and invert the foot.\n\nHowever, it is unique in that it also functions to flex the great toe and helps supinate the ankle.\n\n== Injury and treatment ==\n\nCommon injuries associated with the FHL tendon are tenosynovitis, tendinopathies, and muscle strains.\n\nBecause the FHL muscle is small, injuries associated with this muscle and its tendon are often overlooked.\n\nAn MRI can be used to evaluate the cause and condition of the FHL tendon.\n\nTears and areas of impingement can be found using this method.\n\nA diagnostic ultrasound can also be used to diagnose FHL injuries, as it shows the muscle in movement and potential areas of impingement.\n\nConservatively, an FHL injury can be evaluated by determining if movements caused by the FHL muscle cause pain along the inner ankle or under the big toe.\n\nAfter passing through the tarsal tunnel, the flexor hallucis longus tendon must curve around a bony landmark called the sustentaculum tali.\n\nFriction at this site is likely to cause pain on the posteromedial aspect of the ankle.\n\nWhile commonly referred to as \"dancer's tendinitis,\" FHL tendinitis occurs commonly in ballet dancers, gymnasts, and runners.\n\nDue to their excessive use of toe flexion, which results in ten times their body weight being applied to this small muscle and tendon, inflammation and irritation is common at the site of the sustentaculum tali.\n\nHallux saltans is a condition that develops as a result of overusing the FHL muscle.\n\nWith this condition, a nodule develops along the FHL tendon which may produce a popping effect during contraction because it drags along surrounding tissues.\n\nIf left untreated and continually irritated, stenosis of the tendon may occur, resulting in the big toe becoming stiff and relatively immobile.\n\nThis condition is known as Hallux Rigidus.\n\nMost FHL injuries can be managed through conservative treatment.\n\nRest is usually the first indicated intervention for minor FHL injuries.\n\nIce and ultrasound therapy can also help with the inflammation and pain.\n\nPhysical therapy exercises and stretches can help rehabilitate the muscle and tendon and potentially address biomechanical errors that cause the inflammation and microtears in the tendon.\n\nSome FHL injuries can be treated through rest, physical therapy, splints, and anti-inflammatory medication.\n\nHowever, more serious or chronic injuries may require surgery.\n\nIf surgery is indicated, tears in the FHL will be repaired, and debris will be removed from the area.\n\nIt is worth noting that an os trigonum may cause similar symptoms to the ones caused by FHL tendinitis or tenosynovitis.\n\nA radiograph should be taken to rule out this condition.\n\nhttps://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle",
+  "origin": [
+    "Fibula"
+  ],
+  "insertion": [
+    "Distal phalanx of first finger of foot"
+  ],
+  "origin_markers": [
+    "flexor_hallucis_longus__origin_r"
+  ],
+  "insertion_markers": [
+    "flexor_hallucis_longus__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "distal_phalanx_of_first_finger_of_foot_r",
+    "fibula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

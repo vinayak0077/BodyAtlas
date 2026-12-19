@@ -1,0 +1,32 @@
+{
+ "id": "posterior_ligament_of_fibular_head_r",
+ "name": "Posterior ligament of fibular head",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "posterior_ligament_of_fibular_head_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior ligament of fibular head",
+ "description": "POSTERIOR LIGAMENT OF FIBULAR HEAD\n\nThe posterior ligament of the head of the fibula is a part of the knee.",
+ "wiki_text": "It is a single thick and broad band, which passes obliquely upward from the back of the head of the fibula to the back of the lateral condyle of the tibia.\n\nIt is covered by the tendon of the Popliteus.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_occipital_artery_r",
+ "name": "Occipital artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_occipital_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Occipital artery",
+ "description": "OCCIPITAL ARTERY\n\nThe occipital artery arises from the external carotid artery opposite the facial artery.",
+ "wiki_text": "Its path is below the posterior belly of digastric to the occipital region.\n\nThis artery supplies blood to the back of the scalp and sternocleidomastoid muscles, and deep muscles in the back and neck.\n\n== Structure ==\n\nAt its origin, it is covered by the posterior belly of the digastricus and the stylohyoideus, and the hypoglossal nerve winds around it from behind forward; higher up, it crosses the internal carotid artery, the internal jugular vein, and the vagus and accessory nerves.\nIt next ascends to the interval between the transverse process of the atlas and the mastoid process of the temporal bone, and passes horizontally backward, grooving the surface of the latter bone, being covered by the sternocleidomastoideus, splenius capitis, longissimus capitis, and digastricus, and resting upon the rectus capitis lateralis, the obliquus superior, and semispinalis capitis.\nIt then changes its course and runs vertically upward, pierces the fascia connecting the cranial attachment of the trapezius with the sternocleidomastoideus, and ascends in a tortuous course in the superficial fascia of the scalp, where it divides into numerous branches, which reach as high as the vertex of the skull and anastomose with the posterior auricular and superficial temporal arteries.\n\n== Function ==\n\nMuscular branches: supply the digastric, stylohyoid, splenius, and longus capitis muscles.\nSternocleidomastoid branch: This branch divides into upper and lower branches in the carotid triangle.\n\nThe upper branch accompanies the accessory nerve to the sternocleidomastoid, and the lower branch arises near the origin of the occipital artery before entering the sternocleidomastoid muscle.\n\nOccasionally, this branch arises directly from the external carotid artery.\nAuricular branch: supplies the back of the ear.\n\nIn many specimens, this branch gives rise to the mastoid branch, which supplies the dura mater, diploe, and mastoid air cells.\n\nIn other specimens, the mastoid artery is a branch of the occipital artery, rather than the auricular branch.\nMeningeal branch: supplies the dura mater in the posterior cranial fossa\nDescending branches: This is the largest branch.\n\nIt descends on the posterior aspect of the neck, and divides into a superficial and deep portion.\n\nThe superficial portion supplies the trapezius muscle and anastomoses with the ascending branch of the transverse cervical.\n\nThe deep portion anastomoses with the vertebral artery and with the a. profunda cervicalis, a branch of the costocervical trunk.\n\nThus, branches of the occipital artery participate in anastamosis between the external carotid and the subclavian artery, thereby providing collateral circulation.Its terminal portion is accompanied by the greater occipital nerve.\n\nhttps://en.wikipedia.org/wiki/Occipital_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,49 @@
+{
+  "id": "superior_head_of_lateral_pterygoid_muscle_r",
+  "name": "Superior head of lateral pterygoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "superior_head_of_lateral_pterygoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Masticatory muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Superior head of lateral pterygoid muscle",
+  "description": "The lateral pterygoid or external pterygoid is a muscle of mastication with two heads.\n\nIt lies superiorly to the medial pterygoid.",
+  "wiki_text": "== Origin and insertion ==\n\nThe upper/superior head originates on the infratemporal surface and infratemporal crest of the greater wing of the sphenoid bone and inserts onto the articular disc and fibrous capsule of the temporomandibular joint.\n\nThe lower/inferior head originates on the lateral surface of the lateral pterygoid plate and inserts onto the neck of condyloid process of the mandible; upper/superior head\n\n== Innervation ==\n\nThe mandibular branch of the fifth cranial nerve, trigeminal nerve, specifically the lateral pterygoid nerve, innervates the lateral pterygoid muscle.\n\n== Function ==\n\nThe primary function of the lateral pterygoid muscle is to pull the head of the condyle out of the mandibular fossa along the articular eminence to protrude the mandible.\n\nA concerted effort of the lateral pterygoid muscles helps in lowering the mandible and opening the jaw, whereas unilateral action of a lateral pterygoid produces contralateral excursion (a form of mastication), usually performed in concert with the medial pterygoids.\n\nUnlike the other three muscles of mastication, the lateral pterygoid is the only muscle of mastication that assists in depressing the mandible (opening the jaw).\n\nAt the beginning of this action it is assisted by the digastric, mylohyoid and geniohyoid muscles.\n\nhttps://en.wikipedia.org/wiki/Lateral_pterygoid_muscle",
+  "origin": [
+    "Maxilla",
+    "Palatine bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "lateral_pterygoid_muscle__origin_r",
+    "lateral_pterygoid_muscle__origin1_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "maxilla_r",
+    "palatine_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

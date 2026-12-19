@@ -1,0 +1,32 @@
+{
+ "id": "anterior_ligament_of_fibular_head_r",
+ "name": "Anterior ligament of fibular head",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "anterior_ligament_of_fibular_head_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior ligament of fibular head",
+ "description": "ANTERIOR LIGAMENT OF FIBULAR HEAD\n\nThe anterior ligament of the head of the fibula (anterior superior ligament) consists of two or three broad and flat bands, which pass obliquely upward from the front of the head of the fibula to the front of the lateral condyle of the tibia.",
+ "wiki_text": "This fibrous band crosses obliquely and superiorly from the anterior aspect of the head of the fibula to the lateral condyle of the tibia.\n\nIt merges with the fibrous capsule of the proximal tibiofibular joint and restrains its movements further.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

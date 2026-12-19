@@ -1,0 +1,32 @@
+{
+ "id": "bv_internal_thoracic_veins_l",
+ "name": "Internal thoracic veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_internal_thoracic_veins_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Internal thoracic veins",
+ "description": "INTERNAL THORACIC VEINS\n\nIn human anatomy, the internal thoracic vein (previously known as the internal mammary vein) is a vessel that drains the chest wall and breasts.",
+ "wiki_text": "== Structure ==\n\nBilaterally, the internal thoracic vein arises from the superior epigastric vein, and accompanies the internal thoracic artery along its course.\n\nIt drains the intercostal veins, although the posterior drainage is often handled by the azygous veins.\n\nIt terminates in the brachiocephalic vein.\n\nIt has a width of 2-3 mm.There is either one or two internal thoracic veins accompanying the corresponding artery (internal thoracic artery).\n\nIf internal thoracic vein is single, it usually runs medial to the artery.\n\nIf there are double thoracic veins, they run on either side of the internal thoracic artery.\n\n=== Variations ===\n\nBifurcation of each internal thoracic vein is common.\n\nThe left internal thoracic vein may bifurcate between ribs 3-4 or remain as a single vein.\n\nThe right internal thoracic vein may bifurcate between ribs 2-4 or remain as a single vein.\n\n== Function ==\n\nThe internal thoracic vein drains the chest wall and the breasts.\n\n== Clinical significance ==\n\nKnowledge on the course of internal thoracic vein and artery is important during interventional procedures through the anterior chest wall such as biopsy and empyema drainage.\n\nThis is to avoid puncturing the vessels and cause massive bleeding.\n\nAccidental placement of central venous catheter in the internal thoracic vein can cause pleural effusions, chest wall abscess, pulmonary edema, shortness of breath and chest pain.\n\n== Other animals ==\n\nInternal thoracic vein runs just lateral to the sternum.\n\nThe internal thoracic vein can act as a collateral circulation for blood from the inferior vena cava to the superior vena cava.\n\nThis can work in either direction.\n\nIt may partially compensate for disturbances to blood flow.\n\nhttps://en.wikipedia.org/wiki/Internal_thoracic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

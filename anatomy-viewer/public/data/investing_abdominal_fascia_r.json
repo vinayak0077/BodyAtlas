@@ -1,0 +1,38 @@
+{
+  "id": "investing_abdominal_fascia_r",
+  "name": "Investing abdominal fascia",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "investing_abdominal_fascia_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of abdomen",
+    "Fasciae"
+  ],
+  "text_from": "Investing abdominal fascia",
+  "description": "(INVESTING) ABDOMINAL FASCIA\n\nAbdominal fascia refers to the various types of fascia found in the abdominal region.",
+  "wiki_text": "Fascia is a sheet of connective tissue that is found beneath the skin that attaches, stabilizes, encloses, and separates muscles and other internal organs.\n\nEveryone has fascia, as it is part of how the human body is composed.\n\nFascia is organized by layer, and can also be classified by location or function in the body.\n\nWhile abdominal fascia is quite a simple part of how the human body is made up, there are other implications and involvements that abdominal fascia is a part of.\n\n== Research ==\n\nIn a 2016 study, abdominal superficial fascia was collected from both male and female cadavers.\n\nThe elastic, collagen, and hydroxyproline components were sampled and then studied.\n\nIt was found that the elastic, collagen, and hydroxyproline components were higher in upper abdomen regions compared to lower abdomen regions.\n\nThis could be a reason as to why bulging of the abdomen and skin sagging occurs more in the lower regions of people, compared to the upper regions.\n\nThis study that was conducted could lead to further discussions and studies in finding ways to manage obesity.\n\nIn a study from January 2011, Mechanical properties of abdominal human fascia were studied according to the direction of loading and localization.\n\nHuman umbilical (UF) and transversalis fascia (FT) have been studied to understand the differences in mechanical properties of the human body.\n\nThe differences between the mechanical properties of both UF and FT were not significant according to localization; therefore, the mechanical properties of human abdominal fascia are not controlled by the localization.\n\nAnother study from 2018, showed differences in mechanical and structural properties of human fascia and their gender differences.\n\nWhile the study was done on fascia from the thighs, the results which were comparing the differences between males and females, can also be applied to understanding the abdominal area of males and females.\n\nUltimately, it was found that the fascia lata at the lateral site was thicker and longitudinally directed fibers had higher rates of distribution compared to other sites.\n\n== Further Findings ==\n\nIt can be involved in certain forms of breast reconstruction.\n\nhttps://en.wikipedia.org/wiki/Abdominal_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_gastroduodenal_artery",
+ "name": "Gastroduodenal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_gastroduodenal_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Gastroduodenal artery",
+ "description": "GASTRODUODENAL ARTERY\n\nIn anatomy, the gastroduodenal artery is a small blood vessel in the abdomen.",
+ "wiki_text": "It supplies blood directly to the pylorus (distal part of the stomach) and proximal part of the duodenum.\n\nIt also indirectly supplies the pancreatic head (via the anterior and posterior superior pancreaticoduodenal arteries).\n\n== Structure ==\n\nThe gastroduodenal artery most commonly arises from either the left hepatic artery or the right hepatic artery instead.\n\nIt may also arise from the common hepatic artery of the coeliac trunk in a trifork arrangement with the two other arteries, but there are numerous variations of the origin.\n\nIt first gives rise to the supraduodenal artery, followed by the posterior superior pancreaticoduodenal artery.\n\nIt terminates in a bifurcation when it splits into the right gastroepiploic artery and the anterior superior pancreaticoduodenal artery (superior pancreaticoduodenal artery).\n\nThese branches form functional anastomoses with the anterior and posterior inferior pancreaticoduodenal arteries from the superior mesenteric artery.\n\nNote that the exact branching of vessels from the gastroduoenal artery is variable.\n\nTypically, the posterior and anterior superior pancreaticoduodenal arteries branch independently in that order, but can rarely come off a common trunk.\n\n== Function ==\n\nIt supplies blood directly to the pylorus (distal part of the stomach) and proximal part of the duodenum.\n\nIt also indirectly supplies the pancreatic head (via the anterior and posterior superior pancreaticoduodenal arteries).\n\n== Clinical significance ==\n\n=== Peptic ulcer ===\n\nThe gastroduodenal artery can be the source of a significant gastrointestinal bleed, which may arise as a complication of peptic ulcer disease.\n\nBecause of its close relationship to the posteromedial wall of the second part of the duodenum, deeply penetrating ulcers or tumours of the duodenum may cause torrential bleeding from the gastroduodenal ‘artery of haemorrhage'.\n\nIt occurs because the profuse arterial network in the region ensures a high flow rate in the vessel.\n\nhttps://en.wikipedia.org/wiki/Gastroduodenal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

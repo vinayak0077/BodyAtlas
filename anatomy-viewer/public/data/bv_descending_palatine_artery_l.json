@@ -1,0 +1,32 @@
+{
+ "id": "bv_descending_palatine_artery_l",
+ "name": "Descending palatine artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_descending_palatine_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Descending palatine artery",
+ "description": "DESCENDING PALATINE ARTERY\n\nThe descending palatine artery is a branch of the third part of the maxillary artery supplying the hard and soft palate.",
+ "wiki_text": "== Course ==\n\nIt descends through the greater palatine canal with the greater and lesser palatine branches of the pterygopalatine ganglion, and, emerging from the greater palatine foramen, runs forward in a groove on the medial side of the alveolar border of the hard palate to the incisive canal; the terminal branch of the artery passes upward through this canal to anastomose with the sphenopalatine artery.\n\n== Branches ==\n\nBranches are distributed to the gums, the palatine glands, and the mucous membrane of the roof of the mouth; while in the pterygopalatine canal it gives off twigs which descend in the lesser palatine canals to supply the soft palate and palatine tonsil, anastomosing with the ascending palatine artery.\nAccording to Terminologia Anatomica, the descending palatine artery branches into the greater palatine artery and lesser palatine arteries.\n\nhttps://en.wikipedia.org/wiki/Descending_palatine_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

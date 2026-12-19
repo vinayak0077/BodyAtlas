@@ -1,0 +1,32 @@
+{
+ "id": "bv_proper_palmar_digital_arteries_l",
+ "name": "Proper palmar digital arteries",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_proper_palmar_digital_arteries_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Proper palmar digital arteries",
+ "description": "PROPER PALMAR DIGITAL ARTERIES\n\nThe proper palmar digital arteries travel along the sides of the phalanges (along the contiguous sides of the index, middle, ring, and little fingers), each artery lying just below (dorsal to) its corresponding digital nerve.\nAlternative names for these arteries are: proper volar digital arteries, collateral digital arteries, arteriae digitales palmares propriae, or aa. digitales volares propriae.They anastomose freely in the subcutaneous tissue of the finger tips and by smaller branches near the interphalangeal joints.\nEach also gives off a couple of dorsal branches which anastomose with the dorsal digital arteries, and supply the soft parts on the back of the second and third phalanges, including the matrix of the fingernail.\nThe proper palmar digital artery for the medial side of the little finger arises directly from the ulnar artery deep to the palmaris brevis muscle, but the rest arise from the common palmar digital arteries.",
+ "wiki_text": "== Footnotes and references ==\n\n== Additional Images ==\n\n== External links ==\n\nhttps://en.wikipedia.org/wiki/Proper_palmar_digital_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

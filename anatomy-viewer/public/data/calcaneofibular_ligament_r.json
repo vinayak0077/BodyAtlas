@@ -1,0 +1,32 @@
+{
+ "id": "calcaneofibular_ligament_r",
+ "name": "Calcaneofibular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "calcaneofibular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Calcaneofibular ligament",
+ "description": "CALCANEOFIBULAR LIGAMENT\n\nThe calcaneofibular ligament is a narrow, rounded cord, running from the tip of the lateral malleolus of the fibula downward and slightly backward to a tubercle on the lateral surface of the calcaneus.",
+ "wiki_text": "It is part of the lateral collateral ligament, which opposes the hyperinversion of the subtalar joint, as in a common type of ankle sprain.It is covered by the tendons of the fibularis longus and brevis muscles.\n\n== Clinical significance ==\n\nThe calcaneofibular ligament is commonly sprained ligament in ankle injuries.\n\nIt may be injured individually, or in combination with other ligaments such as the anterior talofibular ligament and the posterior talofibular ligament.\n\n== Further reading ==\n\nMatsui K, Takao M, Tochigi Y, Ozeki S, Glazebrook M (June 2017). \"Anatomy of anterior talofibular ligament and calcaneofibular ligament for minimally invasive surgery: a systematic review\".\n\nKnee Surgery, Sports Traumatology, Arthroscopy (Review). 25 (6): 1892–1902. doi:10.1007/s00167-016-4194-y.\n\nPMID 27295109.\n\nS2CID 25598007.\n\nhttps://en.wikipedia.org/wiki/Calcaneofibular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

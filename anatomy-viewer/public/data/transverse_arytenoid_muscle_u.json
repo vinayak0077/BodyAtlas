@@ -1,0 +1,40 @@
+{
+  "id": "transverse_arytenoid_muscle_u",
+  "name": "Transverse arytenoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "u",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "transverse_arytenoid_muscle_u",
+  "group": null,
+  "hierarchy": [
+    "Laryngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Transverse arytenoid muscle",
+  "description": "The arytenoid muscle /ærɪˈtiːnɔɪd/ is a single muscle of the larynx.\n\nIt passes from one arytenoid cartilage to the opposite arytenoid cartilage.",
+  "wiki_text": "It has oblique and transverse fibres.\n\nIt is supplied by the recurrent laryngeal nerve.\n\nIt approximates the arytenoid cartilages.\n\nContinuous electromyography may be used during neck surgeries such as thyroidectomy.\n\nStructure\n\nThe arytenoid muscle fills the posterior concave surface of the arytenoid cartilage.\n\nIt arises from the posterior surface and lateral border of one arytenoid cartilage.\n\nIt is inserted into the corresponding parts of the opposite arytenoid cartilage.\n\nIt consists of oblique and transverse fibres.\n\nNerve supply\n\nThe arytenoid muscle is supplied by the recurrent laryngeal nerve, a branch of the vagus nerve (CN X).\n\nThis is a bilateral supply.\n\nFunction\n\nThe arytenoid muscle approximates the arytenoid cartilages.\n\nThis closes the aperture of the glottis, especially at its back part to eliminate the posterior commissure of the vocal cords.\n\nClinical significance.\n\nElectromyography.\n\nFunction of the arytenoid muscle is a good method to determine function of the recurrent laryngeal nerve.\n\nContinuous electromyography of the arytenoid muscle can provide confidence to surgeons that the recurrent laryngeal nerve is not damaged during neck surgeries, such as thyroidectomy.\n\nOther animals\n\nThe arytenoid muscle is found in many animals, including dogs.",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

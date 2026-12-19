@@ -1,0 +1,32 @@
+{
+ "id": "posterior_medial_segment_of_liver_viii",
+ "name": "Posterior medial segment of liver (VIII)",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "posterior_medial_segment_of_liver_viii",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior medial segment of liver (VIII)",
+ "description": "POSTERIOR MEDIAL SEGMENT OF LIVER (VIII)\n\nIt is located above the anterior medial segment of liver (V) with which it forms the right medial division of liver.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_great_saphenous_vein_r",
+ "name": "Great saphenous vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_great_saphenous_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Great saphenous vein",
+ "description": "GREAT SAPHENOUS VEIN\n\nThe great saphenous vein (GSV, alternately \"long saphenous vein\"; ) is a large, subcutaneous, superficial vein of the leg.",
+ "wiki_text": "It is the longest vein in the body, running along the length of the lower limb, returning blood from the foot, leg and thigh to the deep femoral vein at the femoral triangle.\n\n== Structure ==\n\nThe great saphenous vein originates from where the dorsal vein of the big toe (the hallux) merges with the dorsal venous arch of the foot.\n\nAfter passing in front of the medial malleolus (where it often can be visualized and palpated), it runs up the medial side of the leg.\n\nAt the knee, it runs over the posterior border of the medial epicondyle of the femur bone.\n\nIn the proximal anterior thigh 3–4 centimetres (1.2–1.6 in) inferolateral to the pubic tubercle, the great saphenous vein dives down deep through the cribriform fascia of the saphenous opening to join the femoral vein.\n\nIt forms an arch, the saphenous arch, to join the common femoral vein in the region of the femoral triangle at the sapheno-femoral junction.\n\n=== Tributaries ===\n\nSeveral veins join the great saphenous vein, but each of them is not present in every individual.\n\nMost of them join it near its junction with the common femoral vein (CFV), at various average distances from this junction:\nAt the ankle, the great saphenous vein receives branches from the sole of the foot through the medial marginal vein; in the lower leg it anastomoses freely with the small saphenous vein, communicates by perforator veins (Cockett perforators) with the anterior and posterior tibial veins and receives many cutaneous veins; near the knee it communicates with the popliteal vein by the Boyd perforator, in the thigh it communicates with the femoral vein by perforator veins (Dodd perforator) and receives numerous tributaries; those from the medial and posterior parts of the thigh frequently unite to form a large accessory saphenous vein which joins the main vein near the sapheno-femoral junction.Near the fossa ovalis it is joined by the superficial epigastric, superficial circumflex iliac vein, and superficial external pudendal veins.\nThe thoracoepigastric vein runs along the lateral aspect of the trunk between the superficial epigastric vein below and the lateral thoracic vein above and establishes an important communication between the femoral vein and the axillary vein.\n\n== Clinical significance ==\n\nPathology of the great saphenous vein is relatively common, but in isolation typically not life-threatening.\nVaricose veins: The great saphenous vein, like other superficial veins, can become varicose; swollen, twisted and lengthened, and generally considered to be unsightly.\n\nVaricose veins are not life-threatening and various treatment options are available.\n\nHowever, when the diameter of the vein is too large for the valves within it to coapt completely, the resulting condition, chronic venous insufficiency, can result in skin color changes in the calf and ulcers that may persist for years if the vein is not ablated.\nThrombophlebitis: The GSV can thrombose.\n\nThis type of phlebitis of the GSV is usually not life-threatening in isolation; however, if the blood clot is located near the sapheno-femoral junction or near a perforator vein, a clot fragment can migrate to the deep venous system and to the pulmonary circulation.\n\nAlso it can be associated with, or progress to a deep vein thrombosis which must be treated promptly.\n\nSo a GSV thrombosis is investigated by ultrasonography to detect if these complications are present.\n\n=== Use in cardiovascular procedures ===\n\nThe vein is often removed by cardiac surgeons and used for autotransplantation in coronary artery bypass operations, when arterial grafts are not available or many grafts are required, such as in a triple bypass or quadruple bypass.\nThe great saphenous vein is the conduit of choice for vascular surgeons, when available, for performing peripheral arterial bypass operations [ see vascular bypass ].\n\nThe saphenous vein may undergo vein graft failure after engraftment, but still it has superior long-term patency compared to synthetic grafts (PTFE, PETE (Dacron)), human umbilical vein grafts or biosynthetic grafts [Omniflow].\n\nOften, it is used in situ (in place), after tying off smaller tributaries and destruction of the venous valves with a device called valvulotome, e.g.\n\nLeMaitre's valvulotome.\nRemoval of the saphenous vein will not hinder normal circulation in the leg.\n\nThe blood that previously flowed through the saphenous vein will change its course of travel.\n\nThis is known as collateral circulation.\nThe saphenous nerve is a branch of the femoral nerve that runs with the great saphenous vein and can be damaged in surgery on the vein.\n\n=== Use in emergency medicine ===\n\nWhen emergency resuscitation with fluids is necessary, and standard intravenous access cannot be achieved due to venous collapse, saphenous vein cutdown may be utilized.\n\n== Etymology ==\n\nThe terms \"saphaina\" (Greek, meaning \"manifest\", \"to be clearly seen\") and \"safoon\" (Hebrew, \"שָׂפוּן\" meaning \"hidden/covered\") as well as \"safin\" (Arabic, \"صَافِن\" meaning \"deep/embedded\") have been claimed as the origin for the word \"saphenous\".\n\nhttps://en.wikipedia.org/wiki/Great_saphenous_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

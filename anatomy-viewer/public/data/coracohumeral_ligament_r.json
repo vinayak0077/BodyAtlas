@@ -1,0 +1,32 @@
+{
+ "id": "coracohumeral_ligament_r",
+ "name": "Coracohumeral ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "coracohumeral_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Coracohumeral ligament",
+ "description": "CORACOHUMERAL LIGAMENT\n\nThe coracohumeral ligament is a broad ligament which strengthens the upper part of the capsule of the shoulder joint.",
+ "wiki_text": "It arises from the lateral border of the coracoid process, and passes obliquely downwards and laterally to the front of the greater tubercle of the humerus, blending with the tendon of the supraspinatus muscle.\n\nIt also blends with the subscapularis muscle.\n\nIt has two bands, anterior and posterior, that insert into the lesser and greater tubercles of the humerus respectively.\n\nThis ligament is intimately united to the capsule by its posterior and lower border, but its anterior and upper border presents a free edge, which overlaps the capsule.\n\nhttps://en.wikipedia.org/wiki/Coracohumeral_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

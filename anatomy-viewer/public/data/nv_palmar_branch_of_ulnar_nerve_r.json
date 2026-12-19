@@ -1,0 +1,32 @@
+{
+ "id": "nv_palmar_branch_of_ulnar_nerve_r",
+ "name": "Palmar branch of ulnar nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_palmar_branch_of_ulnar_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Palmar branch of ulnar nerve",
+ "description": "PALMAR BRANCH OF ULNAR NERVE\n\nThe palmar branch of the ulnar nerve arises about five cm proximal to the wrist from where the ulnar nerve splits into palmar and dorsal branches.",
+ "wiki_text": "It supplies sensory innervation to a small area in the palmar surface of the wrist.\n\nThe palmar branch represents the continuation of the ulnar nerve as it crosses the flexor retinaculum of the hand on the lateral side of the pisiform bone, medial to and a little behind the ulnar artery.\n\nSome sources state that it ends by dividing into a superficial and a deep branch.\n\n(Other sources state that the superficial branch of ulnar nerve and deep branch of ulnar nerve are the terminal branches of the ulnar nerve itself.)\n\nhttps://en.wikipedia.org/wiki/Palmar_branch_of_ulnar_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

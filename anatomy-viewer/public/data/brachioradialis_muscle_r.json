@@ -1,0 +1,51 @@
+{
+  "id": "brachioradialis_muscle_r",
+  "name": "Brachioradialis muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "brachioradialis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial part of posterior compartment of forearm",
+    "Posterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Brachioradialis muscle",
+  "description": "BRACHIORADIALIS (MUSCLE)\n\nThe brachioradialis is a muscle of the forearm that flexes the forearm at the elbow.",
+  "wiki_text": "It is also capable of both pronation and supination, depending on the position of the forearm.\n\nIt is attached to the distal styloid process of the radius by way of the brachioradialis tendon, and to the lateral supracondylar ridge of the humerus.\n\n== Structure ==\n\nThe brachioradialis is a superficial, fusiform muscle on the lateral side of the forearm.\n\nIt originates proximally on the lateral supracondylar ridge of the humerus.\n\nIt inserts distally on the radius, at the base of its styloid process.\n\nNear the elbow, it forms the lateral limit of the cubital fossa, or elbow pit.\n\n=== Nerve supply ===\n\nDespite the bulk of the muscle body being visible from the anterior aspect of the forearm, the brachioradialis is a posterior compartment muscle and consequently is innervated by the radial nerve.\n\nOf the muscles that receive innervation from the radial nerve, it is one of only four that receive input directly from the radial nerve.\n\nThe other three are the triceps, anconeus, and extensor carpi radialis longus. (All other posterior compartment muscles that receive radial innervation are supplied by the deep branch of the radial nerve.)\n\n== Function ==\n\nThe brachioradialis flexes the forearm at the elbow.\n\nWhen the forearm is pronated, the brachioradialis tends to supinate as it flexes.\n\nIn a supinated position, it tends to pronate as it flexes.\n\nThis also assists the biceps brachii.The brachioradialis is a stronger elbow flexor when the forearm is in a midposition between supination and pronation at the radioulnar joint.\n\nWhen pronated, the brachioradialis is more active during elbow flexion since the biceps brachii is in a mechanical disadvantage.\n\nWith the insertion of the muscle so far from the fulcrum of the elbow, the brachioradialis does not generate as much joint torque as the brachialis or the biceps.\n\nIt is effective mainly when those muscles have already partially flexed at the elbow.\n\nThe brachioradialis flexes the forearm at the elbow, especially when quick movement is required and when a weight is lifted during slow flexion of the forearm.\n\nThe muscle is used to stabilize the elbow during rapid flexion and extension while in a midposition, such as in hammering.\n\nThe brachioradialis is synergistic with the brachialis and biceps brachii; the triceps brachii and anconeus are antagonistic.\n\nhttps://en.wikipedia.org/wiki/Brachioradialis",
+  "origin": [
+    "Humerus"
+  ],
+  "insertion": [
+    "Radius"
+  ],
+  "origin_markers": [
+    "brachioradialis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "brachioradialis_muscle__insertion_r"
+  ],
+  "function": "Bends the elbow, and works best when the forearm is held with the thumb pointing up.",
+  "nerve_supply": "Radial nerve (C5-C6).",
+  "blood_supply": "Radial recurrent artery.",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humerus_r",
+    "radius_r"
+  ],
+  "what_you_feel": "The rounded bulge on the thumb side of the forearm just below the elbow when you bend the elbow against resistance with the thumb up.",
+  "clinical_notes": "Tapping its tendon near the wrist is used to test the brachioradialis reflex (C5-C6).",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

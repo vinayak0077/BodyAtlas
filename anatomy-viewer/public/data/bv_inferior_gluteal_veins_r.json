@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_gluteal_veins_r",
+ "name": "Inferior gluteal veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_gluteal_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior gluteal veins",
+ "description": "INFERIOR GLUTEAL VEINS\n\nThe inferior gluteal veins (sciatic veins), or venae comitantes of the inferior gluteal artery, begin on the upper part of the back of the thigh, where they anastomose with the medial femoral circumflex and first perforating veins.\nThey enter the pelvis through the lower part of the greater sciatic foramen and join to form a single stem which opens into the lower part of the internal iliac vein.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Inferior_gluteal_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

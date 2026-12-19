@@ -1,0 +1,40 @@
+{
+  "id": "inferior_rectus_muscle_r",
+  "name": "Inferior rectus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "inferior_rectus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Inferior rectus muscle",
+  "description": "The inferior rectus muscle is a muscle in the orbit near the eye.\n\nIt is one of the four recti muscles in the group of extraocular muscles.",
+  "wiki_text": "It originates from the common tendinous ring, and inserts into the anteroinferior surface of the eye.\n\nIt depresses the eye (downwards).\n\n== Structure ==\n\nThe inferior rectus muscle originates from the common tendinous ring (annulus of Zinn).\n\nIt inserts into the anteroinferior surface of the eye.\n\nThis insertion has a width of around 10.5 mm.\n\nIt is around 7 mm from the corneal limbus.\n\n=== Blood supply ===\n\nThe inferior rectus muscle is supplied by an inferior muscular branch of the ophthalmic artery.\n\nIt may also be supplied by a branch of the infraorbital artery.\n\nIt is drained by the corresponding veins: the inferior muscular branch of the ophthalmic vein, and sometimes a branch of the infraorbital vein.\n\n=== Nerve supply ===\n\nThe inferior rectus muscle is supplied by the inferior division of the oculomotor nerve (III).\n\n=== Development ===\n\nThe inferior rectus muscle develops from the embryonic mesoderm in the orbit of the skull.\n\nThis is similar to the other extraocular muscles.\n\n=== Relations ===\n\nThe insertion of the inferior rectus muscle is around 6 mm from the insertion of the medial rectus muscle, and around 8 mm from the insertion of the lateral rectus muscle.\n\nA parasympathetic branch that supplies the ciliary muscles of the pupil passes close to the inferior rectus muscle.\n\n=== Variation ===\n\nVery rarely, the inferior rectus muscle may be congenitally absent.\n\nThis may cause inferior rectus palsy, where the eye cannot be depressed.\n\n== Function ==\n\nThe inferior rectus muscle depresses, adducts, and helps extort the eye.\n\nIt is the only muscle that is capable of depressing the pupil when it is in a fully abducted position.\n\n== Clinical significance ==\n\n=== Strabismus ===\n\nIf the inferior rectus muscle is damaged, weak, or paralysed, this can cause strabismus.\n\nThis can lead to elevation of the eye, as the superior rectus muscle remains stronger.\n\nFor minor cases, prism glasses can be used to gradually realign the eye.\n\nAlternatively for serious cases, it may be surgically corrected by slightly weakening the superior rectus muscle (opposite) - this reduces the elevation of the eye, and corrects the strabismus.\n\nThis procedure may lead to overcorrection of the strabismus, but is otherwise generally successful.\n\n=== Surgery ===\n\nAny surgery on the inferior rectus muscle may damage the parasympathetic branches to the ciliary muscles of the pupil.\n\nThis may cause problems with control of the pupil.\n\nNearby blood vessels and nerves may also be damaged.\n\nhttps://en.wikipedia.org/wiki/Inferior_rectus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

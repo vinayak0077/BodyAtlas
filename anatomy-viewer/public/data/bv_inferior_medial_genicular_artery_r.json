@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_medial_genicular_artery_r",
+ "name": "Inferior medial genicular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_medial_genicular_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior medial genicular artery",
+ "description": "INFERIOR MEDIAL GENICULAR ARTERY\n\nThe inferior medial genicular is an artery of the leg.",
+ "wiki_text": "== Course ==\n\nIt first descends along the upper margin of the popliteus, to which it gives branches; it then passes below the medial condyle of the tibia, beneath the tibial collateral ligament, at the anterior border of which it ascends to the front and medial side of the joint, to supply the upper end of the tibia and the knee-joint, anastomosing with the lateral inferior and medial superior genicular arteries.\n\nhttps://en.wikipedia.org/wiki/Medial_inferior_genicular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

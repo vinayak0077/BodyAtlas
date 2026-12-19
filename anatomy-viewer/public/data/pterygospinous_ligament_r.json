@@ -1,0 +1,32 @@
+{
+ "id": "pterygospinous_ligament_r",
+ "name": "Pterygospinous ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "pterygospinous_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Pterygospinous ligament",
+ "description": "PTERYGOSPINOUS LIGAMENT\n\nThe pterygospinous ligament stretches from the upper part of the posterior border of the lateral pterygoid plate to the spinous process of the sphenoid.",
+ "wiki_text": "== Structure ==\n\n=== Variation ===\n\nIt occasionally ossifies, and in such cases, between its upper border and the base of the skull, a foramen is formed - pterygospinous foramen (Civinini) which transmits the branches of the mandibular nerve to the muscles of mastication.\n\nhttps://en.wikipedia.org/wiki/Pterygospinous_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

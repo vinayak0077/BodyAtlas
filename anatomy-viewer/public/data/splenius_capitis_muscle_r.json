@@ -1,0 +1,40 @@
+{
+  "id": "splenius_capitis_muscle_r",
+  "name": "Splenius capitis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "splenius_capitis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Splenius muscles",
+    "Spinotransversales muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Splenius capitis muscle",
+  "description": "The splenius capitis (from Greek spléníon 'bandage', and Latin caput 'head') is a broad, straplike muscle in the back of the neck.\n\nIt pulls on the base of the skull from the vertebrae in the neck and upper thorax.",
+  "wiki_text": "It is involved in movements such as shaking the head.\n\n== Structure ==\n\nIt arises from the lower half of the nuchal ligament, from the spinous process of the seventh cervical vertebra, and from the spinous processes of the upper three or four thoracic vertebrae.\n\nThe fibers of the muscle are directed upward and laterally and are inserted, under cover of the sternocleidomastoideus, into the mastoid process of the temporal bone, and into the rough surface on the occipital bone just below the lateral third of the superior nuchal line.\n\nThe splenius capitis is deep to sternocleidomastoideus at the mastoid process, and to the trapezius for its lower portion.\n\nIt is one of the muscles that forms the floor of the posterior triangle of the neck.\n\nThe splenius capitis muscle is innervated by the posterior ramus of spinal nerves C3 and C4.\n\n== Function ==\n\nThe splenius capitis muscle is a prime mover for head extension.\n\nThe splenius capitis can also allow lateral flexion and rotation of the cervical spine.\n\nhttps://en.wikipedia.org/wiki/Splenius_capitis_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

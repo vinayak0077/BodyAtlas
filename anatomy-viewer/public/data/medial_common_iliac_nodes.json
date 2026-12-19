@@ -1,0 +1,32 @@
+{
+ "id": "medial_common_iliac_nodes",
+ "name": "Medial common iliac nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "medial_common_iliac_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Medial common iliac nodes",
+ "description": "MEDIAL COMMON ILIAC NODES\n\nThose of the common iliac nodes located on the medial side of the vascular axis.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

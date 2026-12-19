@@ -1,0 +1,32 @@
+{
+ "id": "intermediate_lumbar_nodes",
+ "name": "Intermediate lumbar nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "intermediate_lumbar_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Intermediate lumbar nodes",
+ "description": "INTERMEDIATE LUMBAR NODES\n\nBetween the aorta and the inferior vena cava.",
+ "wiki_text": "Around the inferior vena cava.\n\nTheir first function is to be a second relay for the lymph nodes located more caudally.\n\nSecondly, they constitute a first relay for the draining of the suprarenal glands , kidneys, ureters, testis, ovaries, uterine tubes, uterine fundus and abdominal wall.\n\nFeneis 306.7",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

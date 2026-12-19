@@ -1,0 +1,38 @@
+{
+  "id": "malleus_r",
+  "name": "Malleus",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "malleus_r",
+  "group": null,
+  "hierarchy": [
+    "Auditory ossicles",
+    "Skeletal system"
+  ],
+  "text_from": "Malleus",
+  "description": "The malleus, or hammer, is a hammer-shaped small bone or ossicle of the middle ear.\n\nIt connects with the incus, and is attached to the inner surface of the eardrum. The word is Latin for 'hammer' or 'mallet'.",
+  "wiki_text": "It transmits the sound vibrations from the eardrum to the incus (anvil).\n\n===Structure===\n\nSee also: Ossicles\n\nThe malleus is a bone situated in the middle ear.\n\nIt is the first of the three ossicles, and attached to the tympanic membrane.\n\nThe head of the malleus is the large protruding section, which attaches to the incus.\n\nThe head connects to the neck of malleus.\n\nThe bone continues as the handle (or manubrium) of malleus, which connects to the tympanic membrane.\n\nBetween the neck and handle of the malleus, lateral and anterior processes emerge from the bone.\n\nThe bone is oriented so that the head is superior and the handle is inferior.\n\n===Development===\n\nEmbryologically, the malleus is derived from the first pharyngeal arch along with the incus.\n\nIt grows from Meckel's cartilage.\n\n===Function===\n\nMain article: Hearing\n\nThe malleus is one of three ossicles in the middle ear which transmit sound from the tympanic membrane (ear drum) to the inner ear.\n\nThe malleus receives vibrations from the tympanic membrane and transmits this to the incus.\n\n===Clinical significance===\n\nThe malleus may be palpated by surgeons during ear surgery. It may become fixed in place due to surgical complications, causing hearing loss.\n\nThis may be corrected with further surgery.\n\n===History===\n\nSeveral sources attribute the discovery of the malleus to the anatomist and philosopher Alessandro Achillini.\n\nThe first brief written description of the malleus was by Berengario da Carpi in his Commentaria super anatomia Mundini (1521).\n\nNiccolo Massa's Liber introductorius anatomiae described the malleus in slightly more detail and likened both it and the incus to little hammers terming them malleoli.\n\n===Other animals===\n\nThe malleus is unique to mammals, and evolved from a lower jaw bone in basal amniotes called the articular, which still forms part of the jaw joint in reptiles and birds.\n\nhttps://en.wikipedia.org/wiki/Malleus",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

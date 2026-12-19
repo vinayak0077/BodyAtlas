@@ -1,0 +1,51 @@
+{
+  "id": "long_head_of_biceps_femoris_r",
+  "name": "Long head of biceps femoris",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "long_head_of_biceps_femoris_r",
+  "group": null,
+  "hierarchy": [
+    "Posterior compartment of thigh",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Long head of biceps femoris",
+  "description": "BICEPS FEMORIS MUSCLE\n\nThe biceps femoris is a muscle of the thigh located to the posterior, or back.",
+  "wiki_text": "As its name implies, it has two parts, one of which (the long head) forms part of the hamstrings muscle group.\n\n== Structure ==\n\nIt has two heads of origin:\n\nthe long head arises from the lower and inner impression on the posterior part of the tuberosity of the ischium.\n\nThis is a common tendon origin with the semitendinosus muscle, and from the lower part of the sacrotuberous ligament.\n\nThe short head, arises from the lateral lip of the linea aspera, between the adductor magnus and vastus lateralis extending up almost as high as the insertion of the gluteus maximus, from the lateral prolongation of the linea aspera to within 5 cm. of the lateral condyle; and from the lateral intermuscular septum.\n\nThe two muscle heads joint together distally and unite in an intricate fashion.\n\nThe fibers of the long head form a fusiform belly, which passes obliquely downward and lateralward across the sciatic nerve to end in an aponeurosis which covers the posterior surface of the muscle and receives the fibers of the short head.\n\nInferiorly, the aponeurosis condenses to form a tendon which predominantly inserts onto the lateral side of the head of the fibula.\n\nThere is a second small insertional attachment by a small tendon slip into the lateral condyle of the tibia.\n\nAt its insertion the tendon divides into two portions, which embrace the fibular collateral ligament of the knee-joint.\n\nTogether, this joining of tendons is commonly referred to as the conjoined tendon of the knee.From the posterior border of the tendon a thin expansion is given off to the fascia of the leg.\n\nThe tendon of insertion of this muscle forms the lateral hamstring; the common fibular (peroneal) nerve descends along its medial border.\n\n=== Variations ===\n\nThe short head may be absent; additional heads may arise from the ischial tuberosity, the linea aspera, the medial supracondylar ridge of the femur, or from various other parts.\n\nThe tendon of insertion may be attached to the Iliotibial band and to retinacular fibers of the lateral joint capsule.\n\nA slip may pass to the gastrocnemius.\n\n=== Innervation ===\n\nIt is a composite muscle as the short head of the biceps femoris develops in the flexor compartment of the thigh and is thus innervated by common fibular branch of the sciatic nerve (L5, S1), while the long head is innervated by the tibial branch of the sciatic nerve (L5, S1).\n\n=== Blood supply ===\n\nThe muscle's vascular supply is derived from the anastomoses of several arteries: the perforating branches of the profunda femoris artery, the inferior gluteal artery, and the popliteal artery.\n\n== Function ==\n\nBoth heads of the biceps femoris perform knee flexion.\n\nSince the long head originates in the pelvis it is involved in hip extension.\n\nThe long head of the biceps femoris is a weaker knee flexor when the hip is extended (because of active insufficiency).\n\nFor the same reason the long head is a weaker hip extender when the knee is flexed.\n\nWhen the knee is semi-flexed, the biceps femoris in consequence of its oblique direction rotates the leg slightly outward.\n\n== Clinical significance ==\n\nAvulsion of the biceps femoris tendon is common in sports that require explosive bending of the knee as seen in sprinting.\n\nhttps://en.wikipedia.org/wiki/Biceps_femoris_muscle",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Fibula"
+  ],
+  "origin_markers": [
+    "long_head_of_biceps_femoris__origin_r"
+  ],
+  "insertion_markers": [
+    "biceps_femoris_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fibula_r",
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

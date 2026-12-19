@@ -1,0 +1,32 @@
+{
+ "id": "nv_posterior_interosseous_nerve_of_forearm_l",
+ "name": "Posterior interosseous nerve of forearm",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_posterior_interosseous_nerve_of_forearm_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior interosseous nerve of forearm",
+ "description": "POSTERIOR INTEROSSEOUS NERVE (OF FOREARM)\n\nThe posterior interosseous nerve (or dorsal interosseous nerve) is a nerve in the forearm.",
+ "wiki_text": "It is the continuation of the deep branch of the radial nerve, after this has crossed the supinator muscle.\n\nIt is considerably diminished in size compared to the deep branch of the radial nerve.\n\nThe nerve fibers originate from cervical segments C7 and C8.\n\n== Structure ==\n\n=== Course ===\n\nIt descends along the interosseous membrane, anterior to the extensor pollicis longus muscle, to the back of the carpus, where it presents a gangliform enlargement from which filaments are distributed to the ligaments and articulations of the carpus.\n\n=== Supply ===\n\nThe posterior interosseous nerve supplies all the muscles of the posterior compartment of the forearm, except anconeus muscle, brachioradialis muscle, and extensor carpi radialis longus muscle.\n\nIn other words, it supplies the following muscles:\n\n-Extensor carpi radialis brevis muscle — deep branch of radial nerve\n-Extensor digitorum muscle\n-Extensor digiti minimi muscle\n-Extensor carpi ulnaris muscle\n-Supinator muscle — deep branch of radial nerve\n-Abductor pollicis longus muscle\n-Extensor pollicis brevis muscle\n-Extensor pollicis longus muscle\n-Extensor indicis muscle\n\nThe posterior interosseous nerve provides proprioception to the joint capsule of the distal radioulnar articulation, but not pain sensation.\n\n== Clinical significance ==\n\nThe posterior interosseous nerve may be entrapped at the arcade of Frohse, which is part of the supinator muscle.\n\nThis nerve can be injured in Monteggia fracture due to dislocation of the proximal head of radius bone.\n\nPosterior interosseous neuropathy is purely a motor syndrome resulting in finger drop due to no extension of IP joints and radial wrist deviation on extension.\n\nhttps://en.wikipedia.org/wiki/Posterior_interosseous_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

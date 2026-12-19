@@ -1,0 +1,32 @@
+{
+ "id": "bv_deep_cervical_artery_r",
+ "name": "Deep cervical artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_deep_cervical_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep cervical artery",
+ "description": "DEEP CERVICAL ARTERY\n\nThe deep cervical artery (Profunda cervicalis) is an artery of the neck.",
+ "wiki_text": "== Course ==\n\nIt arises, in most cases, from the costocervical trunk, and is analogous to the posterior branch of an aortic intercostal artery: occasionally it is a separate branch from the subclavian artery.\nPassing backward, above the eighth cervical nerve and between the transverse process of the seventh cervical vertebra and the neck of the first rib, it runs up the back of the neck, between the semispinalis capitis and semispinalis cervicis, as high as the axis vertebra, supplying these and adjacent muscles, and anastomosing with the deep division of the descending branch of the occipital, and with branches of the vertebral.\nIt gives off a spinal twig which enters the canal through the intervertebral foramen between the seventh cervical and first thoracic vertebrae.\n\nhttps://en.wikipedia.org/wiki/Deep_cervical_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

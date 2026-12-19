@@ -1,0 +1,38 @@
+{
+  "id": "medial_femoral_intermuscular_septum_r",
+  "name": "Medial femoral intermuscular septum",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "medial_femoral_intermuscular_septum_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of lower limb",
+    "Fasciae"
+  ],
+  "text_from": null,
+  "description": "",
+  "wiki_text": "",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

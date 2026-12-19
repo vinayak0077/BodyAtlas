@@ -1,0 +1,32 @@
+{
+ "id": "lateral_axillary_nodes_r",
+ "name": "Lateral axillary nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "lateral_axillary_nodes_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral axillary nodes",
+ "description": "LATERAL AXILLARY NODES\n\nA brachial lymph nodes (or lateral group) are group of four to six lymph nodes which lies in relation to the medial and posterior aspects of the axillary vein; the afferents of these glands drain the whole arm with the exception of that portion whose vessels accompany the cephalic vein.",
+ "wiki_text": "The efferent vessels pass partly to the central and subclavicular groups of axillary glands and partly to the inferior deep cervical glands.\n\nhttps://en.wikipedia.org/wiki/Brachial_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

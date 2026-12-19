@@ -1,0 +1,32 @@
+{
+ "id": "bv_median_sacral_artery",
+ "name": "Median sacral artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_median_sacral_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Median sacral artery",
+ "description": "MEDIAN SACRAL ARTERY\n\nThe median sacral artery (or middle sacral artery) is a small artery that arises posterior to the abdominal aorta and superior to its bifurcation.",
+ "wiki_text": "== Structure ==\n\nThe median sacral artery arises from the abdominal aorta at the level of the bottom quarter of the third lumbar vertebra.\n\nIt descends in the middle line in front of the fourth and fifth lumbar vertebrae, the sacrum and coccyx, ending in the glomus coccygeum (coccygeal gland).\n\nMinute branches pass from it, to the posterior surface of the rectum.\n\nOn the last lumbar vertebra it anastomoses with the lumbar branch of the iliolumbar artery; in front of the sacrum it anastomoses with the lateral sacral arteries, sending offshoots into the anterior sacral foramina.\n\nIt is crossed by the left common iliac vein and accompanied by a pair of venae comitantes; these unite to form a single vessel that opens into the left common iliac vein.\n\n=== Development ===\n\nThe median sacral artery is morphologically the direct continuation of the abdominal aorta.\n\nIt is vestigial in humans, but large in animals with tails, such as the crocodile.\n\nhttps://en.wikipedia.org/wiki/Median_sacral_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

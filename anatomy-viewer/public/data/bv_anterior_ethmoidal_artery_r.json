@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_ethmoidal_artery_r",
+ "name": "Anterior ethmoidal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_ethmoidal_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior ethmoidal artery",
+ "description": "ANTERIOR ETHMOIDAL ARTERY\n\nThe anterior ethmoidal artery, is a branch of the ophthalmic artery in the orbit.",
+ "wiki_text": "It exits the orbit through the anterior ethmoidal foramen.\n\nThe posterior ethmoidal artery is posterior to it.\n\n== Structure ==\n\nThe anterior ethmoidal artery branches from the ophthalmic artery distal to the posterior ethmoidal artery.\n\nIt travels with the anterior ethmoidal nerve to exit the medial wall of the orbit at the anterior ethmoidal foramen.\n\nIt then travels through the anterior ethmoidal canal and gives branches which supply the frontal sinus and anterior and middle ethmoid air cells.\n\nFollowing which, it enters the anterior cranial fossa where it bifurcates into a meningeal branch and nasal branch. \nThe nasal branch travels through cribriform plate to enter the nasal cavity and runs in a groove on the deep surface of the nasal bone.\n\nHere it bifurcates into a medial and lateral branch.\n\nThe lateral branch supplies blood to the lateral wall of the nasal cavity and the medial branch to the nasal septum.\n\nA terminal branch of the lateral branch, called the external nasal branch passes between the nasal bone and the nasal cartilage to supply the skin of the nose.\n\n== Branches ==\n\nbranches to ethmoid air cells and frontal sinus\nmeningeal branch (supplies some dura mater of anterior cranial fossa, has been called the anterior falx/falcine artery)\nnasal branches (travel through cribriform foramina to enter the nasal cavity)\nlateral nasal branch (supplies lateral wall of nasal cavity)\nexternal nasal branch (supplies skin of nose)\nmedial nasal branch (supplies nasal septum)\n\nhttps://en.wikipedia.org/wiki/Anterior_ethmoidal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

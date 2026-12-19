@@ -1,0 +1,48 @@
+{
+  "id": "coracobrachialis_muscle_r",
+  "name": "Coracobrachialis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "upper limb",
+  "file": "arm_muscles_deep.glb",
+  "node": "coracobrachialis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior compartment of arm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Coracobrachialis muscle",
+  "description": "The coracobrachialis muscle is the smallest of the three muscles that attach to the coracoid process of the scapula.\n\n(The other two muscles are pectoralis minor and the short head of the biceps brachii.)",
+  "wiki_text": "It is situated at the upper and medial part of the arm.\n\n== Structure ==\n\nCoracobrachialis muscle arises from the apex of the coracoid process, in common with the short head of the biceps brachii, and from the intermuscular septum between the two muscles.\n\nIt is inserted by means of a flat tendon into an impression at the middle of the medial surface and border of the body of the humerus (shaft of the humerus) between the origins of the triceps brachii and brachialis.\n\n=== Innervation ===\n\nCoracobrachialis muscle is perforated by and innervated by the musculocutaneous nerve, which arises from the anterior division of the upper trunk (C5, C6) and middle trunk (C7) of the brachial plexus.\n\n=== Development ===\n\n=== Variation ===\n\n== Function ==\n\nThe action of the coracobrachialis is to flex and adduct the arm at the glenohumeral joint (shoulder joint).\n\nAlso, the coracobrachialis resists deviation of the arm from the frontal plane during abduction.\n\nTherefore, the contraction of the coracobrachialis leads to two distinct movements at the shoulder joint.\n\nIt both draws the humerus forward, causing flexion of the arm, and draws the humerus toward the torso, causing adduction of the arm.\n\nTo a smaller extent, it also turns the humerus inwards, causing internal rotation.\n\nAnother important function of the coracobrachialis is the stabilization of the humeral head within the shoulder joint, especially when the arm is hanging freely at a person's side.\n\n== Clinical significance ==\n\nThe overuse of the coracobrachialis can lead to stiffening of the muscle.\n\nCommon causes of injury include chest workouts or activities that require one to press the arm very tight towards the body, e.g. work on the rings in gymnastics.\n\nSymptoms of overuse or injury are pain in the arm and shoulder, radiating down to the back of the hand.\n\nIn more severe cases, the musculocutaneous nerve can get trapped, causing disturbances in sensation to the skin on the radial part of the forearm and weakened flexion of the elbow, as the nerve also supplies the biceps brachii and brachialis muscles.\n\nActual rupture to the coracobrachialis muscle is extremely rare.\n\nVery few case reports exist in the literature, and it is reported to be caused by direct trauma to the contracted muscle.\n\nAvulsion of the muscle's origin from the coracoid as a result of indirect forces is even more unusual.\n\nhttps://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [
+    "Humerus"
+  ],
+  "origin_markers": [
+    "coracobrachialis_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "Lifts the arm forward and pulls it in toward the body at the shoulder.",
+  "nerve_supply": "Musculocutaneous nerve (C5-C7).",
+  "blood_supply": "Muscular branches of the brachial artery.",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "scapula_r"
+  ],
+  "what_you_feel": "Hard to feel on its own. It lies on the inner side of the upper arm, just in front of the armpit fold.",
+  "clinical_notes": "The musculocutaneous nerve passes through this muscle, which makes it a useful landmark for finding that nerve.",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

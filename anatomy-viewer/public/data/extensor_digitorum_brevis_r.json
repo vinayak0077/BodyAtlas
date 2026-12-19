@@ -1,0 +1,52 @@
+{
+  "id": "extensor_digitorum_brevis_r",
+  "name": "Extensor digitorum brevis",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "extensor_digitorum_brevis_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of foot",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Extensor digitorum brevis",
+  "description": "The extensor digitorum brevis muscle (sometimes EDB) is a muscle on the upper surface of the foot that helps extend digits 2 through 4.\n\n== Structure ==",
+  "wiki_text": "The muscle originates from the forepart of the upper and lateral surface of the calcaneus (in front of the groove for the peroneus brevis tendon), from the interosseous talocalcaneal ligament and the stem of the inferior extensor retinaculum.\n\nThe fibres pass obliquely forwards and medially across the dorsum of the foot and end in four tendons.\n\nThe medial part of the muscle, also known as extensor hallucis brevis, ends in a tendon which crosses the dorsalis pedis artery and inserts into the dorsal surface of the base of the proximal phalanx of the great toe.\n\nThe other three tendons insert into the lateral sides of the tendons of extensor digitorum longus for the second, third and fourth toes.\n\n=== Nerve supply ===\n\nNerve supply: lateral terminal branch of Deep Peroneal Nerve (deep fibular nerve) (proximal sciatic branches L4-L5, but most clinically relevant L5 with L4/L5 spinal disc herniation causing L5 lesion).\n\nSame innervation of Extensor Hallucis Brevis\n\n== Function ==\n\nExtensor digitorum brevis extends the first four digits at the metatarsophalangeal joint and assists in extending the second, third and fourth digits at the interphalangeal joint.\n\nThe fifth digit, lacking any insertion from extensor digitorum brevis, can only be raised by the long extensor.\n\nhttps://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle",
+  "origin": [],
+  "insertion": [
+    "Middle phalanx of fourth finger of foot",
+    "Middle phalanx of second finger of foot",
+    "Middle phalanx of third finger of foot"
+  ],
+  "origin_markers": [],
+  "insertion_markers": [
+    "extensor_digitorum_brevis__insertion_r",
+    "extensor_digitorum_brevis__insertion1_r",
+    "extensor_digitorum_brevis__insertion2_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "middle_phalanx_of_fourth_finger_of_foot_r",
+    "middle_phalanx_of_second_finger_of_foot_r",
+    "middle_phalanx_of_third_finger_of_foot_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

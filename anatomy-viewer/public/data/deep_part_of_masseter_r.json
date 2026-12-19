@@ -1,0 +1,54 @@
+{
+  "id": "deep_part_of_masseter_r",
+  "name": "Deep part of masseter",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "deep_part_of_masseter_r",
+  "group": null,
+  "hierarchy": [
+    "Masticatory muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Deep part of masseter",
+  "description": "DEEP PART OF MASSETER MUSCLE\n\nIn human anatomy, the masseter is one of the muscles of mastication.",
+  "wiki_text": "Found only in mammals, it is particularly powerful in herbivores to facilitate chewing of plant matter.\n\nThe most obvious muscle of mastication is the masseter muscle, since it is the most superficial and one of the strongest.\n\n== Structure ==\n\nThe masseter is a thick, somewhat quadrilateral muscle, consisting of two heads, superficial and deep.\n\nThe fibers of the two heads are continuous at their insertion.\n\n=== Deep head ===\n\nThe deep head is much smaller, and more muscular in texture. It arises from the posterior third of the lower border and from the whole of the medial surface of the zygomatic arch.\n\nIts fibers pass downward and forward, to be inserted into the upper half of the ramus as high as the coronoid process of the mandible.\n\nThe deep head of the muscle is partly concealed, anteriorly, by the superficial portion. Posteriorly, it is covered by the parotid gland.\n\n=== Innervation ===\n\nAlong with the other three muscles of mastication (temporalis, medial pterygoid, and lateral pterygoid), the masseter is innervated by the anterior division of the mandibular division (V3) of the trigeminal nerve.\n\nThe innervation pathway is:\n\ngyrus precentralis  > genu capsula interna > nucleus motorius nervi trigemini > nervus trigeminus > nervus mandibularis > musculus masseter.\n\n== Function ==\n\nThe action of the muscle during bilateral contraction of the entire muscle is to elevate the mandible, raising the lower jaw.\n\nElevation of the mandible occurs during the closing of the jaws.\n\nThe masseter parallels the medial pterygoid muscle, but it is stronger and superficial fibres can cause protrusion.\n\n== Clinical significance ==\n\n=== Examination ===\n\nTo perform an extraoral examination, stand near the patient and visually inspect and bilaterally palpate the muscle.\n\nPlace the fingers of each hand over the muscle and ask the patient to clench his or her teeth several times.\n\n=== Pathology ===\n\nThe masseter muscle can become enlarged in patients who habitually clench or grind (with bruxism) their teeth and even in those who constantly chew gum.\n\nThis masseteric hypertrophy is asymptomatic and soft; it is usually bilateral but can be unilateral.\n\nEven if the hypertrophy is bilateral, asymmetry of the face may still occur due to unequal enlargement of the muscles.\n\nThis extraoral enlargement may be confused with parotid salivary gland disease, dental infections, and maxillofacial neoplasms.\n\nHowever, no other signs are present except those involved in changes in occlusion intraorally such as pain, and the enlargement corresponds with the outline of the muscle.\n\nMost patients seek medical attention because of comments about facial appearance, and this situation may be associated with further pathology of the temporomandibular joint.\n\nFinally, the muscle undergoes spasm with malignant hyperthermia as do other skeletal muscles, but this one is easily noted, since it is on the face.\n\nhttps://en.wikipedia.org/wiki/Masseter_muscle",
+  "origin": [
+    "Temporal bone",
+    "Zygomatic bone"
+  ],
+  "insertion": [
+    "Mandible"
+  ],
+  "origin_markers": [
+    "masseter__origin_r",
+    "masseter__origin1_r"
+  ],
+  "insertion_markers": [
+    "masseter__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "mandible_u",
+    "temporal_bone_r",
+    "zygomatic_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

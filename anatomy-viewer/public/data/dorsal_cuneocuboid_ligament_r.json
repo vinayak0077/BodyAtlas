@@ -1,0 +1,32 @@
+{
+ "id": "dorsal_cuneocuboid_ligament_r",
+ "name": "Dorsal cuneocuboid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "dorsal_cuneocuboid_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal cuneocuboid ligament",
+ "description": "DORSAL CUNEOCUBOID LIGAMENT\n\nThe dorsal cuneocuboid ligament consists of fibrous bands that connect the dorsal surfaces of the cuboid and lateral surfaces of the cuneiform bones.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_cuneocuboid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

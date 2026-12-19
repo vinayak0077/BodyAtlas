@@ -1,0 +1,32 @@
+{
+ "id": "bv_facial_vein_l",
+ "name": "Facial vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_facial_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Facial vein",
+ "description": "FACIAL VEIN\n\nThe facial vein (or anterior facial vein) is a relatively large vein in the human face.",
+ "wiki_text": "It commences at the side of the root of the nose and is a direct continuation of the angular vein where it also receives a small nasal branch.\n\nIt lies behind the facial artery and follows a less tortuous course.\n\nIt receives blood from the external palatine vein before it either joins the anterior branch of the retromandibular vein to form the common facial vein, or drains directly into the internal jugular vein.\n\nA common misconception states that the facial vein has no valves, but this has been contradicted by recent studies.Its walls are not so flaccid as most superficial veins.\n\n== Path ==\n\nFrom its origin it runs obliquely downward and backward, beneath the zygomaticus major muscle and zygomatic head of the quadratus labii superioris, descends along the anterior border and then on the superficial surface of the masseter, crosses over the body of the mandible, and passes obliquely backward, beneath the platysma and cervical fascia, superficial to the submandibular gland, the digastricus and stylohyoideus muscles.\n\n== Clinical significance ==\n\nThrombophlebitis of the facial vein, (inflammation of the facial vein with secondary clot formation) can result in pieces of an infected clot extending into the cavernous sinus, forming thrombophlebitis of the cavernous sinus.\n\nInfections may spread from the facial veins into the dural venous sinuses.\n\nInfections may also be introduced by facial lacerations and by bursting pimples in the areas drained by the facial vein.\n\nhttps://en.wikipedia.org/wiki/Facial_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

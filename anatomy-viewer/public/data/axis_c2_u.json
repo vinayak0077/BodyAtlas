@@ -1,0 +1,44 @@
+{
+  "id": "axis_c2_u",
+  "name": "Axis (C2)",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "axis_c2_u",
+  "group": null,
+  "hierarchy": [
+    "Cervical vertebrae",
+    "Vertebral column",
+    "Skeletal system"
+  ],
+  "text_from": "Axis (C2)",
+  "description": "In anatomy, the axis (from Latin axis, \"axle\") or epistropheus, is the second cervical vertebra (C2) of the spine, immediately posterior to the atlas, upon which the head rests.\n\nThe axis' defining feature is its strong odontoid process (bony protrusion) known as the dens, which rises dorsally from the rest of the bone.",
+  "wiki_text": "== Structure ==\n\nThe body is deeper in front or in the back and is prolonged downward anteriorly to overlap the upper and front part of the third vertebra.\n\nIt presents a median longitudinal ridge in front, separating two lateral depressions for the attachment of the longus colli muscles.\n\n=== Dens ===\n\nThe dens, also called the odontoid process or the peg, are the most pronounced projecting feature of the axis.\n\nThe dens exhibit a slight constriction where it joins the main body of the vertebra.\n\nThe condition where the dens are separated from the body of the axis is called os odontoideum and may cause nerve and circulation compression syndrome.\n\nOn its anterior surface is an oval or nearly circular facet for articulation with that on the anterior arch of the atlas.\n\nOn the back of the neck, and frequently extending on to its lateral surfaces, is a shallow groove for the transverse atlantal ligament which retains the process in position.\n\nThe apex is pointed and gives attachment to the apical odontoid ligament.\n\nBelow the apex, the process is somewhat enlarged and presents on either side a rough impression for the attachment of the alar ligament; these ligaments connect the process to the occipital bone.\n\nThe internal structure of the odontoid process is more compact than that of the body.\n\nThe odontoid peg is the ascension of the atlas fused to the ascension of the axis.\n\nThe peg has an articular facet at its front and forms part of a joint with the anterior arch of the atlas.\n\nIt is a non-weight bearing joint.\n\nThe alar ligaments, together with the apical ligaments, are attached from the sloping upper edge of the odontoid peg to the margins of the foramen magnum.\n\nThe inner ligaments limit rotation of the head and are very strong.\n\nThe weak apical ligament lies in front of the upper longitudinal bone of the cruciform ligament and joins the apex of the deltoid peg to the anterior margin of the foramen magnum.\n\nIt is the fibrous remnant of the notochord.\n\n=== Other features ===\n\nThe pedicles are broad and strong, especially in the front, where they coalesce with the sides of the body and the root of the odontoid process.\n\nThey are covered above by the superior articular surfaces.\n\nThe laminae are thick and strong.\n\nThey play a large role in the stability of the cervical spine alongside the laminae of C7.\n\nThe vertebral foramen is large, but smaller than the atlas.\n\nThe transverse processes are very small, and each ends in a single tubercle.\n\nEach process is perforated by the transverse foramen, which is directed obliquely upward and laterally.\n\nThe superior articular surfaces are round, slightly convex, directed upward and laterally, and are supported on the body, pedicles, and transverse processes.\n\nThe inferior articular surfaces have the same direction as those of the other cervical vertebrae.\n\nThe superior vertebral notches are very shallow, and lie behind the articular processes.\n\nThe inferior vertebral notches lie in front of the articular processes, as in the other cervical vertebrae.\n\nThe spinous process is large, very strong, deeply channelled on its under surface, and presents a bifurcated extremity.\n\n=== Variation ===\n\nContact sports are contraindicated for individuals with anomalous dens, as any violent impact may result in a catastrophic injury.\n\nThis is because a malformed odontoid process may lead to instability between the atlas and axis (the C1 and C2 cervical vertebrae).\n\n=== Development ===\n\nThe axis is ossified from five primary and two secondary centres.\n\nThe body and vertebral arch are ossified in the same manner as the corresponding parts in the other vertebrae, viz., one centre for the body, and two for the vertebral arch.\n\nThe centres for the arch appear about the seventh or eighth week of fetal life, while the centres for the body appear in about the fourth or fifth month.\n\nThe dens, or odontoid process, consist originally of a continuation upward of the cartilaginous mass, in which the lower part of the body is formed.\n\nDuring about the sixth month of fetal life, two centres make their appearance in the base of this process: they are placed laterally, and join before birth to form a conical bilobed mass deeply cleft above; the interval between the sides of the cleft and the summit of the process is formed by a wedge-shaped piece of cartilage.\n\nThe base of the process is separated from the body by a cartilaginous disk, which gradually becomes ossified at its circumference, but remains cartilaginous in its center until advanced age.\n\nIn this cartilage, rudiments of the lower epiphyseal lamella of the atlas and the upper epiphyseal lamella of the axis may sometimes be found.\n\nThe apex of the odontoid process has a separate centre that appears in the second and joins about the twelfth year; this is the upper epiphyseal lamella of the atlas.\n\nIn addition to these, there is a secondary centre for a thin epiphyseal plate on the undersurface of the body of the bone.\n\n== Clinical significance ==\n\n=== Fracture of dens ===\n\nFractures of the dens, not to be confused with Hangman's fractures, are classified into three categories according to the Anderson Alonso system:\n\nType I Fracture - Extends through the tip of the dens.\n\nThis type is usually stable.\n\nType II Fracture - Extends through the base of the dens.\n\nIt is the most commonly encountered fracture for this region of the axis.\n\nThis type is unstable and has a high rate of non-union.\n\nType III Fracture - Extends through the vertebral body of the axis.\n\nThis type can be stable or unstable and may require surgery.\n\nhttps://en.wikipedia.org/wiki/Axis_(anatomy)",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "levator_scapulae_r",
+    "obliquus_inferior_capitis_muscle_r",
+    "rectus_posterior_major_capitis_muscle_r",
+    "splenius_colli_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

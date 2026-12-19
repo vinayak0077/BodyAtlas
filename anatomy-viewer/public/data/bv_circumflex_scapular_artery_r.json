@@ -1,0 +1,32 @@
+{
+ "id": "bv_circumflex_scapular_artery_r",
+ "name": "Circumflex scapular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_circumflex_scapular_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Circumflex scapular artery",
+ "description": "CIRCUMFLEX SCAPULAR ARTERY\n\nThe circumflex scapular artery (scapular circumflex artery, dorsalis scapulae artery) is a branch of the subscapular artery and part of the scapular anastomoses.\nIt curves around the axillary border of the scapula, traveling through the anatomical \"Triangular space\" made up of the Teres minor superiorly, the Teres major inferiorly, and the long head of the Triceps laterally.\nIt enters the infraspinatous fossa under cover of the Teres minor, and anastomoses with the transverse scapular artery (suprascapular) and the descending branch of the transverse cervical (a.k.a. dorsal scapular artery).",
+ "wiki_text": "== Branches ==\n\nIn its course it gives off two branches:\n\none (infrascapular) enters the subscapular fossa beneath the Subscapularis, which it supplies, anastomosing with the transverse scapular artery and the descending branch of the transverse cervical.\nthe other is continued along the axillary border of the scapula, between the Teres major and minor, and at the dorsal surface of the inferior angle anastomosis with the descending branch of the transverse cervical (dorsal scapular).In addition to these, small branches are distributed to the back part of the Deltoid and the long head of the Triceps brachii, anastomosing with an ascending branch of the deep artery of arm.\n\nhttps://en.wikipedia.org/wiki/Circumflex_scapular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "plantar_intercuneiform_ligaments_r",
+ "name": "Plantar intercuneiform ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "plantar_intercuneiform_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar intercuneiform ligaments",
+ "description": "PLANTAR INTERCUNEIFORM LIGAMENTS\n\nThe Plantar intercuneiform ligaments are fibrous bands that connect the plantar surfaces of adjacent cuneiform bones.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Plantar_intercuneiform_ligaments",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

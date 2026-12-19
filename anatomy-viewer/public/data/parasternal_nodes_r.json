@@ -1,0 +1,32 @@
+{
+ "id": "parasternal_nodes_r",
+ "name": "Parasternal nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "parasternal_nodes_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Parasternal nodes",
+ "description": "PARASTERNAL NODES\n\nThe parasternal lymph nodes (or sternal glands) are placed at the anterior ends of the intercostal spaces, by the side of the internal thoracic artery.",
+ "wiki_text": "They derive afferents from the mamma; from the deeper structures of the anterior abdominal wall above the level of the umbilicus; from the upper surface of the liver through a small group of glands which lie behind the xiphoid process; and from the deeper parts of the anterior portion of the thoracic wall.\n\nTheir efferents usually unite to form a single trunk on either side; this may open directly into the junction of the internal jugular and subclavian veins, or that of the right side may join the right subclavian trunk, and that of the left the thoracic duct.\n\nThe parasternal lymph nodes drain into the bronchomediastinal trunks, in a similar fashion to the upper intercostal lymph nodes.\n\nhttps://en.wikipedia.org/wiki/Parasternal_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

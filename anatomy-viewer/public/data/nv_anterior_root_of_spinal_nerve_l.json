@@ -1,0 +1,32 @@
+{
+ "id": "nv_anterior_root_of_spinal_nerve_l",
+ "name": "Anterior root of spinal nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_anterior_root_of_spinal_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior root of spinal nerve",
+ "description": "ANTERIOR ROOT OF SPINAL NERVE\n\nThe anterior root of spinal nerve, or ventral root, or motor root, is the efferent motor root of a spinal nerve.",
+ "wiki_text": "At its distal end, the ventral root joins with the dorsal root to form a mixed spinal nerve.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

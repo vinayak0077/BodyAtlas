@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_tibial_veins_r",
+ "name": "Anterior tibial veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_tibial_veins_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior tibial veins",
+ "description": "ANTERIOR TIBIAL VEINS\n\nThe anterior tibial vein is a vein in the lower leg.\nIn human anatomy, there are two anterior tibial veins.",
+ "wiki_text": "They originate and receive blood from the dorsal venous arch, on the back of the foot and empties into the popliteal vein.\n\nThe anterior tibial veins drain the ankle joint, knee joint, tibiofibular joint, and the anterior portion of the lower leg.\n\nThe two anterior tibial veins ascend in the interosseous membrane between the tibia and fibula and unite with the posterior tibial veins to form the popliteal vein.\n\nLike most deep veins in legs, anterior tibial veins are accompanied by the homonym artery, the anterior tibial artery, along its course.\n\nhttps://en.wikipedia.org/wiki/Anterior_tibial_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

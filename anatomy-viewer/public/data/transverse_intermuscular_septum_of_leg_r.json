@@ -1,0 +1,38 @@
+{
+  "id": "transverse_intermuscular_septum_of_leg_r",
+  "name": "Transverse intermuscular septum of leg",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "transverse_intermuscular_septum_of_leg_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of lower limb",
+    "Fasciae"
+  ],
+  "text_from": "Transverse intermuscular septum of leg",
+  "description": "The deep transverse fascia or transverse intermuscular septum of leg is a transversely placed, intermuscular septum, from the deep fascia, between the superficial and deep muscles of the back of the leg.\n\nAt the sides it is connected to the margins of the tibia and fibula.",
+  "wiki_text": "Above, where it covers the popliteus, it is thick and dense, and receives an expansion from the tendon of the semimembranosus.\n\nIt is thinner in the middle of the leg; but below, where it covers the tendons passing behind the malleoli, it is thickened and continuous with the laciniate ligament.\n\nhttps://en.wikipedia.org/wiki/Deep_transverse_fascia",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

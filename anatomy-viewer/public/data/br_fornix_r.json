@@ -1,0 +1,40 @@
+{
+ "id": "br_fornix_r",
+ "name": "Fornix",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_fornix_r",
+ "group": "Projection fibres of telencephalon",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "White matter of telencephalon",
+  "Projection fibres of telencephalon"
+ ],
+ "text_from": "Fornix",
+ "description": "FORNIX\n\nThe fornix (meaning \"arch\" in Latin) is a C-shaped bundle of nerve fibers in the brain that acts as the major output tract of the hippocampus.",
+ "wiki_text": "The fornix also carries some afferent fibers to the hippocampus from structures in the diencephalon and basal forebrain.\n\nThe fornix is part of the limbic system.\n\nWhile its exact function and importance in the physiology of the brain are still not entirely clear, it has been demonstrated in humans that surgical transection – the cutting of the fornix along its body – can cause memory loss.\n\nThere is some debate over what type of memory is affected by this damage, but it has been found to most closely correlate with recall memory rather than recognition memory.\n\nThis means that damage to the fornix can cause difficulty in recalling long-term information such as details of past events, but it has little effect on the ability to recognize objects or familiar situations.\n\nSTRUCTURE\n\nThe fibers begin in the hippocampus on each side of the brain as fimbriae; the separate left and right sides are each called the crus of the fornix (plural crura).\n\nThe bundles of fibers come together in the midline of the brain, forming the body of the fornix.\n\nThe lower edge of the septum pellucidum (the membrane that separates the lateral ventricles) is attached to the upper face of the fornix body.\n\nThe body of the fornix travels anteriorly and divides again near the anterior commissure.\n\nThe left and right parts separate, but there is also an anterior/posterior divergence.\n\n-The posterior fibers (called the postcommissural fornix) of each side continue through the hypothalamus to the mammillary bodies; then to the anterior nuclei of thalamus.\n    -The anterior fibers (precommissural fornix) end at the septal nuclei of the basal forebrain and nucleus accumbens of each half of the brain.\n\nCOMMISSURE\n\nThe lateral portions of the body of the fornix are joined by a thin triangular lamina, named the psalterium (lyra).\n\nThis lamina contains some commissural fibers that connect the two hippocampi across the middle line and constitute the commissure of fornix (also called the hippocampal commissure).\n\nThe terminal lamina creates the commissure plate.\n\nThis structure gives existence to the corpus callosum, the septum pellucidum, and the fornix.\n\nThe fornix splits into two columns at the front (anterior pillars), and then splits into two posterior crura.\n\nThese two crura are joined together through the hippocampal commissure.\n\nThe beginning of the splitting is called the psalterium or Lyra Davidis.\n\nThe latter name is used because the structure resembles a lyra (or triangular harp): The two crura are the \"chassis\" of the lyra, and the commissure connections are the fibers.\n\nCOLUMNS\n\nThe columns (anterior pillars; fornicolumns) of the fornix arch downward in front of the interventricular foramina and behind the anterior commissure, and each descends through the grey matter in the lateral wall of the third ventricle to the base of the brain, where it ends in the mammillary bodies.\n\nCRUS\n\nThe crura (posterior pillars) of the fornix are prolonged backward from the body.\n\nThey are flattened bands, and, at their commencement, are intimately connected with the under surface of the corpus callosum.\n\nDiverging from one another, each curves around the posterior end of the thalamus, and passes downward and forward into the temporal horn of lateral ventricle.\n\nHere, it lies along the concavity of the hippocampus, on the surface of which some of its fibers are spread out to form the alveus, while the remainder is continued as a narrow white band, the fimbria of hippocampus, which is prolonged into the uncus of the parahippocampal gyrus.\n\nhttps://en.wikipedia.org/wiki/Fornix_(neuroanatomy)",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

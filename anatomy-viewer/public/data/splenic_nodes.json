@@ -1,0 +1,32 @@
+{
+ "id": "splenic_nodes",
+ "name": "Splenic nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "splenic_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Splenic nodes",
+ "description": "SPLENIC NODES\n\nThe splenic lymph nodes are found at the splenic hilum and in relation to the tail of the pancreas (pancreaticolienal lymph nodes).",
+ "wiki_text": "Their afferents are derived from the stomach, spleen, and pancreas.\n\nThe splenic lymph nodes empty into the suprapancreatic, infrapancreatic and omental lymph nodes, which then drain to the coeliac nodes and cisterna chyli.\n\nhttps://en.wikipedia.org/wiki/Splenic_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

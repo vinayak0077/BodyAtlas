@@ -1,0 +1,32 @@
+{
+ "id": "nv_muscular_branches_of_ulnar_nerve_r",
+ "name": "Muscular branches of ulnar nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_muscular_branches_of_ulnar_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Muscular branches of ulnar nerve",
+ "description": "MUSCULAR BRANCHES OF ULNAR NERVE\n\nThe muscular branches of ulnar nerve are a variety of branches of the ulnar nerve.",
+ "wiki_text": "One supplies the flexor carpi ulnaris muscle (a superficial muscle of the anterior compartment of the forearm), while the other supplies the ulnar half of the flexor digitorum profundus muscle (a deep muscle of the anterior compartment of the forearm).\n\n== Structure ==\n\nThe muscular branches of the ulnar nerve arise at the elbow.\n\nMultiple branches may supply each muscle.\n\n=== Variation ===\n\nThe branching pattern of the muscular branches of the ulnar nerve varies significantly.\n\n== Function ==\n\nThe muscular branches of the ulnar nerve supply two flexor muscles of the anterior compartment of the forearm:\n\nflexor carpi ulnaris muscle, a superficial muscle.\nthe ulnar / medial half of the flexor digitorum profundus muscle, a deep muscle.\n\nhttps://en.wikipedia.org/wiki/Muscular_branches_of_ulnar_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

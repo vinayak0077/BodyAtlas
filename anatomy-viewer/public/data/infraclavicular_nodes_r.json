@@ -1,0 +1,32 @@
+{
+ "id": "infraclavicular_nodes_r",
+ "name": "Infraclavicular nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "infraclavicular_nodes_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Infraclavicular nodes",
+ "description": "INFRACLAVICULAR NODES\n\nOne or two deltopectoral lymph nodes (or infraclavicular nodes) are found beside the cephalic vein, between the pectoralis major and deltoideus, immediately below the clavicle.",
+ "wiki_text": "They are situated in the course of the external collecting trunks of the arm.\n\nhttps://en.wikipedia.org/wiki/Deltopectoral_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_posterior_branch_of_medial_antebrachial_cutaneous_nerve_r",
+ "name": "Posterior branch of medial antebrachial cutaneous nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_posterior_branch_of_medial_antebrachial_cutaneous_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior branch of medial antebrachial cutaneous nerve",
+ "description": "POSTERIOR BRANCH OF MEDIAL ANTEBRACHIAL CUTANEOUS NERVE/\nULNAR BRANCH\n\nThe ulnar branch (ramus ulnaris; posterior branch) passes obliquely downward on the medial side of the basilic vein, in front of the medial epicondyle of the humerus, to the back of the forearm, and descends on its ulnar side as far as the wrist, distributing filaments to the skin.",
+ "wiki_text": "It communicates with the medial brachial cutaneous, the dorsal antebrachial cutaneous branch of the radial, and the dorsal branch of the ulnar.\n\nhttps://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_forearm",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

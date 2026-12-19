@@ -1,0 +1,54 @@
+{
+  "id": "tibialis_anterior_muscle_r",
+  "name": "Tibialis anterior muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "tibialis_anterior_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Tibialis anterior muscle",
+  "description": "The tibialis anterior muscle is a muscle in humans that originates along the upper two-thirds of the lateral (outside) surface of the tibia and inserts into the medial cuneiform and first metatarsal bones of the foot.\n\nIt acts to dorsiflex and invert the foot.",
+  "wiki_text": "This muscle is mostly located near the shin.\n\nIt is situated on the lateral side of the tibia; it is thick and fleshy above, tendinous below.\n\nThe tibialis anterior overlaps the anterior tibial vessels and deep peroneal nerve in the upper part of the leg.\n\n== Structure ==\n\nThe tibialis anterior muscle arises from:\n\n-the lateral condyle of the tibia.\n\n-the upper 2/3 of the lateral surface of the tibia.\n\n-the adjoining part of the interosseous membrane.\n\n-the deep surface of the fascia.\n\n-the intermuscular septum between it and the extensor digitorum longus.The fibers of this circumpennate muscle are relatively parallel to the plane of insertion, ending in a tendon, apparent on the anteriomedial dorsal aspect of the foot close to the ankle.\n\nIt passes through the most medial compartments of the transverse and cruciate crural ligaments.\n\nIt is inserted into the medial and under surface of the medial cuneiform bone and the base of the first metatarsal bone.\n\n=== Nerve supply ===\n\nThe tibialis anterior muscle is supplied by the deep fibular nerve (L4, L5), a branch of common fibular nerve.\n\n=== Variation ===\n\nA deep portion of the muscle is rarely inserted into the talus, or a tendinous slip may pass to the head of the first metatarsal bone or the base of the first phalanx of the great toe.\n\nThe tibiofascialis anterior, a small muscle from the lower part of the tibia to the transverse or cruciate crural ligaments or deep fascia.\n\n== Function ==\n\nThe tibialis anterior muscle is the most medial muscle of the anterior compartment of the leg.\n\nIt is responsible for dorsiflexing and inverting the foot, and is the largest dorsiflexor of the foot.\n\nThe muscle has two origins, one being the lateral tibial condyle and the other being the upper lateral surface of the tibia, and inserts on the medial surface of the medial cuneiform and adjoining part of base of the first metatarsal of the foot allowing the toe to be pulled up and held in a locked position.\n\nIt also allows for the ankle to be inverted giving the ankle horizontal movement allowing for some cushion if the ankle were to be rolled.\n\nIt is innervated by the deep peroneal nerve and acts as both an antagonist and a synergist of the tibialis posterior.\n\nHowever, the most accurate antagonist of the tibialis anterior is the peroneus longus.\n\nThe tibialis anterior aides in the activities of walking, running, hiking, kicking a ball, or any activity that requires moving the leg or keeping the leg vertical.\n\nIt functions to stabilize the ankle as the foot hits the ground during the contact phase of walking (eccentric contraction) and acts later to pull the foot clear of the ground during the swing phase (concentric contraction).\n\nIt also functions to 'lock' the ankle, as in toe-kicking a ball, when held in an isometric contraction.\n\nAntagonists are plantar-flexors of the posterior compartment such as soleus and gastrocnemius.\n\nThe movements of tibialis anterior are dorsiflexion and inversion of the ankle.\n\nHowever, actions of tibialis anterior are dependent on whether the foot is weight bearing or not (closed or open kinetic chain).\n\nWhen the foot is on the ground, the muscle helps to balance the leg and talus on the other tarsal bones so that the leg is kept vertical even when walking on uneven ground.\n\n== Clinical significance ==\n\nSome clinicians attempt to treat tibialis anterior muscle issues with acupuncture techniques, such as dry needling.\n\nThere is significant bias in studies evaluating the efficacy of acupuncture versus medical treatments, and the decision to use acupuncture should be made carefully.\n\nhttps://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+  "origin": [
+    "Tibia"
+  ],
+  "insertion": [
+    "First metatarsal bone",
+    "Medial cuneiform bone"
+  ],
+  "origin_markers": [
+    "tibialis_anterior_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "tibialis_anterior_muscle__insertion1_r",
+    "tibialis_anterior_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "first_metatarsal_bone_r",
+    "medial_cuneiform_bone_r",
+    "tibia_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

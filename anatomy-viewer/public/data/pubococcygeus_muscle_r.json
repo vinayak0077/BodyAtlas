@@ -1,0 +1,46 @@
+{
+  "id": "pubococcygeus_muscle_r",
+  "name": "Pubococcygeus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Pelvic part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "pubococcygeus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Levator ani",
+    "Pelvic diaphragm",
+    "Muscles of pelvis",
+    "Pelvic part of muscular system"
+  ],
+  "text_from": "Pubococcygeus muscle",
+  "description": "The levator ani is made up of 3 parts:\n\nIliococcygeus muscle",
+  "wiki_text": "Pubococcygeus muscle\n\nPuborectalis muscle\n\nThe pubococcygeus muscle has medial fibres forming the pubovaginalis in the female, and the puboprostaticus in the male.\n\nhttps://en.wikipedia.org/wiki/Levator_ani",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "levator_ani__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

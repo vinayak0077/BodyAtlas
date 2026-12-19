@@ -1,0 +1,32 @@
+{
+ "id": "bv_dorsal_venous_arch_of_foot_r",
+ "name": "Dorsal venous arch of foot",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_dorsal_venous_arch_of_foot_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal venous arch of foot",
+ "description": "DORSAL VENOUS ARCH OF FOOT\n\nThe dorsal venous arch of the foot is a superficial vein that connects the small saphenous vein and the great saphenous vein.",
+ "wiki_text": "Anatomically, it is defined by where the dorsal veins of the first and fifth digit, respectively, meet the great saphenous vein and small saphenous vein.\n\nIt is usually fairly easy to palpate and visualize (if the patient is barefoot).\n\nIt lies superior to the metatarsal bones approximately midway between the ankle joint and metatarsal phalangeal joints.\n\nhttps://en.wikipedia.org/wiki/Dorsal_venous_arch_of_the_foot",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

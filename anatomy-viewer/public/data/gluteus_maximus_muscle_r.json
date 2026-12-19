@@ -1,0 +1,51 @@
+{
+  "id": "gluteus_maximus_muscle_r",
+  "name": "Gluteus maximus muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "gluteus_maximus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial gluteal muscles",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Gluteus maximus muscle",
+  "description": "GLUTEUS MAXIMUS\n\nThe gluteus maximus is the main extensor muscle of the hip.",
+  "wiki_text": "It is the largest and outermost of the three gluteal muscles and makes up a large part of the shape and appearance of each side of the hips.\n\nIts thick fleshy mass, in a quadrilateral shape, forms the prominence of the buttocks.\n\nThe other gluteal muscles are the medius and minimus, and sometimes informally these are collectively referred to as the \"glutes\".\n\nIts large size is one of the most characteristic features of the muscular system in humans, connected as it is with the power of maintaining the trunk in the erect posture.\n\nOther primates have much flatter hips and can not sustain standing erectly.\n\nThe muscle is made up of muscle fascicles lying parallel with one another, and collected together into larger bundles separated by fibrous septa.\n\n== Structure ==\n\nThe gluteus maximus is the outermost muscle of the buttocks.\n\nIt arises from connections to nearby structures in this area.\n\nIt arises from the posterior gluteal line of the inner upper ilium, a bone of the pelvis, as well as above it to the iliac crest and slightly below it; from the lower part of the sacrum and the side of the coccyx, the tailbone; from the aponeurosis of the erector spinae (lumbodorsal fascia), the sacrotuberous ligament, and the fascia covering the gluteus medius (gluteal aponeurosis).\n\nThe fibers are directed obliquely downward and lateralward;\n\nThe gluteus maximus ends in two main areas:\n\nthose forming the upper and larger portion of the muscle, together with the superficial fibers of the lower portion, end in a thick tendinous lamina, which passes across the greater trochanter, and inserts into the iliotibial band of the fascia lata;\n\nthe deeper fibers of the lower portion are inserted into the gluteal tuberosity of the linea aspera, between the vastus lateralis and adductor magnus.\n\nIf present, the third trochanter also serves as an attachment.\n\n=== Bursae ===\n\nThree bursae are usually found in relation with the deep surface of this muscle:\n\nOne of these, of large size, separates it from the greater trochanter;\n\na second, (often missing), is situated on the tuberosity of the ischium;\n\na third is found between the tendon of the muscle and that of the vastus lateralis.\n\n== Function ==\n\nThe gluteus maximus straighten the leg at the hip; when the leg is flexed at the hip, the gluteus maximus extends it to bring the leg into a straight line with the body.\n\nTaking its fixed point from below, it acts upon the pelvis, supporting it and the trunk upon the head of the femur; this is particularly obvious in standing on one leg.\n\nIts most powerful action is to cause the body to regain the erect position after stooping, by drawing the pelvis backward, being assisted in this action by the biceps femoris (long head), semitendinosus, semimembranosus, and adductor magnus.\n\nThe gluteus maximus is a tensor of the fascia lata, and by its connection with the iliotibial band steadies the femur on the articular surfaces of the tibia during standing, when the extensor muscles are relaxed.\n\nThe lower part of the muscle also acts as an adductor and external rotator of the limb.\n\nThe upper fibers act as abductors of the hip joints.\n\n== Society and culture ==\n\n=== Training ===\n\nThe gluteus maximus is involved in a number of sports, from running to weight-lifting.\n\nA number of exercises focus on the gluteus maximus as well as other muscles of the upper leg.\n\nHip thrusts\n\nGlute bridge\n\nQuadruped hip extensions\n\nKettlebell swings\n\nSquats and variations like split squats, pistol squats and wide-stance lunges\n\nDeadlift (and variations)\n\nReverse hyperextension\n\nFour-way hip extensions\n\nGlute-ham raise\n\n=== In art ===\n\nIn cultural terms the glutes are often considered to be a symbol of health and strength, and to be aesthetically appealing.\n\nAs such, they frequently feature in artwork which seeks to emphasise and celebrate physicality, and the ability to move dynamically and powerfully.\n\nFor this kind of representation the glutes are usually shown to be efficiently proportioned and prominent.\n\nEvidence of such depictions of the gluteal muscles extends from at least Ancient Greece to the modern day.\n\nThe glutes in art and photography\n\n== Clinical significance ==\n\nFunctional assessment can be useful in assessing injuries to the gluteus maximus and surrounding muscles.\n\nThese tests include:\n\n30 second chair to stand testThis test measures a participant's ability to stand up from a seated position as many times as possible in a thirty-second period of time.\n\nTesting the number of times a person can stand up in a thirty-second period helps assess strength, flexibility, pain, and endurance, which can help determine how far along a person is in rehabilitation, or how much work is still to be done.\n\nPassive piriformis stretchThe piriformis test measures flexibility of the gluteus maximus.\n\nThis requires a trained professional and is based on the angle of external and internal rotation in relation to normal range of motion without injury or impingement.\n\n== Other animals ==\n\nThe gluteus maximus is larger in size and thicker in humans than in other primates.\n\nIts large size is one of the most characteristic features of the muscular system in humans, connected as it is with the power of maintaining the trunk in the erect posture.\n\nOther primates have much flatter hips and can not sustain standing erectly.In other primates, gluteus maximus consists of ischiofemoralis, a small muscle that corresponds to the human gluteus maximus and originates from the ilium and the sacroiliac ligament, and gluteus maximus proprius, a large muscle that extends from the ischial tuberosity to a relatively more distant insertion on the femur.\n\nIn adapting to bipedal gait, reorganization of the attachment of the muscle as well as the moment arm was required.\n\nhttps://en.wikipedia.org/wiki/Gluteus_maximus",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Femur"
+  ],
+  "origin_markers": [
+    "gluteus_maximus_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "gluteus_maximus_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r",
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

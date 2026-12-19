@@ -1,0 +1,32 @@
+{
+ "id": "interosseous_sacro_iliac_ligament_r",
+ "name": "Interosseous sacro-iliac ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "interosseous_sacro_iliac_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Interosseous sacro-iliac ligament",
+ "description": "INTEROSSEOUS SACRO-ILIAC LIGAMENT\n\nThe interosseous sacroiliac ligament, also known as the axial interosseous ligament, is a ligament of the sacroiliac joint that lies deep to the posterior ligament.",
+ "wiki_text": "It connects the tuberosities of the sacrum and the ilium of the pelvis.\n\n== Structure ==\n\nThe interosseous sacroiliac ligament consists of a series of short, strong fibers connecting the tuberosities of the sacrum and ilium.\n\nIt is one of the strongest ligaments in the body.\n\n== Function ==\n\nThe major function of the interosseous sacroiliac ligament is to keep the sacrum and ilium together.\n\nThis prevents abduction or distraction of the sacroiliac joint.\n\nIt also helps to bear the weight of the thorax, upper limbs, head, and neck.\n\nThis is performed by the nearly horizontal direction of the fibers running perpendicular from the sacrum to the ilium.\n\nhttps://en.wikipedia.org/wiki/Interosseous_sacroiliac_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

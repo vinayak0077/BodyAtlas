@@ -1,0 +1,47 @@
+{
+  "id": "humeral_head_of_flexor_carpi_ulnaris_r",
+  "name": "Humeral head of flexor carpi ulnaris",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "humeral_head_of_flexor_carpi_ulnaris_r",
+  "group": "Flexor carpi ulnaris",
+  "hierarchy": [
+    "Superficial part of anterior compartment of forearm",
+    "Anterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Flexor carpi ulnaris",
+  "description": "FLEXOR CARPI ULNARIS MUSCLE\n\nThe flexor carpi ulnaris (FCU) is a muscle of the forearm that flexes and adducts at the wrist joint.",
+  "wiki_text": "== Structure ==\n\n=== Origin ===\n\nThe flexor carpi ulnaris has two heads; a humeral head and ulnar head.\n\nThe humeral head originates from the medial epicondyle of the humerus via the common flexor tendon.\n\nThe ulnar head originates from the medial margin of the olecranon of the ulnar and the upper two-thirds of the dorsal border of the ulnar by an aponeurosis.\n\nBetween the two heads passes the ulnar nerve and ulnar artery.\n\n=== Insertion ===\n\nThe flexor carpi ulnaris inserts onto the pisiform, hook of the hamate (via the pisohamate ligament) and the anterior surface of the base of the fifth metacarpal (via the pisometacarpal ligament).\n\n=== Action ===\n\nThe flexor carpi ulnaris flexes and adducts at the wrist joint.\n\n=== Innervation ===\n\nThe flexor carpi ulnaris is innervated by the ulnar nerve.\n\nThe corresponding spinal nerves are C8 and T1.\n\n=== Tendon ===\n\nThe tendon of flexor carpi ulnaris can be seen on the anterior surface of the distal forearm.\n\nOn a person's distal forearm, just before the wrist, there are either two or three tendons.\n\nThe tendon of the flexor carpi ulnaris is the most medial (closest to the little finger) of these.\n\nThe most lateral one is the tendon of flexor carpi radialis muscle, and the middle one, not always present, is the tendon of palmaris longus.\n\n== Function ==\n\nThe muscle, like all flexors of the forearm, can be strengthened by exercises that resist its flexion.\n\nA wrist roller can be used and wrist curls with dumbbells can also be performed.\n\nThese exercises are used to prevent injury to the ulnar collateral ligament of elbow joint.\n\n== Variability ==\n\nThe muscle can be doubled as accessory flexor carpi ulnaris muscle and is often accompanied by concomitant variants.\n\n== Clinical significance ==\n\nUlnar entrapment by the aponeurosis of the two heads of the flexor carpi ulnaris muscle may cause cubital tunnel syndrome.\n\nTendon of flexor carpi ulnaris can be used for tendon transfer.\n\nhttps://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+  "origin": [],
+  "insertion": [
+    "Pisiform bone"
+  ],
+  "origin_markers": [],
+  "insertion_markers": [
+    "flexor_carpi_ulnaris__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "pisiform_bone_r",
+    "ulnar_head_of_flexor_carpi_ulnaris_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

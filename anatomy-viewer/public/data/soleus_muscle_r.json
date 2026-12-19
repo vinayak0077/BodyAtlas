@@ -1,0 +1,49 @@
+{
+  "id": "soleus_muscle_r",
+  "name": "Soleus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "soleus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial part of posterior compartment of leg",
+    "Posterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "Soleus muscle",
+  "description": "In humans and some other mammals, the soleus is a powerful muscle in the back part of the lower leg (the calf).\n\nIt runs from just below the knee to the heel, and is involved in standing and walking.",
+  "wiki_text": "It is closely connected to the gastrocnemius muscle and some anatomists consider them to be a single muscle, the triceps surae.\n\nIts name is derived from the Latin word \"solea\", meaning \"sandal\".\n\n== Structure ==\n\nThe soleus is located in the superficial posterior compartment of the leg.\n\nThe soleus exhibits significant morphological differences across species.\n\nIt is unipennate in many species.\n\nIn some animals, such as the rabbit, it is fused for much of its length with the gastrocnemius muscle.\n\nIn humans, the soleus is a complex, multi-pennate muscle, usually having a separate (posterior) aponeurosis from the gastrocnemius muscle.\n\nA majority of soleus muscle fibers originate from each side of the anterior aponeurosis, attached to the tibia and fibula.\n\nOther fibers originate from the posterior (back) surfaces of the head of the fibula and its upper quarter, as well as the middle third of the medial border of the tibia.\n\nThe fibers originating from the anterior surface of the anterior aponeurosis insert onto the median septum and the fibers originating from the posterior surface of the anterior aponeurosis insert onto the posterior aponeurosis.\n\nThe posterior aponeurosis and median septum join in the lower quarter of the muscle and then join with the anterior aponeuroses of the gastrocnemius muscles to form the calcaneal tendon or Achilles tendon and inserts onto the posterior surface of the calcaneus, or heel bone.\n\nIn contrast to some animals, the human soleus and gastrocnemius muscles are relatively separate, such that shear can be detected between the soleus and gastrocnemius aponeuroses.The Soleus is vestigial in the horse.\n\n=== Relations ===\n\nThe gastrocnemius muscle is superficial to (closer to the skin than) the soleus, which lies below the gastrocnemius.\n\nThe plantaris muscle and a portion of its tendon run between the two muscles.\n\nDeep to it (farther from the skin) is the transverse intermuscular septum, which separates the superficial posterior compartment of the leg from the deep posterior compartment.\n\nOn the other side of the fascia are the tibialis posterior muscle, the flexor digitorum longus muscle, and the flexor hallucis longus muscle, along with the posterior tibial artery and posterior tibial vein and the tibial nerve.\n\nSince the anterior compartment of the leg is lateral to the tibia, the bulge of muscle medial to the tibia on the anterior side is actually the posterior compartment.\n\nThe soleus is superficial middle of the tibia.\n\n== Function ==\n\nThe action of the calf muscles, including the soleus, is plantarflexion of the foot (that is, they increase the angle between the foot and the leg).\n\nThey are powerful muscles and are vital in walking, running, and keeping balance.\n\nThe soleus specifically plays an important role in maintaining standing posture; if not for its constant pull, the body would fall forward.\n\nAlso, in upright posture, the soleus is responsible for pumping venous blood back into the heart from the periphery, and is often called the skeletal-muscle pump, peripheral heart or the sural (tricipital) pump.\n\nSoleus muscles have a higher proportion of slow muscle fibers than many other muscles.\n\nIn some animals, such as the guinea pig and cat, soleus consists of 100% slow muscle fibers.\n\nHuman soleus fiber composition is quite variable, containing between 60 and 100% slow fibers.The soleus is the most effective muscle for plantarflexion in a bent knee position (Hence called the first gear muscle).\n\nThis is because the gastrocnemius originates on the femur, so bending the leg limits its effective tension.\n\nDuring regular movement (i.e., walking) the soleus is the primary muscle utilized for plantarflexion due to the slowtwitch fibers resisting fatigue.\n\n== Clinical significance ==\n\n=== Disease ===\n\nDue to the thick fascia covering the muscles of the leg, they are prone to compartment syndrome.\n\nThis pathology relates to the inflammation of tissue affecting blood flow and compressing nerves.\n\nIf left untreated compartment syndrome can lead to atrophy of muscles, blood clots, and neuropathy.\n\nhttps://en.wikipedia.org/wiki/Soleus_muscle",
+  "origin": [
+    "Fibula",
+    "Tibia"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "soleus_muscle__origin_r",
+    "soleus_muscle__origin1_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fibula_r",
+    "tibia_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

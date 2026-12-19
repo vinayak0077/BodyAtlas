@@ -1,0 +1,40 @@
+{
+  "id": "palmaris_longus_muscle_r",
+  "name": "Palmaris longus muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "palmaris_longus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial part of anterior compartment of forearm",
+    "Anterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Palmaris longus muscle",
+  "description": "The palmaris longus is a muscle visible as a small tendon located between the flexor carpi radialis and the flexor carpi ulnaris, although it is not always present.\n\nIt is absent in about 14 percent of the population; however, this number can vary in African, Asian, and Native American populations.",
+  "wiki_text": "Absence of the palmaris longus does not have an effect on grip strength.\n\nHowever, the lack of palmaris longus muscle results in decreased pinch strength in fourth and fifth fingers in both sexes.\n\nThe absence of palmaris longus muscle is more prevalent in females than males.\n\nThe palmaris longus muscle can be seen by touching the pads of the fourth finger and thumb and flexing the wrist.\n\nThe tendon, if present, will be visible in the midline of the anterior wrist.\n\n== Structure ==\n\nPalmaris longus is a slender, elongated, spindle shaped muscle, lying on the medial side of the flexor carpi radialis.\n\nIt is widest in the middle, and narrowest at the proximal and distal attachments.It arises mainly from the medial epicondyle of the humerus via the common flexor tendon.\n\nIt also takes origin from the adjacent intermuscular septa and from the antebrachial fascia.It ends in a slender, flattened tendon, which passes over the upper part of the flexor retinaculum and inserts onto the central part of the flexor retinaculum and lower part of the palmar aponeurosis.\n\nFrequently, it sends a tendinous slip to the short muscles of the thumb.\n\n=== Nerve supply ===\n\nThe palmaris longus is supplied by the median nerve.\n\n=== Variation ===\n\nThe palmaris longus muscle is a variable muscle.\n\nThe most common variation is its absence.\n\nSeveral in vivo and in vitro studies have documented the prevalence or absence of the PL tendon in different ethnic groups.\n\nBetween 5.5 and 24% of Caucasian populations (European and North American) and 4.6 to 26.6% of Asian populations (Chinese, Japanese, Indian, Turkish, Malaysian) have been reported to lack the PL tendon.There are also variations related to its form.\n\nIt may be tendinous above and muscular below; or it may be muscular in the center with a tendon above and below; or it may present two muscular bundles with a central tendon; or finally it may consist solely of a tendinous band.\n\nThe muscle may be double, or missing entirely.\n\nSlips of origin from the coronoid process or from the radius have been seen.\n\nPartial or complete insertion into the fascia of the forearm, into the tendon of the flexor carpi ulnaris and pisiform bone, into the scaphoid, and into the muscles of the little finger have been observed.\n\n== Clinical significance ==\n\n=== Use in tendon grafts ===\n\nThe palmaris longus muscle is the most popular for use in tendon grafts for the wrist due to the length and diameter of the palmaris longus tendon, and the fact that it can be used without producing any functional deformities.\n\nWhen a tendon becomes ruptured in the wrist, the palmaris longus tendon may be removed from the flexor retinaculum and grafted to take the place of the ruptured tendon.\n\nThe tendons most commonly replaced or supplemented by the palmaris longus tendon when ruptured are the long flexors of the fingers and the flexor pollicis longus tendon.\n\nThe palmaris longus muscle itself is a weak flexor, and provides no substantial flexing force that would inhibit movement in the wrist if its tendon were cut and moved elsewhere.\n\nThe palmaris longus may contribute and assist in thumb abduction movements; an action necessary to open the hand.\n\nIf the palmaris longus muscle is not available for harvesting in an individual, the anatomically homologous plantaris muscle in the leg may be taken instead.\n\nUsing the patient’s own tendon is advantageous, as it does not introduce foreign material into the body.\n\n=== Carpal tunnel syndrome and palmaris longus variants ===\n\nOf the known anatomical variants of the palmaris longus, the reverse belly of the palmaris longus may be localized within the carpal tunnel producing symptoms of carpal tunnel syndrome.\n\nKnowledge of this variation is important to prevent unnecessary carpal tunnel release surgery, in which, the median nerve compression may remain unresolved due to the presence of this palmaris longus variant.\n\n== Other animals ==\n\n=== Evolution ===\n\nThe evolutionary interpretation of the muscle's absence is that humans inherited the muscle through common descent, and numerous animals that humans share a common ancestor with (such as the orangutan) still actively employ the muscle.\n\nClose primate relatives (such as the chimpanzee and gorilla) also do not actively employ the muscle, and hence they also demonstrate the same variability.\n\nThe common descent principle suggests that at some stage our ancestors employed the muscle actively.\n\nThe thumb apparatus (and particularly the thenar muscle group) then started developing in the primate branch, and consequently the Palmaris longus became vestigial.\n\nAs there is no apparent evolutionary pressure (positive or negative) concerning the muscle, it has remained largely unaffected by evolutionary processes.\n\nhttps://en.wikipedia.org/wiki/Palmaris_longus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

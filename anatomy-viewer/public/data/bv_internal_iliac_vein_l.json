@@ -1,0 +1,32 @@
+{
+ "id": "bv_internal_iliac_vein_l",
+ "name": "Internal iliac vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_internal_iliac_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Internal iliac vein",
+ "description": "INTERNAL ILIAC VEIN\n\nThe internal iliac vein (hypogastric vein) begins near the upper part of the greater sciatic foramen, passes upward behind and slightly medial to the internal iliac artery and, at the brim of the pelvis, joins with the external iliac vein to form the common iliac vein.",
+ "wiki_text": "== Structure ==\n\nSeveral veins unite above the greater sciatic foramen to form the internal iliac vein.\n\nIt does not have the predictable branches of the internal iliac artery but its tributaries drain the same regions.\n\nThe internal iliac vein emerges from above the level of the greater sciatic notch It runs backwards, upwards and towards the midline to join the external iliac vein in forming the common iliac vein in front of the sacroiliac joint.\n\nIt usually lies lateral to the internal iliac artery.\n\nIt is wide and 3 cm long.\n\n=== Tributaries ===\n\nOriginating outside the pelvis, its tributaries are the gluteal, internal pudendal and obturator veins.\n\nRunning from the anterior surface of the sacrum are the lateral sacral veins.\n\nComing from the pelvic plexuses and appropriate to gender are the middle rectal, vesical, prostatic, uterine and vaginal veins.\n\n=== Variation ===\n\nOn the left, the internal iliac vein lies lateral to the internal iliac artery 73% of the time.\n\nOn the right, this is 93% of the time.\n\n== Function ==\n\nThe internal iliac veins drain the pelvic organs, sacrum, and coccyx.\n\n== Clinical significance ==\n\nIf thrombosis disrupts blood flow in the external iliac systems, the internal iliac tributaries offer a major route of venous return from the femoral system.\n\nDamage to internal iliac vein tributaries during surgery can seriously compromise venous drainage and cause swelling of one or both legs.\n\nhttps://en.wikipedia.org/wiki/Internal_iliac_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "plantaris_muscle_r",
+  "name": "Plantaris muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of lower limb",
+  "file": "body_muscles.glb",
+  "node": "plantaris_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial part of posterior compartment of leg",
+    "Posterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb"
+  ],
+  "text_from": "Plantaris muscle",
+  "description": "The plantaris is one of the superficial muscles of the superficial posterior compartment of the leg, one of the fascial compartments of the leg.\n\nIt is composed of a thin muscle belly and a long thin tendon.",
+  "wiki_text": "While not as thick as the achilles tendon, the plantaris tendon (which tends to be between 30–45 centimetres (12–18 in) in length) is the longest tendon in the human body.\n\nNot including the tendon, the plantaris muscle is approximately 5–10 centimetres (2.0–3.9 in) long and is absent in 8-12% of the population.\n\nIt is one of the plantar flexors in the posterior compartment of the leg, along with the gastrocnemius and soleus muscles.\n\nThe plantaris is considered to have become an unimportant muscle when human ancestors switched from climbing trees to bipedalism and in anatomically modern humans it mainly acts with the gastrocnemius.\n\n== Structure ==\n\nThe plantaris muscle arises from the inferior part of the lateral supracondylar ridge of the femur at a position slightly superior to the origin of the lateral head of gastrocnemius.\n\nIt passes posterior to the knee joint in an inferomedial direction and becomes tendinous distally to insert into the Achilles tendon.\n\nIt occasionally separately inserts into the medial side of the calcaneus.\n\n=== Innervation ===\n\nThe plantaris muscle is innervated by the tibial nerve, a branch of the sciatic nerve in the sacral plexus.\n\nSignaling for contraction begins in the frontal lobe of the brain with the pre-central gyrus (primary motor cortex).\n\nUpper motor neurons are stimulated and send a signal through the internal capsule and down the corticospinal tract.\n\nDecussation of the lateral corticospinal tract occurs in the medullary pyramids, then the fibers continue down the contralateral side of the spinal cord.\n\nUpper motor neurons synapse with lower motor neurons at the anterior horn of the spinal cord in the sacral plexus (formed from the anterior rami of spinal nerves L4, L5, S1–4).\n\nThe lower motor neuron fibers continue down the sciatic nerve and then diverge into the tibial and common fibular nerves.\n\nThe tibial nerve runs medially at the knee joint.\n\nWhen the tibial nerve receives an action potential, the plantaris muscle contracts, providing weak plantar flexion of the foot and weak flexion of the knee.\n\n=== Variation ===\n\nThe muscle may arise from the oblique popliteal ligament.\n\nInterdigitations with the lateral head of the gastrocnemius and a fibrous extension of the muscle to the patella are not unusual.\n\n== Function ==\n\nThe plantaris acts to weakly plantar flex the ankle joint and flex the knee joint.\n\nThe plantaris muscle may also provide proprioceptive feedback information to the central nervous system regarding the position of the foot.\n\nThe unusually high density of proprioceptive receptor end organs supports this notion.Its motor function is so minimal that its long tendon can readily be harvested for reconstruction elsewhere with little functional deficit.\n\nOften mistaken for a nerve by new medical students (and thus called the \"freshman's nerve\"), the muscle was useful to other primates for grasping with their feet.\n\n== Clinical significance ==\n\nA common injury that is normally attributed to the plantaris muscle is a condition called tennis leg.\n\nAlthough pain in the calf can be attributed to a rupture of the plantaris muscle, recent ultrasound research has shown that tennis leg more commonly arises from tears in the musculotendinous junction of the medial gastrocnemius.\n\nIn one clinical study, 94 out of 141 patients (66.7%) diagnosed with tennis leg were found with a partial rupture of the gastrocnemius muscle, while rupture of the plantaris tendon was only seen in 2 patients (1.4%).Injury may occur from running, jumping, or pushing off one leg in sports such as tennis, basketball and soccer, which require quick foot movement in a certain direction.\n\nIsolated plantaris muscle strains are rare, and ruptures normally occur in conjunction with injury to other muscles in the posterior compartment of the lower leg.\n\nSymptoms of a plantaris muscle rupture may include an audible popping sound in the area during physical activity, swelling, pain in the back of the lower leg, and persistent soreness.\n\nAnkle flexion may also be painful.\n\nhttps://en.wikipedia.org/wiki/Plantaris_muscle",
+  "origin": [
+    "Femur"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "plantaris_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

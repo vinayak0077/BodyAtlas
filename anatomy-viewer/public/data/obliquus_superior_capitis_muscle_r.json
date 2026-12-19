@@ -1,0 +1,46 @@
+{
+  "id": "obliquus_superior_capitis_muscle_r",
+  "name": "Obliquus superior capitis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "obliquus_superior_capitis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Suboccipital muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Obliquus superior capitis muscle",
+  "description": "The obliquus capitis superior muscle (/əˈblaɪkwəs ˈkæpɪtɪs/) is a small muscle in the upper back part of the neck and is one of the suboccipital muscles and part of the suboccipital triangle.\n\nIt arises from the lateral mass of the atlas bone.",
+  "wiki_text": "It passes superiorly and posteriorly to insert into the lateral half of the inferior nuchal line on the external surface of the occipital bone.\n\nThe muscle is innervated by the suboccipital nerve, the dorsal ramus of the first spinal nerve.\n\nIt acts at the atlanto-occipital joint to extend the head and flex the head to the ipsilateral side.\n\nhttps://en.wikipedia.org/wiki/Obliquus_capitis_superior_muscle",
+  "origin": [
+    "Occipital bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "obliquus_superior_capitis_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "occipital_bone_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

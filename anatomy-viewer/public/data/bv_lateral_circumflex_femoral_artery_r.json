@@ -1,0 +1,32 @@
+{
+ "id": "bv_lateral_circumflex_femoral_artery_r",
+ "name": "Lateral circumflex femoral artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_lateral_circumflex_femoral_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral circumflex femoral artery",
+ "description": "LATERAL CIRCUMFLEX FEMORAL ARTERY\n\nThe lateral circumflex femoral artery, also known as the lateral femoral circumflex artery, or the external circumflex artery, is an artery in the upper thigh.",
+ "wiki_text": "== Structure ==\n\nThe lateral femoral circumflex artery usually arises from the lateral side of the profunda femoris artery, but may occasionally arise directly from the femoral artery.\n\nIt is the largest branch of the profunda femoris artery.\n\nIt passes horizontally between the divisions of the femoral nerve.\n\nIt also passes behind the sartorius muscle and rectus femoris muscle.\n\nIt divides into ascending, transverse, and descending branches.\n\nThe artery usually courses anterior to the femoral neck.\n\n=== Branches ===\n\nThe lateral circumflex femoral artery has three branches:\n\nThe ascending branch of lateral circumflex femoral artery passes upward, beneath the tensor fasciae latae muscle, to the lateral aspect of the hip, and anastomoses with the terminal branches of the superior gluteal and deep circumflex iliac artery.\nThe descending branch of lateral circumflex femoral artery runs downward, behind the rectus femoris, upon the vastus lateralis, to which it gives offsets; one long branch descends in the muscle as far as the knee, and anastomoses with the superior lateral genicular artery.\n\nIt is accompanied by the branch of the femoral nerve to the vastus lateralis muscle.\nThe transverse branch of lateral circumflex femoral artery is a small artery in the thigh.\n\nIt is the smallest branch of the lateral circumflex femoral artery and passes lateralward over the vastus intermedius, pierces the vastus lateralis, and winds around the femur, just below the greater trochanter, anastomosing on the back of the thigh with the medial femoral circumflex artery, the inferior gluteal artery, and the perforating arteries of the profunda femoris artery.\n\n=== Variation ===\n\nThe lateral femoral circumflex artery has a variable origin.\n\nIn 67% of people, it arises 1.5 cm below the origin of the profunda femoris artery, and in others it arises at different distances from the origin.\n\nIn up to 20% of people, it arises directly from the femoral artery.\nA rare variant, where the lateral circumflex femoral artery passes posterior to the femoral nerve, has also been reported.\n\nThis is significant in orthopaedic surgery.\n\nhttps://en.wikipedia.org/wiki/Lateral_circumflex_femoral_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

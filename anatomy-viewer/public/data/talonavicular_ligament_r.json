@@ -1,0 +1,32 @@
+{
+ "id": "talonavicular_ligament_r",
+ "name": "Talonavicular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "talonavicular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Talonavicular ligament",
+ "description": "TALONAVICULAR LIGAMENT\n\nThe (dorsal) talonavicular ligament is a broad, thin band, which connects the neck of the talus to the dorsal surface of the navicular bone; it is covered by the Extensor tendons.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_talonavicular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

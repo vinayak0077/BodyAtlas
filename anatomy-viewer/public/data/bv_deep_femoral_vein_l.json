@@ -1,0 +1,32 @@
+{
+ "id": "bv_deep_femoral_vein_l",
+ "name": "Deep femoral vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_deep_femoral_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep femoral vein",
+ "description": "DEEP FEMORAL VEIN\n\nThe profunda femoris vein, (or deep femoral vein) is a large deep vein in the thigh.",
+ "wiki_text": "It receives blood from the inner thigh and proceeds superiorly and medially running alongside the profunda femoris artery to join with the femoral vein approximately at the level of the inferior-most portion of the ischial tuberosity.\n\n== Function ==\n\nThe deep vein of the thigh drains the inner thigh.\n\nIt contributes the largest volume of blood entering the femoral vein.\n\n== Clinical significance ==\n\nThe deep vein of the thigh is commonly affected by phlebitis which can be a dangerous condition in the case of a thrombus, or blood clot, forming, as the thrombus may dislodge and travel to the lungs, causing pulmonary embolism.\n\nThis is a possible complication of immobility due to excessive bed rest following a surgery or disability, an excessively sedentary lifestyle or hereditary dispositions such as the factor V Leiden mutation.\n\nhttps://en.wikipedia.org/wiki/Deep_vein_of_the_thigh",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

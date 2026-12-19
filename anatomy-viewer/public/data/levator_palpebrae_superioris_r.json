@@ -1,0 +1,40 @@
+{
+  "id": "levator_palpebrae_superioris_r",
+  "name": "Levator palpebrae superioris",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "levator_palpebrae_superioris_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Levator palpebrae superioris",
+  "description": "The levator palpebrae superioris (Latin: elevating muscle of upper eyelid) is the muscle in the orbit that elevates the upper eyelid.\n\n== Structure ==",
+  "wiki_text": "The levator palpebrae superioris originates from inferior surface of the lesser wing of the sphenoid bone, just above the optic foramen.\n\nIt broadens and decreases in thickness (becomes thinner) and becomes the levator aponeurosis.\n\nThis portion inserts on the skin of the upper eyelid, as well as the superior tarsal plate.\n\nIt is a skeletal muscle.\n\nThe superior tarsal muscle, a smooth muscle, is attached to the levator palpebrae superioris, and inserts on the superior tarsal plate as well.\n\n=== Blood supply ===\n\nThe levator palebrae superioris receives its blood supply from branches of the ophthalmic artery, specifically, muscular branches and the supraorbital artery.\n\nBlood is drained into the superior ophthalmic vein.\n\n=== Nerve supply ===\n\nThe levator palpebrae superioris receives motor innervation from the superior division of the oculomotor nerve.\n\nThe smooth muscle that originates from its undersurface, called the superior tarsal muscle is innervated by postganglionic sympathetic axons from the superior cervical ganglion.\n\n== Function ==\n\nThe levator palpebrae superioris elevates the upper eyelid.\n\n== Clinical significance ==\n\nDamage to this muscle or its innervation can cause ptosis, which is drooping of the eyelid.\n\nLesions in CN III can cause ptosis, because without stimulation from the oculomotor nerve the levator palpebrae cannot oppose the force of gravity, and the eyelid droops.\n\nPtosis can also result from damage to the adjoining superior tarsal muscle or its sympathetic innervation.\n\nSuch damage to the sympathetic supply occurs in Horner's syndrome and presents as a partial ptosis.\n\nIt is important to distinguish between these two very different causes of ptosis.\n\nThis can usually be done clinically without issue, as each type of ptosis is accompanied by other distinct clinical findings.\n\nThe ptosis seen in paralysis of the levator palpebrae superioris is usually more pronounced than that seen due to paralysis of the superior tarsal muscle.\n\nhttps://en.wikipedia.org/wiki/Levator_palpebrae_superioris_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

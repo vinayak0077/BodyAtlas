@@ -1,0 +1,32 @@
+{
+ "id": "mastoid_nodes_l",
+ "name": "Mastoid nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "mastoid_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Mastoid nodes",
+ "description": "MASTOID NODES\n\nThe mastoid lymph nodes (retroauricular lymph nodes or posterior auricular glands) are a small group of lymph nodes, usually two in number, located just beneath the ear, on the mastoid insertion of the sternocleidomastoideus muscle, beneath the posterior auricular muscle.",
+ "wiki_text": "Their mastoid lymph nodes receives lymph from the posterior part of the temporoparietal region, the upper part of the cranial surface of the visible ear and the back of the ear canal.\n\nThe lymph then passes to the superior deep cervical glands.\n\nhttps://en.wikipedia.org/wiki/Mastoid_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

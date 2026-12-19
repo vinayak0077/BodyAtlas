@@ -1,0 +1,46 @@
+{
+  "id": "levator_nasolabialis_r",
+  "name": "Levator nasolabialis",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "levator_nasolabialis_r",
+  "group": null,
+  "hierarchy": [
+    "Facial muscles",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Levator nasolabialis",
+  "description": "LEVATOR NASOLABIALIS/\n\nLEVATOR LABII SUPERIORIS ALAEQUE NASI MUSCLE",
+  "wiki_text": "The levator labii superioris alaeque nasi muscle is, translated from Latin, the \"lifter of both the upper lip and of the wing of the nose\".\n\nIt has the longest name of any muscle in an animal.\n\nThe muscle is attached to the upper frontal process of the maxilla and inserts into the skin of the lateral part of the nostril and upper lip.\n\n== Overview ==\n\nHistorically known as Otto's muscle, it dilates the nostril and elevates the upper lip, enabling one to snarl.\n\nElvis Presley is famous for his use of this expression, earning the muscle's nickname \"The Elvis muscle\".\n\nA mnemonic to remember its name is, \"Little Ladies Snore All Night.\"  Snore- because it is the labial elevator closest to the nose.\n\nThe levator labii superioris alaeque nasi is sometimes referred to as the \"angular head\" of the levator labii superioris muscle.\n\nhttps://en.wikipedia.org/wiki/Levator_labii_superioris_alaeque_nasi_muscle",
+  "origin": [
+    "Maxilla"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "levator_nasolabialis__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "maxilla_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

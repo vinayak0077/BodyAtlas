@@ -1,0 +1,32 @@
+{
+ "id": "bv_circumflex_artery_of_heart",
+ "name": "Circumflex artery of heart",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_circumflex_artery_of_heart",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Circumflex artery of heart",
+ "description": "CIRCUMFLEX ARTERY OF HEART\n/CIRCUMFLEX BRANCH OF LEFT CORONARY ARTERY\n\nThe \"LCX\", or left circumflex artery (or circumflex artery, or circumflex branch of the left coronary artery) is an artery of the heart.",
+ "wiki_text": "== Description ==\n\nThe LCX follows the left part of the coronary sulcus, running first to the left and then to the right, reaching nearly as far as the posterior longitudinal sulcus.\n\nThere have been multiple anomalies described, for example the left circumflex having an aberrant course from the right coronary artery.\n\n== Branches ==\n\nThe circumflex artery curves to the left around the heart within the coronary sulcus, giving rise to one or more left marginal arteries (also called obtuse marginal branches (OM)) as it curves toward the posterior surface of the heart.\n\nIt helps form the posterior left ventricular branch or posterolateral artery.\n\nThe circumflex artery ends at the point where it joins to form to the posterior interventricular artery in 15% of all cases, which lies in the posterior interventricular sulcus.\n\nIn the other 85% of all cases the posterior interventricular artery comes out of the right coronary artery.\n\nWhen the left circumflex supplies the posterior descending artery in those 15% of cases, it is known as a left dominant circulation.\n\n== Structures supplied ==\n\nThe LCX supplies the posterolateral left ventricle and the anterolateral papillary muscle.\n\nIt also supplies the sinoatrial nodal artery in 38% of people.\n\nIt supplies 15-25% of the left ventricle in right-dominant systems.\n\nIf the coronary anatomy is left-dominant, the LCX supplies 40-50% of the left ventricle.\n\n(See Coronary circulation for description of dominance.)\n\nhttps://en.wikipedia.org/wiki/Circumflex_branch_of_left_coronary_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

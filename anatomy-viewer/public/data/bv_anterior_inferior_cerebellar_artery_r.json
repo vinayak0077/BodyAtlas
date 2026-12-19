@@ -1,0 +1,32 @@
+{
+ "id": "bv_anterior_inferior_cerebellar_artery_r",
+ "name": "Anterior inferior cerebellar artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_anterior_inferior_cerebellar_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior inferior cerebellar artery",
+ "description": "ANTERIOR INFERIOR CEREBELLAR ARTERY\n\nThe anterior inferior cerebellar artery (AICA) is one of three pairs of arteries that supplies blood to the cerebellum.\nIt arises from the basilar artery on each side at the level of the junction between the medulla oblongata and the pons in the brainstem.",
+ "wiki_text": "It has a variable course, passing backward to be distributed to the anterior part of the undersurface of the cerebellum, anastomosing with both the posterior inferior cerebellar (PICA) branch of the vertebral artery and the superior cerebellar artery.\nIt also gives off the internal auditory or labyrinthine artery in most cases; however, the labyrinthine artery can less commonly emerge as a branch of the basilar artery.\nThe amount of tissue supplied by the AICA is variable, depending upon whether the PICA is more or less dominant, but usually includes the anteroinferior surface of the cerebellum, the flocculus, middle cerebellar peduncle and inferolateral portion of the pons.\n\n== Clinical significance ==\n\nOcclusion of AICA is considered rare, but generally results in a lateral pontine syndrome, also known as AICA syndrome.\n\nThe symptoms include sudden onset of vertigo and vomiting, nystagmus, dysarthria, falling to the side of the lesion (due to damage to vestibular nuclei), and a variety of ipsilateral features including hemiataxia, loss of all modalities of sensation of the face (due to damage to the principal sensory trigeminal nucleus), facial paralysis (due to damage to the facial nucleus), and hearing loss and tinnitus (due to damage to the cochlear nuclei).\nVertigo may sometimes present as an isolated symptom several weeks or months before acute ischemia and cerebral infarction occurs, probably with the meaning of transient ischemia of the inner ear or the vestibular nerve. \nThere is also loss of pain and temperature sensation from the contralateral limbs and trunk, which can lead to diagnostic confusion with lateral medullary syndrome, which also gives rise to \"crossed\" neurological signs but does not normally cause cochlear symptoms, severe facial palsy or multimodal facial sensory loss.\n\nhttps://en.wikipedia.org/wiki/Anterior_inferior_cerebellar_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

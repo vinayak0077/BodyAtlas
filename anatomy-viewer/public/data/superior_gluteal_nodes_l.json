@@ -1,0 +1,32 @@
+{
+ "id": "superior_gluteal_nodes_l",
+ "name": "Superior gluteal nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "superior_gluteal_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior gluteal nodes",
+ "description": "SUPERIOR GLUTEAL NODES\n\nLocated along the superior gluteal artery for the wall of the pelvis.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

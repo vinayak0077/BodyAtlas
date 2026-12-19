@@ -1,0 +1,38 @@
+{
+  "id": "arytenoid_cartilage_r",
+  "name": "Arytenoid cartilage",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "arytenoid_cartilage_r",
+  "group": null,
+  "hierarchy": [
+    "Laryngeal cartilages",
+    "Skeletal system"
+  ],
+  "text_from": "Arytenoid cartilage",
+  "description": "The arytenoid cartilages () are a pair of small three-sided pyramids which form part of the larynx.\n\nThey are the site of attachment of the vocal cords.",
+  "wiki_text": "Each is pyramidal or ladle-shaped and has three surfaces, a base, and an apex.\n\nThe arytenoid cartilages allow for movement of the vocal cords by articulating with the cricoid cartilage.\n\nIt may be affected by arthritis, dislocations, or sclerosis.\n\n== Structure ==\n\nThe arytenoid cartilages are part of the posterior part of the larynx.\n\n=== Surfaces ===\n\nThe posterior surface is triangular, smooth, concave, and gives attachment to the arytenoid muscle and transversus.\n\nThe antero-lateral surface is somewhat convex and rough.\n\nOn it, near the apex of the cartilage, is a rounded elevation (colliculus) from which a ridge (crista arcuata) curves at first backward and then downward and forward to the vocal process.\n\nThe lower part of this crest intervenes between two depressions or foveæ, an upper, triangular, and a lower oblong in shape; the latter gives attachment to the thyroarytenoid muscle (vocal muscle).\n\nThe medial surface is narrow, smooth, and flattened, covered by mucous membrane.\n\nIt forms the lateral boundary of the intercartilaginous part of the rima glottidis.\n\n=== Base and apex ===\n\nThe base of each cartilage is broad, and on it is a concave smooth surface, for articulation with the cricoid cartilage.\n\nIts lateral angle is called the muscular process.\n\nIts anterior angle is called the vocal process.\n\nThe apex of each cartilage is pointed, curved backward and medialward, and surmounted by a small conical, cartilaginous nodule, the corniculate cartilage.\n\nIt articulates with the cricoid lamina with a ball-and-socket joint.\n\n== Function ==\n\nThe arytenoid cartilages allow the vocal folds to be tensed, relaxed, or approximated.\n\nThey articulate with the supero-lateral parts of the cricoid cartilage lamina, forming the cricoarytenoid joints at which they can come together, move apart, tilt anteriorly or posteriorly, and rotate.\n\n== Clinical significance ==\n\n=== Arthritis ===\n\nRheumatoid arthritis and osteoarthritis can affect the cricoarytenoid joint.\n\nThis can cause airway obstruction, which may be life-threatening.\n\n=== Dislocation ===\n\nRarely, the arytenoid cartilage may be dislocated.\n\nThis is most often caused by tracheal intubation, major trauma to the larynx, or more rarely a laryngeal mask airway.\n\nThis may cause symptoms with problems breathing, such as \"breathiness\" when breathing.\n\nElectromyography and CT scans of the larynx may be used to assess a dislocation in detail.\n\nDislocations may be reduced using an endoscope.\n\n=== Laryngeal cancer ===\n\nSome cases of laryngeal cancer cause the arytenoid cartilage to appear sclerotic.\n\nThis may be observed, and is highly predictive of laryngeal cancer.\n\n== History ==\n\n=== Etymology ===\n\nThe term \"arytenoid\" comes from Ancient Greek ἀρύταινα arytaina meaning \"ladle\" and εἶδος eidos, meaning \"form\".\n\nThey are also often described as \"pyramid\" shaped.\n\nThe word \"arytenoid\" is pronounced .\n\n== Other animals ==\n\nThe arytenoid cartilages are in the larynxes of many animals, including horses.\n\nhttps://en.wikipedia.org/wiki/Arytenoid_cartilage",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

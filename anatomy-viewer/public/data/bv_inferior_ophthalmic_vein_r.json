@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_ophthalmic_vein_r",
+ "name": "Inferior ophthalmic vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_ophthalmic_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior ophthalmic vein",
+ "description": "INFERIOR OPHTHALMIC VEIN\n\nThe inferior ophthalmic vein is a vein of the orbit around the eye.",
+ "wiki_text": "It receives veins from many structures.\n\nIt divides into two branches, one of which ends in the pterygoid plexus through the inferior orbital fissure, and the other which ends in the cavernous sinus through the superior orbital fissure.\n\nIt drains blood from the inferior rectus muscle, the inferior oblique muscle, the lateral rectus muscle, the inferior conjunctiva, and the lacrimal sac.\n\nIt can be affected in periorbital cellulitis.\n\n== Structure ==\n\nThe inferior ophthalmic vein begins in a venous network at the anterior floor and medial wall of the orbit.\n\nIt receives some vorticose veins, and other veins from the inferior rectus muscle, the inferior oblique muscle, the lateral rectus muscle, the lacrimal sac, and the conjunctiva.\n\nIt runs backward in the lower part of the orbit, lying above the inferior rectus muscle.\nThe inferior ophthalmic vein divides into two branches.\n\nOne branch passes through the inferior orbital fissure, and joins the pterygoid venous plexus.\n\nThe other branch enters the skull through the superior orbital fissure, and ends in the cavernous sinus.\n\nIt drains either by a separate opening, or more frequently by merging with the superior ophthalmic vein.\n\n== Function ==\n\nThe inferior ophthalmic vein drains the orbit.\n\nIt drains blood from the inferior rectus muscle, the inferior oblique muscle, the lateral rectus muscle, the inferior conjunctiva, and the lacrimal sac.\n\nThe superior ophthalmic vein also helps to drain the orbit.\n\n== Clinical significance ==\n\nIn periorbital cellulitis, the inferior ophthalmic vein may be compressed.\n\nThis can increase pressure, causing oedema.\n\nhttps://en.wikipedia.org/wiki/Inferior_ophthalmic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

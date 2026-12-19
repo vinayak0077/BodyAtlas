@@ -1,0 +1,51 @@
+{
+  "id": "rectus_posterior_major_capitis_muscle_r",
+  "name": "Rectus posterior major capitis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "rectus_posterior_major_capitis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Suboccipital muscles",
+    "Epaxial muscles",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Rectus posterior major capitis muscle",
+  "description": "The rectus capitis posterior major (or rectus capitis posticus major, both being Latin for larger posterior straight muscle of the head) arises by a pointed tendon from the spinous process of the axis, and, becoming broader as it ascends, is inserted into the lateral part of the inferior nuchal line of the occipital bone and the surface of the bone immediately below the line.\n\nA soft tissue connection bridging from the rectus capitis posterior major to the cervical dura mater was described in 2011.",
+  "wiki_text": "Various clinical manifestations may be linked to this anatomical relationship.\n\nIt has also been postulated that this connection serves as a monitor of dural tension along with the rectus capitis posterior minor and the obliquus capitis inferior.\n\nAs the muscles of the two sides pass upward and lateralward, they leave between them a triangular space, in which the rectus capitis posterior minor is seen.\n\nIts main actions are to extend and rotate the atlanto-occipital joint.\n\nhttps://en.wikipedia.org/wiki/Rectus_capitis_posterior_major_muscle",
+  "origin": [
+    "Occipital bone"
+  ],
+  "insertion": [
+    "Axis (C2)"
+  ],
+  "origin_markers": [
+    "rectus_posterior_major_capitis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "rectus_posterior_major_capitis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "axis_c2_u",
+    "occipital_bone_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

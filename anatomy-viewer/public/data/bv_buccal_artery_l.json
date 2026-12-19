@@ -1,0 +1,32 @@
+{
+ "id": "bv_buccal_artery_l",
+ "name": "Buccal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_buccal_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Buccal artery",
+ "description": "BUCCAL ARTERY\n\nThe buccal artery (buccinator artery) is a small artery in the head.",
+ "wiki_text": "It branches off the second part of the maxillary artery and supplies the cheek and buccinator muscle.\n\n== Course ==\n\nIt runs obliquely forward, between the pterygoideus internus and the insertion of the temporalis, to the outer surface of the buccinator, to which it is distributed, anastomosing with branches of the facial artery and with the infraorbital.\n\nFrom the infraorbital area, it descends bilaterally in the superficial face along the lateral margin of the nose, then running anti-parallel to the facial artery across the lateral oral region.\n\nhttps://en.wikipedia.org/wiki/Buccal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

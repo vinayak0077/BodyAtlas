@@ -1,0 +1,40 @@
+{
+  "id": "inguinal_ligament_r",
+  "name": "Inguinal ligament",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "inguinal_ligament_r",
+  "group": null,
+  "hierarchy": [
+    "External abdominal oblique muscle",
+    "Muscles of abdomen",
+    "Abdominal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Inguinal ligament",
+  "description": "The inguinal ligament (), also known as Poupart's ligament or groin ligament, is a band running from the pubic tubercle to the anterior superior iliac spine.\n\nIt forms the base of the inguinal canal through which an indirect inguinal hernia may develop.",
+  "wiki_text": "== Structure ==\n\nThe inguinal ligament runs from the anterior superior iliac crest of the ilium to the pubic tubercle of the pubic bone.\n\nIt is formed by the external abdominal oblique aponeurosis and is continuous with the fascia lata of the thigh.\n\nThere is some dispute over the attachments.Structures that pass deep to the inguinal ligament include:\n\nPsoas major, iliacus, pectineus\n\nFemoral nerve, artery, and vein\n\nLateral cutaneous nerve of thigh\n\nLymphatics\n\n== Function ==\n\nThe ligament serves to contain soft tissues as they course anteriorly from the trunk to the lower extremity.\n\nThis structure demarcates the superior border of the femoral triangle.\n\nIt demarcates the inferior border of the inguinal triangle.\n\nThe midpoint of the inguinal ligament, halfway between the anterior superior iliac spine and pubic tubercle, is the landmark for the femoral nerve.\n\nThe mid-inguinal point, halfway between the anterior superior iliac spine and the pubic symphysis, is the landmark for the femoral artery.\n\nThe external iliac arteries pass the inguinal ligament posteriorly and inferiorly.\n\n== History ==\n\nIt is also referred to as Poupart's ligament, because François Poupart gave it relevance in relation to hernial repair, calling it \"the suspender of the abdomen\" (French: \"le suspenseur de l'abdomen\").\n\nIt is sometimes termed the Fallopian ligament.\n\nColles' ligament is the reflex ligament and not the inguinal ligament.\n\nhttps://en.wikipedia.org/wiki/Inguinal_ligament",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

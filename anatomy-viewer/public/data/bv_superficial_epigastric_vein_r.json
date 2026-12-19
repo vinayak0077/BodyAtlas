@@ -1,0 +1,32 @@
+{
+ "id": "bv_superficial_epigastric_vein_r",
+ "name": "Superficial epigastric vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superficial_epigastric_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superficial epigastric vein",
+ "description": "SUPERFICIAL EPIGASTRIC VEIN\n\nThe superficial epigastric vein is a vein which travels with the superficial epigastric artery.",
+ "wiki_text": "It joins the accessory saphenous vein near the fossa ovalis.\n\nhttps://en.wikipedia.org/wiki/Superficial_epigastric_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

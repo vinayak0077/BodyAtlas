@@ -1,0 +1,45 @@
+{
+  "id": "eleventh_rib_r",
+  "name": "Eleventh rib",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Bones of thorax",
+  "file": "body_bones.glb",
+  "node": "eleventh_rib_r",
+  "group": null,
+  "hierarchy": [
+    "Floating ribs",
+    "False ribs",
+    "Ribs",
+    "Bones of thorax"
+  ],
+  "text_from": "Eleventh rib",
+  "description": "The phrase floating rib or vertebral rib (Latin: costae fluctuantes) refers to the two lowermost, the eleventh and twelfth rib pairs; so-called because they are attached only to the vertebrae–and not to the sternum or cartilage of the sternum.\n\nThese ribs are relatively small and delicate, and include a cartilaginous tip.",
+  "wiki_text": "",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "internal_abdominal_oblique_muscle_r",
+    "levatores_longi_costarum_r",
+    "longissimus_thoracis_muscle_r",
+    "serratus_posterior_inferior_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

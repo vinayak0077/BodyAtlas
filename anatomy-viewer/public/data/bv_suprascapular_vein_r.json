@@ -1,0 +1,32 @@
+{
+ "id": "bv_suprascapular_vein_r",
+ "name": "Suprascapular vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_suprascapular_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Suprascapular vein",
+ "description": "SUPRASCAPULAR VEIN\n\nThe suprascapular vein is a vein running above the scapula.",
+ "wiki_text": "It empties into the external jugular vein.\n\nhttps://en.wikipedia.org/wiki/Suprascapular_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

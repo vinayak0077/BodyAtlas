@@ -1,0 +1,41 @@
+{
+  "id": "vertebra_l3_u",
+  "name": "Vertebra L3",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "vertebra_l3_u",
+  "group": null,
+  "hierarchy": [
+    "Lumbar vertebrae",
+    "Vertebral column",
+    "Skeletal system"
+  ],
+  "text_from": "Vertebra L3",
+  "description": "LUMBAR VERTEBRAE\n\nThe lumbar vertebrae are, in human anatomy, the five vertebrae between the rib cage and the pelvis.",
+  "wiki_text": "They are the largest segments of the vertebral column and are characterized by the absence of the foramen transversarium within the transverse process (since it is only found in the cervical region) and by the absence of facets on the sides of the body (as found only in the thoracic region).\n\nThey are designated L1 to L5, starting at the top.\n\nThe lumbar vertebrae help support the weight of the body, and permit movement.\n\n== Human anatomy ==\n\n=== General characteristics ===\n\nThe figure on the left depicts the general characteristics of the first through fourth lumbar vertebrae.\n\nThe fifth vertebra contains certain peculiarities, which are detailed below.\n\nAs with other vertebrae, each lumbar vertebra consists of a vertebral body and a vertebral arch.\n\nThe vertebral arch, consisting of a pair of pedicles and a pair of laminae, encloses the vertebral foramen (opening) and supports seven processes.\n\n==== Body ====\n\nThe vertebral body of each lumbar vertebra is kidney shaped, wider from side to side than from front to back, and a little thicker in front than in back.\n\nIt is flattened or slightly concave above and below, concave behind, and deeply constricted in front and at the sides.\n\n==== Arch ====\n\nThe pedicles are very strong, directed backward from the upper part of the vertebral body; consequently, the inferior vertebral notches are of considerable depth.\n\nThe pedicles change in morphology from the upper lumbar to the lower lumbar.\n\nThey increase in sagittal width from 9 mm to up to 18 mm at L5.\n\nThey increase in angulation in the axial plane from 10 degrees to 20 degrees by L5.\n\nThe pedicle is sometimes used as a portal of entrance into the vertebral body for fixation with pedicle screws or for placement of bone cement as with kyphoplasty or vertebroplasty.\n\nThe laminae are broad, short, and strong.\n\nThey form the posterior portion of the vertebral arch.\n\nIn the upper lumbar region the lamina are taller than wide but in the lower lumbar vertebra the lamina are wider than tall.\n\nThe lamina connects the spinous process to the pedicles.\n\nThe vertebral foramen within the arch is triangular, larger than the thoracic vertebrae, but smaller than in the cervical vertebrae.\n\n==== Processes ====\n\nThe spinous process is thick, broad, and somewhat quadrilateral; it projects backward and ends in a rough, uneven border, thickest below where it is occasionally notched.The superior and inferior articular processes are well-defined, projecting respectively upward and downward from the junctions of pedicles and laminae.\n\nThe facets on the superior processes are concave, and look backward and medialward; those on the inferior are convex, and are directed forward and lateralward.\n\nThe former are wider apart than the latter since in the articulated column, the inferior articular processes are embraced by the superior processes of the subjacent vertebra.The transverse processes are long and slender.\n\nThey are horizontal in the upper three lumbar vertebrae and incline a little upward in the lower two.\n\nIn the upper three vertebrae they arise from the junctions of the pedicles and laminae, but in the lower two they are set farther forward and spring from the pedicles and posterior parts of the vertebral bodies.\n\nThey are situated in front of the articular processes instead of behind them as in the thoracic vertebrae, and are homologous with the ribs.\n\nThree portions or tubercles can be noticed in a transverse process of a lower lumbar vertebrae: the lateral or costiform process, the mammillary process, and the accessory process.\n\nThe costiform is lateral, the mammillary is superior (cranial), and the accessory is inferior (caudal).\n\nThe mammillary is connected in the lumbar region with the back part of the superior articular process.\n\nThe accessory process is situated at the back part of the base of the transverse process.\n\nThe tallest and thickest costiform process is usually that of L5.\n\n=== First and fifth lumbar vertebrae ===\n\nThe first lumbar vertebra is level with the anterior end of the ninth rib.\n\nThis level is also called the important transpyloric plane, since the pylorus of the stomach is at this level.\n\nOther important structures are also located at this level, they include; fundus of the gall bladder, celiac trunk, superior mesenteric artery, termination of spinal cord, beginning of filum terminalis, renal vessels, middle suprarenal arteries, and hila of kidneys.\n\nThe fifth lumbar vertebra is characterized by its body being much deeper in front than behind, which accords with the prominence of the sacrovertebral articulation; by the smaller size of its spinous process; by the wide interval between the inferior articular processes, and by the thickness of its transverse processes, which spring from the body as well as from the pedicles.\n\nThe fifth lumbar vertebra is by far the most common site of spondylolysis and spondylolisthesis.Most individuals have five lumbar vertebrae, while some have four or six.\n\nLumbar disorders that normally affect L5 will affect L4 or L6 in these latter individuals.\n\n=== Segmental movements ===\n\nThe range of segmental movements in a single segment is difficult to measure clinically, not only because of variations between individuals, but also because it is age and sex dependent.\n\nFurthermore, flexion and extension in the lumbal spine is the product of a combination of rotation and translation in the sagittal plane between each vertebra.Ranges of segmental movements in the lumbar spine (White and Punjabi, 1990) are (in degrees):\n\n=== Congenital anomalies ===\n\nCongenital vertebral anomalies can cause compression of the spinal cord by deforming the vertebral canal or causing instability.\n\n== Other animals ==\n\nAfrican apes have three and four lumbar vertebrae, (bonobos have longer spines with an additional vertebra) and humans normally five.\n\nThis difference, and because the lumbar spines of the extinct Nacholapithecus (a Miocene hominoid with six lumbar vertebrae and no tail) are similar to those of early Australopithecus and early Homo, it is assumed that the Chimpanzee-human last common ancestor also had a long vertebral column with a long lumbar region and that the reduction in the number of lumbar vertebrae evolved independently in each ape clade.\n\nThe limited number of lumbar vertebrae in chimpanzees and gorillas result in an inability to lordose (curve) their lumbar spines, in contrast to the spines of Old World monkeys and Nacholapithecus and Proconsul, which suggests that the last common ancestor was not \"short-backed\" as previously believed.\n\nhttps://en.wikipedia.org/wiki/Lumbar_vertebrae",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "longissimus_thoracis_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

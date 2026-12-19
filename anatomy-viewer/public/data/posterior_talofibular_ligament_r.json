@@ -1,0 +1,32 @@
+{
+ "id": "posterior_talofibular_ligament_r",
+ "name": "Posterior talofibular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "posterior_talofibular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior talofibular ligament",
+ "description": "POSTERIOR TALOFIBULAR LIGAMENT\n\nThe posterior talofibular ligament is a ligament that connects the fibula to the talus bone.",
+ "wiki_text": "It runs almost horizontally from the malleolar fossa of the lateral malleolus of the fibula to the lateral tubercle on the posterior surface of the talus.\n\nThis insertion lies immediately lateral to the groove for the tendon of the flexor hallucis longus.\n\nhttps://en.wikipedia.org/wiki/Posterior_talofibular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

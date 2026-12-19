@@ -1,0 +1,32 @@
+{
+ "id": "nv_posterior_division_of_mandibular_nerve_r",
+ "name": "Posterior division of mandibular nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_posterior_division_of_mandibular_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior division of mandibular nerve",
+ "description": "POSTERIOR DIVISION OF MANDIBULAR NERVE\n\nThe mandibular nerve divides into a small anterior and large posterior trunk after passing between tensor veli palatini, which is medial, and lateral pterygoid, which is lateral, and giving off a meningeal branch (nervus spinosus) and the nerve to medial pterygoid from its medial side.",
+ "wiki_text": "The posterior division gives off three main sensory branches, the auriculotemporal, lingual and inferior alveolar nerves and motor fibres to supply mylohyoid and the anterior belly of the digastric muscle:\n\n-the auriculotemporal nerve\n-the lingual nerve\n-and the inferior alveolar nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

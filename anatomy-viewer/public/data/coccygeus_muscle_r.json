@@ -1,0 +1,40 @@
+{
+  "id": "coccygeus_muscle_r",
+  "name": "Coccygeus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "coccygeus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Pelvic diaphragm",
+    "Muscles of pelvis",
+    "Pelvic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Coccygeus muscle",
+  "description": "The coccygeus muscle or ischiococcygeus is a muscle of the pelvic floor, located posterior to levator ani and anterior to the sacrospinous ligament.\n\n== Structure ==",
+  "wiki_text": "The coccygeus muscle is posterior to levator ani and anterior to the sacrospinous ligament in the pelvic floor.\n\nIt is a triangular plane of muscular and tendinous fibers.\n\nIt arises by its apex from the spine of the ischium and sacrospinous ligament.\n\nIt is inserted by its base into the margin of the coccyx and into the side of the lowest piece of the sacrum.\n\nIn combination with the levator ani, it forms the pelvic diaphragm.\n\nThe pudendal nerve runs between the coccygeus muscle and the piriformis muscle, superficial to the coccygeus muscle.\n\n=== Nerve supply ===\n\nThe coccygeus muscle is innervated by the pudendal nerve, which runs between it and the piriformis muscle.\n\n== Function ==\n\nThe coccygeus muscle assists the levator ani and piriformis muscle in closing in the back part of the outlet of the pelvis.\n\nThis helps to support the vagina in women, and the other pelvic organs.\n\nhttps://en.wikipedia.org/wiki/Coccygeus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

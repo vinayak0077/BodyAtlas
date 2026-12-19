@@ -1,0 +1,32 @@
+{
+ "id": "acromioclavicular_ligament_r",
+ "name": "Acromioclavicular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "acromioclavicular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Acromioclavicular ligament",
+ "description": "ACROMIOCLAVICULAR LIGAMENT\n\nThe acromioclavicular ligament is part of the acromioclavicular joint.",
+ "wiki_text": "It is divided into two parts: superior and inferior.\n\n== Superior acromioclavicular ligament ==\n\nThis ligament is a quadrilateral band, covering the superior part of the articulation, and extending between the upper part of the lateral end of the clavicle and the adjoining part of the upper surface of the acromion.\n\nIt is composed of parallel fibers, which interlace with the aponeuroses of the trapezius and deltoideus; below, it is in contact with the articular disk when this is present.\n\nThis ligament provides horizontal stability to the acromioclavicular joint\n\n== Inferior acromioclavicular ligament ==\n\nThis ligament is somewhat thinner than the preceding; it covers the under part of the articulation, and is attached to the adjoining surfaces of the two bones.\n\nIt is in relation, above, in rare cases with the articular disk; below, with the tendon of the supraspinatus.\n\nhttps://en.wikipedia.org/wiki/Acromioclavicular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

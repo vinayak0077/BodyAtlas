@@ -1,0 +1,32 @@
+{
+ "id": "costoclavicular_ligament_r",
+ "name": "Costoclavicular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "costoclavicular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Costoclavicular ligament",
+ "description": "COSTOCLAVICULAR LIGAMENT\n\nThe costoclavicular ligament also known as the rhomboid ligament or Halsted's ligament is a ligament of the shoulder girdle.",
+ "wiki_text": "It is short, flat, and rhomboid in form.\n\nIt is the major stabilizing factor of the sternoclavicular joint and is the axis of movement of the joint, especially during elevation of the clavicle.\n\nAttached below to the upper and medial part of the cartilage of the first rib, it ascends at an angle posteriorly and laterally, and is fixed above to the costal tuberosity on the inferior aspect of the clavicle.\n\nIt is in relation, in front, with the tendon of origin of the subclavius; behind, with the subclavian vein.\n\nhttps://en.wikipedia.org/wiki/Costoclavicular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

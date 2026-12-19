@@ -1,0 +1,40 @@
+{
+  "id": "lateral_crico_arytenoid_muscle_r",
+  "name": "Lateral crico-arytenoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "lateral_crico_arytenoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Laryngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Lateral crico-arytenoid muscle",
+  "description": "Origin: superior border and lateral external surface of the cricoid cartilage.\n\nInsertion: lateral border of muscular process of arytenoid cartilage and surrounding region.",
+  "wiki_text": "Synergic of the closing of the rima glottidis.\n\nInnervation: recurrent laryngeal nerve",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

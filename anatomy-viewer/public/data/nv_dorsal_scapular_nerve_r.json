@@ -1,0 +1,32 @@
+{
+ "id": "nv_dorsal_scapular_nerve_r",
+ "name": "Dorsal scapular nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_dorsal_scapular_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal scapular nerve",
+ "description": "DORSAL SCAPULAR NERVE\n\nThe dorsal scapular nerve is a branch of the brachial plexus.",
+ "wiki_text": "It supplies rhomboid major muscle, rhomboid minor muscle, and levator scapulae muscle.\n\nIt causes the scapula to be moved medially towards the vertebral column.\n\nDorsal scapular nerve syndrome can cause a winged scapula, with pain and limited motion.\n\n== Structure ==\n\nThe dorsal scapular nerve arises from the brachial plexus, usually from the plexus root (anterior/ventral ramus) of the cervical nerve C5.\n\nOnce the nerve leaves C5 it commonly pierces the middle scalene muscle.\n\nIt continues deep to levator scapulae muscle and the rhomboids (minor superior to major).\n\nThe nerve is accompanied by one of two arteries: \n    either the dorsal scapular artery (the only artery that branches off the third part of the subclavian artery, although its origin is highly variable in humans) or, when the dorsal scapular artery is absent, the deep branch of the transverse cervical artery.\n\nThe latter is one of three arteries branching off the thyrocervical trunk, a branch of the first part of the subclavian artery, with the other two branches being the suprascapular artery, and the inferior thyroid artery.\n\n== Function ==\n\nThe dorsal scapular nerve provides motor innervation to the rhomboid muscles, which pull the scapula medially towards the vertebral column, and levator scapulae muscle, which elevates the scapula.\n\nThis helps to stabilise the scapula.\n\n== Clinical Significance ==\n\nInjury to the dorsal scapular nerve is usually apparent on inspection when the scapula on the injured side is located farther from the midline than the uninjured scapula.\n\nThe patient would be unable to pull their shoulder back, as when standing at attention.\n\nIsolated dorsal scapular nerve injury is uncommon, but case reports usually involve injury to the scalene muscles.\n\n=== Dorsal scapular nerve syndrome ===\n\nDorsal scapular nerve syndrome can be caused by nerve compression syndrome.\n\nA winged scapula is the most common symptom.\n\nShoulder pain may occur.\n\nIt causes weakness in rhomboid major muscle, rhomboid minor muscle, and levator scapulae muscle.\n\nThe range of motion of the shoulder may be limited.\n\nTreatment is usually conservative.\n\nhttps://en.wikipedia.org/wiki/Dorsal_scapular_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,38 @@
+{
+ "id": "br_pyramid_of_medulla_oblongata_r",
+ "name": "Pyramid of medulla oblongata",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_pyramid_of_medulla_oblongata_r",
+ "group": "Medulla oblongata",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Brainstem",
+  "Medulla oblongata"
+ ],
+ "text_from": "Pyramid of medulla oblongata",
+ "description": "PYRAMID OF MEDULLA OBLONGATA/\nMEDULLARY PYRAMIDS (BRAINSTEM)\n\nThe medullary pyramids are paired white matter structures of the brainstem's medulla oblongata that contain motor fibers of the corticospinal and corticobulbar tracts – known together as the pyramidal tracts.",
+ "wiki_text": "The lower limit of the pyramids is marked when the fibers cross (decussate).\n\n== Structure ==\n\nThe ventral portion of the medulla oblongata contains the medullary pyramids.\n\nThese two ridge-like structures travel along the length of the medulla oblongata and are bordered medially by the anterior median fissure.\n\nThey each have an anterolateral sulcus along their lateral borders, where the hypoglossal nerve emerges from.\n\nAlso at the side of each pyramid there is a pronounced bulge known as an olive.\n\nFibers of the posterior column, which transmit sensory and proprioceptive information, are located behind the pyramids on the medulla oblongata.\n\nThe medullary pyramids contain motor fibers that are known as the corticobulbar and corticospinal tracts.\n\nThe corticospinal tracts are on the anterior surface of the pyramids.\n\nThese tracts transport motor signals that originated in the precentral gyrus and travelled through the internal capsule to the medulla oblongata and pyramids.\n\nExtrapyramidal tracts are those motor tracts that do not traverse the medullary pyramids.\n\nAt the pyramids' most caudal end, the corticospinal axons decussate (or cross over) the midline and continue down the spinal cord on the contralateral side.\n\nThe fibers that decussated will go down the lateral corticospinal tract while the fibers that did not decussate will travel down the anterior corticospinal tract.\n\nNearly 90 percent of the fibers decussate and travel down the lateral corticospinal tract while the other 10 percent travels down the anterior corticospinal tract.\n\n=== Decussation ===\n\nThe two pyramids contain the motor fibers that pass from the brain to the medulla oblongata and spinal cord.\n\nThese are the corticobulbar and corticospinal fibers that make up the pyramidal tracts.\n\nAbout 90% of these fibers leave the pyramids in successive bundles and decussate (cross over) in the anterior median fissure of the medulla oblongata as the pyramidal decussation or motor decussation.\n\nHaving crossed over at the middle line, they pass down in the posterior part of the lateral funiculus as the lateral corticospinal tract.\n\nThe other 10% of the fibers stay uncrossed in the anterior corticospinal tract.\n\nThe pyramidal decussation marks the border between the spinal cord and the medulla oblongata.\n\n== Function ==\n\nThe medullary pyramids contain the motor fibers of the pyramidal tracts – the corticospinal and corticobulbar tracts.\n\n== Clinical significance ==\n\nWhiplash as a result of a car accident can lead to brainstem injuries that affect the pyramids at the medulla oblongata.\n\nThese pyramid injuries are usually a result of a dislocation at the occiput or spinal level C1.\n\nInjuries to the pyramids of the medulla oblongata can also be caused by the quick hyperextension of the neck (cervical region of the spine).\n\nHyperextension of the neck can pull and tear the pyramids, leading to a variety of symptoms such as weakness in all four limbs, difficulty swallowing, and difficulty speaking.\n\nA bilateral infarction in the pyramids of the medulla can result in motor quadriplegia.\n\nThis is rare, however, as there have only been four cases of this reported.\n\nhttps://en.wikipedia.org/wiki/Medullary_pyramids_(brainstem)",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_obturator_artery_l",
+ "name": "Obturator artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_obturator_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Obturator artery",
+ "description": "OBTURATOR ARTERY\n\nThe obturator artery is a branch of the internal iliac artery that passes antero-inferiorly (forwards and downwards) on the lateral wall of the pelvis, to the upper part of the obturator foramen, and, escaping from the pelvic cavity through the obturator canal, it divides into both an anterior and a posterior branch.",
+ "wiki_text": "== Structure ==\n\nIn the pelvic cavity this vessel is in relation, laterally, with the obturator fascia; medially, with the ureter, ductus deferens, and peritoneum; while a little below it is the obturator nerve.\nThe obturator artery usually arises from the internal iliac artery.\n\nInside the pelvis the obturator artery gives off iliac branches to the iliac fossa, which supply the bone and the Iliacus, and anastomose with the ilio-lumbar artery; a vesical branch, which runs backward to supply the bladder; and a pubic branch, which is given off from the vessel just before it leaves the pelvic cavity.\nThe pubic branch ascends upon the back of the pubis, communicating with the corresponding vessel of the opposite side, and with the inferior epigastric artery.\n\n=== Outside the pelvis ===\n\nAfter passing through the obturator canal and outside of the pelvis, the obturator artery divides at the upper margin of the obturator foramen, into an anterior branch and a posterior branch of the obturator artery which encircle the foramen under cover of the obturator externus.\nThe anterior branch of the obturator artery is a small artery in the thigh and runs forward on the outer surface of the obturator membrane and then curves downward along the anterior margin of the obturator foramen.\nIt distributes branches to the obturator externus, pectineus, adductors, and gracilis muscle, and anastomoses with the posterior branch and with the medial femoral circumflex artery.\nThe posterior branch of the obturator artery is a small artery in the thigh and follows the posterior margin of the foramen and turns forward on the inferior ramus of the ischium, where it anastomoses with the anterior branch.\nIt gives twigs to the muscles attached to the ischial tuberosity and anastomoses with the inferior gluteal artery.\n\nIt also supplies an articular branch which enters the hip-joint through the acetabular notch, ramifies in the fat at the bottom of the acetabulum and sends a twig along the ligament of head of femur (ligamentum teres) to the head of the femur.\nThe blood supply to the femoral head and neck is enhanced by the artery of the ligamentum teres derived from the obturator artery.\n\nIn adults, this is small and doesn't have much importance, but in children whose epiphyseal line is still made of cartilage (which doesn't allow blood supply through it), it helps to supply the head and neck of the femur on its own.\nThe articular branch is usually patent until roughly 15 years of age.\n\nIn adults it does not provide enough blood supply to prevent avascular necrosis in upper femur fractures.\n\n=== Variation ===\n\nThe obturator artery usually arises from the main stem or from the anterior trunk of the internal iliac artery.\n\nIt may arise from the superior gluteal artery, and occasionally it arises from the external iliac.\nIn about two out of every seven cases it arises from the inferior epigastric and descends almost vertically to the upper part of the obturator foramen.\n\nThe artery in this course usually lies in contact with the external iliac vein, and on the lateral side of the femoral ring (Figure A on diagram).\n\nIt can also pass medial to the femoral ring along the margin of the lacunar ligament (Figure B).\n\nIn either case it would be at risk of injury during the operation to repair a femoral hernia, whether the hernia is reducible, incarcerated or strangulated.\n\nWhen the obturator artery travels along the lacunar ligament, it nearly encircles the femoral ring and can be lacerated during a femoral hernia repair.\n\nMost femoral hernias are repaired through a small (1/2 to 3/4 inch) incision in the groin area, rather than through the abdomen, so if a laceration were to occur, bleeding may not be immediately recognized and result in significant blood loss into the peritoneal cavity.\n\nBecause of this danger, the anatomic variant in Figure B is sometimes referred to as the \"crown of death\" (corona mortis) .\n\nhttps://en.wikipedia.org/wiki/Obturator_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

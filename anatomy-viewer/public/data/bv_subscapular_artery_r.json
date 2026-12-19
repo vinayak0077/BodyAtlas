@@ -1,0 +1,32 @@
+{
+ "id": "bv_subscapular_artery_r",
+ "name": "Subscapular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_subscapular_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Subscapular artery",
+ "description": "SUBSCAPULAR ARTERY\n\nThe subscapular artery, the largest branch of the axillary artery, arises from the third part of the axillary artery at the lower border of the subscapularis muscle, which it follows to the inferior angle of the scapula, where it anastomoses with the lateral thoracic and intercostal arteries, and with the descending branch of the dorsal scapular artery (a.k.a. deep branch of the transverse cervical artery if it arises from the cervical trunk), and ends in the neighboring muscles.\nAbout 4 cm from its origin it gives off two branches, first the scapular circumflex artery and then the thoracodorsal artery.\nFrom the thoracodorsal artery it supplies latissimus dorsi, while the scapular circumflex artery participates in the scapular anastamosis.",
+ "wiki_text": "It terminates in an anastomosis with the dorsal scapular artery.\n\n== Additional Images ==\n\nhttps://en.wikipedia.org/wiki/Subscapular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

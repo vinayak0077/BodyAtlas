@@ -1,0 +1,61 @@
+{
+  "id": "humero_ulnar_head_of_flexor_digitorum_superficialis_r",
+  "name": "Humero-ulnar head of flexor digitorum superficialis",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "humero_ulnar_head_of_flexor_digitorum_superficialis_r",
+  "group": "Flexor digitorum superficialis",
+  "hierarchy": [
+    "Superficial part of anterior compartment of forearm",
+    "Anterior compartment of forearm",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Flexor digitorum superficialis",
+  "description": "FLEXOR DIGITORUM SUPERFICIALIS (MUSCLE)\n\nFlexor digitorum superficialis (flexor digitorum sublimis) is an extrinsic flexor muscle of the fingers at the proximal interphalangeal joints.",
+  "wiki_text": "It is in the anterior compartment of the forearm.\n\nIt is sometimes considered to be the deepest part of the superficial layer of this compartment, and sometimes considered to be a distinct, \"intermediate layer\" of this compartment.\n\nIt is relatively common for the Flexor digitorum superficialis to be missing from the little finger, bilaterally and unilaterally, which can cause problems when diagnosing a little finger injury.\n\n== Structure ==\n\nThe muscle has two classically described heads – the humeroulnar and radial – and it is between these heads that the median nerve and ulnar artery pass.\n\nThe ulnar collateral ligament of elbow joint gives its origin to part of this muscle.\n\nFour long tendons come off this muscle near the wrist and travel through the carpal tunnel formed by the flexor retinaculum.\n\nThese tendons, along with those of flexor digitorum profundus, are enclosed by a common flexor sheath.\n\nThe tendons attach to the anterior margins on the bases of the intermediate phalanges of the four fingers.\n\nThese tendons have a split (Camper's Chiasm) at the end of them through which the tendons of flexor digitorum profundus pass.\n\n=== Innervation ===\n\nThe Flexor digitorium superficialis muscle is innervated by the median nerve (C7, C8, T1).\n\n== Function ==\n\nThe primary function of flexor digitorum superficialis is flexion of the middle phalanges of the four fingers (excluding the thumb) at the proximal interphalangeal joints, however under continued action it also flexes the metacarpophalangeal joints and wrist joint.\n\nTo test flexor digitorum superficialis, one finger is flexed at the proximal interphalangeal joint against resistance, while the remaining three fingers are held fully extended (to inactivate flexor digitorum profundus).\n\nhttps://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
+  "origin": [
+    "Radius"
+  ],
+  "insertion": [
+    "Middle phalanx of fifth finger of hand",
+    "Middle phalanx of fourth finger of hand",
+    "Middle phalanx of second finger of hand",
+    "Middle phalanx of third finger of hand"
+  ],
+  "origin_markers": [
+    "flexor_digitorum_superficialis__origin_r"
+  ],
+  "insertion_markers": [
+    "flexor_digitorum_superficialis__insertion3_r",
+    "flexor_digitorum_superficialis__insertion2_r",
+    "flexor_digitorum_superficialis__insertion1_r",
+    "flexor_digitorum_superficialis__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "middle_phalanx_of_fifth_finger_of_hand_r",
+    "middle_phalanx_of_fourth_finger_of_hand_r",
+    "middle_phalanx_of_second_finger_of_hand_r",
+    "middle_phalanx_of_third_finger_of_hand_r",
+    "radial_head_of_flexor_digitorum_superficialis_r",
+    "radius_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

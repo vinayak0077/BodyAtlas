@@ -1,0 +1,32 @@
+{
+ "id": "interosseous_membrane_of_forearm_r",
+ "name": "Interosseous membrane of forearm",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "interosseous_membrane_of_forearm_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Interosseous membrane of forearm",
+ "description": "INTEROSSEOUS MEMBRANE OF FOREARM\n\nThe interosseous membrane of the forearm (rarely middle or intermediate radioulnar joint) is a fibrous sheet that connects the interosseous margins of the radius and the ulna.",
+ "wiki_text": "It is the main part of the radio-ulnar syndesmosis, a fibrous joint between the two bones.\n\n== Function ==\n\nThe interosseous membrane divides the forearm into anterior and posterior compartments, serves as a site of attachment for muscles of the forearm, and transfers loads placed on the forearm.\n\nThe interosseous membrane is designed to shift compressive loads (as in doing a hand-stand) from the distal radius to the proximal ulna.\n\nThe fibers within the interosseous membrane are oriented obliquely so that when force is applied the fibers are drawn taut, shifting more of the load to the ulna.\n\nThis reduces the wear and tear of placing the whole load on a single joint.\n\nThe role of the membrane in load shifting is illustrated when the interosseous membrane is cut; the forces on each bone equalize from their natural proportions.\n\nAdditionally, as the forearm moves from pronation to supination, the interosseous membrane fibers change from a relaxed state, to a tense state in the neutral position.\n\nThey once again become relaxed as the forearm enters pronation.\nThe interosseous membrane is composed of five ligaments:\n\n- Central band (key portion to be reconstructed in case of injury)\n- Accessory band\n- Distal oblique bundle\n- Proximal oblique cord\n- Dorsal oblique accessory cord\n\n== Injury ==\n\nSevere forearm injuries involving separation of the radius and ulna may be due to rupture of the interosseous membrane.\n\nRupture can lead to proximal migration of the radius and an apparent lengthening of the ulna at the wrist.\n\nOften interosseous membrane tears are associated with adverse impacts on forearm rotation.\n\nMRI-assisted diagnosis has been used for mid-substance tears of the interosseous membrane but is expensive and not widely available.\n\nOn the contrary, ultrasound has proven useful in diagnosing tears of the tibiofibular interosseous membrane of the leg, and this technique may also be applied to acute cases of membrane tears in the forearm due to its low cost and portability.\n\nhttps://en.wikipedia.org/wiki/Interosseous_membrane_of_forearm",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

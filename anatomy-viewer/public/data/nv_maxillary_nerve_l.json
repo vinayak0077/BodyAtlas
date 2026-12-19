@@ -1,0 +1,32 @@
+{
+ "id": "nv_maxillary_nerve_l",
+ "name": "Maxillary nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_maxillary_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Maxillary nerve",
+ "description": "MAXILLARY NERVE\n\nThe maxillary nerve (V2) is one of the three branches or divisions of the trigeminal nerve, the fifth (CN V) cranial nerve.",
+ "wiki_text": "It comprises the principal functions of sensation from the maxilla, nasal cavity, sinuses, the palate and subsequently that of the mid-face, and is intermediate, both in position and size, between the ophthalmic nerve and the mandibular nerve.\n\n== Structure ==\n\nIt begins at the middle of the trigeminal ganglion as a flattened plexiform band then it passes through the lateral wall of the cavernous sinus.\n\nIt leaves the skull through the foramen rotundum, where it becomes more cylindrical in form, and firmer in texture.\n\nAfter leaving foramen rotundum it gives two branches to the pterygopalatine ganglion.\n\nIt then crosses the pterygopalatine fossa, inclines lateralward on the back of the maxilla, and enters the orbit through the inferior orbital fissure.\n\nIt then runs forward on the floor of the orbit, at first in the infraorbital groove and then in the infraorbital canal remaining outside the periosteum of the orbit.\n\nIt then emerges on the face through the infraorbital foramen and terminates by dividing into inferior palpebral, lateral nasal and superior labial branches.\n\nThe nerve is accompanied by the infraorbital branch of (the third part of) the maxillary artery and the accompanying vein.\n\n=== Branches ===\n\nIts branches may be divided into four groups, depending upon where they branch off: in the cranium, in the pterygopalatine fossa, in the infraorbital canal, or on the face.\n\n==== In the cranium ====\n\nMiddle meningeal nerve in the meninges\n\n==== From the pterygopalatine fossa ====\n\n-Zygomatic nerve (zygomaticotemporal nerve, zygomaticofacial nerve), through the Inferior orbital fissure\n-Nasopalatine nerve, through the sphenopalatine foramen\n-Posterior superior alveolar nerve\n-Greater and lesser palatine nerves\n-Pharyngeal nerve\n\n==== In the infraorbital canal ====\n\n-Middle superior alveolar nerve\n-Anterior superior alveolar nerve\n-Infraorbital nerve\n\n==== On the face ====\n\n-Inferior palpebral nerve\n-Superior labial nerve\n-Lateral nasal nerve\n\n== Function ==\n\nThe Maxillary nerve gives cutaneous branches to the face.\n\nIt also carries parasympathetic preganglionic fibers (sphenopalatine) and postganglionic fibers (zygomatic, greater and lesser palatine and nasopalatine) to and from the pterygopalatine ganglion.\n\nhttps://en.wikipedia.org/wiki/Maxillary_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

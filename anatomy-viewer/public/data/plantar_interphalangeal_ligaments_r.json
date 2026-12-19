@@ -1,0 +1,32 @@
+{
+ "id": "plantar_interphalangeal_ligaments_r",
+ "name": "Plantar interphalangeal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "plantar_interphalangeal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar interphalangeal ligaments",
+ "description": "PLANTAR INTERPHALANGEAL LIGAMENTS\n\nThe former term 'plantar plate'refered to:",
+ "wiki_text": "-the plantar metatarsophalangeal ligaments,\n-the plantar interphalangeal ligaments,\n-the palmar metacarpophalangeal ligaments,\n-and the palmar interphalangeal ligaments\n\nTheir proximal origins are thin but the distal insertions are stouts.\n\nDue to the weight-bearing nature of the human foot, the plantar plates are exposed to extension forces not present in the human hand.\n\nThe plantar plate supports the weight of the body and restricts dorsiflexion, whilst the main collateral ligament and the accessory collateral ligament (together referred as the collateral ligament complex, CLC) prevent motions in the transverse and sagittal planes.\n\nThe major difference between the plantar plates of the MTP and IP joints is that they blend with the transverse metatarsal ligament in the MTP joints (not present in the toes).\n\nThe MTP joint of the first toe differs from those of the other toes in that other muscles act on the joint, and in the presence of two sesamoid bones.\n\nThe plantar plate is firm but flexible fibrocartilage with a composition similar to that found in the menisci of the knee (composed roughly of 75% type-I collagen), and can thus withstand compressive loads and act as a supportive articular surface.\n\nMost of its fibers are oriented longitudinally, in the same direction as the plantar fascia, and the plate can thus sustain substantial tensile loads in this direction.\n\nhttps://en.wikipedia.org/wiki/Plantar_plate",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

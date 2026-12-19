@@ -1,0 +1,46 @@
+{
+  "id": "longissimus_colli_muscle_r",
+  "name": "Longissimus colli muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "longissimus_colli_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Longissimus muscles",
+    "Erector spinae",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Longissimus colli muscle",
+  "description": "The longissimus colli, situated medial to the longissimus thoracis, arises by long, thin tendons from the summits of the transverse processes of thoracic vertebræ 1–5, and is inserted by similar tendons into the posterior tubercles of the transverse processes of cervical vertebrae 2–6.\n\nhttps://en.wikipedia.org/wiki/Longissimus",
+  "wiki_text": "",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "erector_spinae__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

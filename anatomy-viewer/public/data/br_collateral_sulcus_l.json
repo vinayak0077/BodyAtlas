@@ -1,0 +1,39 @@
+{
+ "id": "br_collateral_sulcus_l",
+ "name": "Collateral sulcus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_collateral_sulcus_l",
+ "group": "Interlobar sulci",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Interlobar sulci"
+ ],
+ "text_from": "Collateral sulcus",
+ "description": "COLLATERAL SULCUS/\nCOLLATERAL FISSURE\n\nThe collateral fissure (or sulcus) is on the tentorial surface of the hemisphere and extends from near the occipital pole to within a short distance of the temporal pole.",
+ "wiki_text": "Behind, it lies below and lateral to the calcarine fissure, from which it is separated by the lingual gyrus; in front, it is situated between the parahippocampal gyrus and the anterior part of the fusiform gyrus.\n\nhttps://en.wikipedia.org/wiki/Collateral_fissure",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

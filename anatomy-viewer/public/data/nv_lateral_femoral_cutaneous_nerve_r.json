@@ -1,0 +1,32 @@
+{
+ "id": "nv_lateral_femoral_cutaneous_nerve_r",
+ "name": "Lateral femoral cutaneous nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_lateral_femoral_cutaneous_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral femoral cutaneous nerve",
+ "description": "LATERAL FEMORAL CUTANEOUS NERVE\n\nThe lateral cutaneous nerve of the thigh (also called the lateral femoral cutaneous nerve) is a cutaneous nerve of the thigh.",
+ "wiki_text": "It originates from the dorsal divisions of the second and third lumbar nerves from the lumbar plexus.\n\nIt passes under the inguinal ligament to reach the thigh.\n\nIt supplies the skin on the lateral part of the thigh.\n\nNerve compression can cause meralgia paraesthetica.\n\n== Structure ==\n\nThe lateral cutaneous nerve of the thigh is a nerve of the lumbar plexus.\n\nIt arises from the dorsal divisions of the second and third lumbar nerves (L2-L3).\n\nIt emerges from the lateral border of the psoas major muscle at about its middle.\n\nIt crosses the iliacus muscle obliquely, toward the anterior superior iliac spine (ASIS).\n\nIt then passes under the inguinal ligament.\n\nIt passes through the muscular lacuna, and then over the sartorius muscle into the thigh.\n\nIt divides into an anterior and a posterior branch.\n\nThe anterior branch becomes superficial about 10 cm below the inguinal ligament, and divides into branches which are distributed to the skin of the anterior and lateral parts of the thigh, as far as the knee.\n\nThe terminal filaments of this nerve frequently communicate with the anterior cutaneous branches of the femoral nerve, and with the infrapatellar branch of the saphenous nerve, forming with them the peripatellar plexus.\n\nThe posterior branch pierces the fascia lata, and subdivides into filaments which pass backward across the lateral and posterior surfaces of the thigh, supplying the skin from the level of the greater trochanter to the middle of the thigh.\n\n== Function ==\n\nThe lateral cutaneous nerve of the thigh is a sensory nerve.\n\nIt supplies the skin on the lateral (outer) part of the thigh.\n\n== Clinical significant ==\n\nEntrapment of the lateral cutaneous nerve of the thigh is caused by compression of the nerve near the anterior superior iliac spine and the inguinal ligament.\n\nThis causes meralgia paraesthetica (Bernhardt-Roth syndrome).\n\nhttps://en.wikipedia.org/wiki/Lateral_cutaneous_nerve_of_thigh",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

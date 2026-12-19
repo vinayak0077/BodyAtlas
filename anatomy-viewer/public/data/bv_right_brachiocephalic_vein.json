@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_brachiocephalic_vein",
+ "name": "Right brachiocephalic vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_brachiocephalic_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right brachiocephalic vein",
+ "description": "BRACHIOCEPHALIC VEIN\n\nThe left and right brachiocephalic veins (or innominate veins) are major veins in the upper chest, formed by the union of each corresponding internal jugular vein and subclavian vein.",
+ "wiki_text": "This is at the level of the sternoclavicular joint.\n\nThe left brachiocephalic vein is nearly always longer than the right.\n\nThese veins merge to form the superior vena cava, a great vessel, posterior to the junction of the first costal cartilage with the manubrium of the sternum.\n\nThe brachiocephalic veins are the major veins returning blood to the superior vena cava.\n\n== Tributaries ==\n\nThe brachiocephalic vein is formed by the confluence of the subclavian and internal jugular veins.\n\nIn addition it receives drainage from:\n\n-Left and right internal thoracic vein (Also called internal mammary veins): drain into the inferior border of their corresponding vein\n-Left and right inferior thyroid veins: drain into the superior aspect of their corresponding veins near the confluence\n-Left and right vertebral vein\n-Left superior intercostal vein: drains into the left brachiocephalic vein\n\n== Embryological origin ==\n\nThe left brachiocephalic vein forms from the anastomosis formed between the left and right anterior cardinal veins when the caudal portion of the left anterior cardinal vein degenerates.\n\nhttps://en.wikipedia.org/wiki/Brachiocephalic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

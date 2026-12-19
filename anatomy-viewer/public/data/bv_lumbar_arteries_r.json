@@ -1,0 +1,32 @@
+{
+ "id": "bv_lumbar_arteries_r",
+ "name": "Lumbar arteries",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_lumbar_arteries_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lumbar arteries",
+ "description": "LUMBAR ARTERIES\n\nThe lumbar arteries are arteries located in the lower back or lumbar region.",
+ "wiki_text": "The lumbar arteries are in parallel with the intercostals.\n\nThey are usually four in number on either side, and arise from the back of the aorta, opposite the bodies of the upper four lumbar vertebrae.\n\nA fifth pair, small in size, is occasionally present: they arise from the middle sacral artery.\n\nThey run lateralward and backward on the bodies of the lumbar vertebrae, behind the sympathetic trunk, to the intervals between the adjacent transverse processes, and are then continued into the abdominal wall.\n\nThe arteries of the right side pass behind the inferior vena cava, and the upper two on each side run behind the corresponding crus of the diaphragm.\n\nThe arteries of both sides pass beneath the tendinous arches which give origin to the psoas major, and are then continued behind this muscle and the lumbar plexus.\n\nThey now cross the quadratus lumborum, the upper three arteries running behind, the last usually in front of the muscle.\n\nAt the lateral border of the quadratus lumborum they pierce the posterior aponeurosis of the transversus abdominis and are carried forward between this muscle and the obliquus internus.\n\nThey anastomose with the lower intercostal, the subcostal, the iliolumbar, the deep iliac circumflex, and the inferior epigastric arteries.\n\nhttps://en.wikipedia.org/wiki/Lumbar_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "articular_capsules_of_metacarpophalangeal_joints_r",
+ "name": "Articular capsules of metacarpophalangeal joints",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "articular_capsules_of_metacarpophalangeal_joints_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Articular capsules of metacarpophalangeal joints",
+ "description": "ARTICULAR CAPSULES OF METACARPOPHALANGEAL JOINTS",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

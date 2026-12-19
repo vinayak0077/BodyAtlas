@@ -1,0 +1,48 @@
+{
+  "id": "transversus_thoracis_muscle_r",
+  "name": "Transversus thoracis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "transversus_thoracis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of thorax",
+    "Thoracic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Transversus thoracis muscle",
+  "description": "The transversus thoracis muscle (), also known as triangularis sterni, lies internal to the thoracic cage, anteriorly.\n\nIt is usually a thin plane of muscular and tendinous fibers, however on athletic individuals it can be a thick 'slab of meat', situated upon the inner surface of the front wall of the chest.",
+  "wiki_text": "It is in the same layer as the subcostal muscles and the innermost intercostal muscles.\n\nIt arises on either side from the lower third of the posterior surface of the body of the sternum, from the posterior surface of the xiphoid process, and from the sternal ends of the costal cartilages of the lower three or four true ribs.\n\nIts fibers diverge upward and lateralward, to be inserted by slips into the lower borders and inner surfaces of the costal cartilages of the second, third, fourth, fifth, and sixth ribs.\n\nThe lowest fibers of this muscle are horizontal in their direction, and are continuous with those of the transversus abdominis; the intermediate fibers are oblique, while the highest are almost vertical.\n\nThis muscle varies in its attachments, not only in different subjects, but on opposite sides of the same subject.\n\nThe muscle is supplied by the anterior rami of the thoracic spinal nerves (intercostal nerves).\n\n== Function ==\n\nIt is almost completely without function, but it separates the thoracic cage from the parietal pleura.\n\nIt depresses the ribs.\n\nContraction of this muscle aids in exertional expiration by decreasing the transverse diameter of the thoracic cage.\n\nhttps://en.wikipedia.org/wiki/Transversus_thoracis_muscle",
+  "origin": [
+    "Body of sternum",
+    "Xiphoid process"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "transversus_thoracis_muscle__origin_r",
+    "transversus_thoracis_muscle__origin1_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "body_of_sternum_u",
+    "xiphoid_process_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

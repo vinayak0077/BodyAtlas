@@ -1,0 +1,32 @@
+{
+ "id": "interspinous_ligaments",
+ "name": "Interspinous ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "interspinous_ligaments",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Interspinous ligaments",
+ "description": "INTERSPINOUS LIGAMENTS\n\nThe interspinous ligaments (interspinal ligaments) are thin and membranous ligaments, that connect adjoining spinous processes of the vertebra in the spine.",
+ "wiki_text": "They extend from the root to the apex of each spinous process.\n\nThey meet the ligamenta flava in front and blend with the supraspinous ligament behind.\n\nThe ligaments are narrow and elongated in the thoracic region, broader, thicker, and quadrilateral in form in the lumbar region, and only slightly developed in the neck.\n\nIn the neck they are often considered part of the nuchal ligament.The function of the interspinous ligaments is to limit flexion of the spine.\n\nhttps://en.wikipedia.org/wiki/Interspinous_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

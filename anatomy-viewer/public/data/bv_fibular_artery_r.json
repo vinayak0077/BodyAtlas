@@ -1,0 +1,32 @@
+{
+ "id": "bv_fibular_artery_r",
+ "name": "Fibular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_fibular_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Fibular artery",
+ "description": "FIBULAR ARTERY\n\nIn anatomy, the fibular artery, also known as the peroneal artery, supplies blood to the lateral compartment of the leg.",
+ "wiki_text": "It arises from the tibial-fibular trunk.\n\n== Structure ==\n\nThe fibular artery arises from the bifurcation of tibial-fibular trunk into the fibular and posterior tibial arteries in the upper part of the leg proper, just below the knee.\n\nIt runs towards the foot in the deep posterior compartment of the leg, just medial to the fibula.\n\nIt supplies a perforating branch to both the lateral and anterior compartments of the leg; it also provides a nutrient artery to the fibula.\n\nSome sources claim that the fibular artery arises directly from the posterior tibial artery, but vascular and plastic surgeons note the clinical significance of the tibial-fibular trunk.The fibular artery is accompanied by small veins (venae comitantes) known as fibular veins.\n\n=== Branches ===\n\nCommunication branch to posterior tibial artery.\nPerforating branch to Anterior lateral malleolar artery.\nA calcaneal branch to the lateral part of the calcaneus.\n\n== Nomenclature ==\n\nAt one point in its history, both the Greek term perone and the Latin term fibula were competing to describe the smaller bone of the leg.\n\nMany of the arteries, veins, nerves, and muscles in the leg are named according to what bone they are near (e.g. tibialis anterior and the tibial nerve are near the tibia).\n\nSo the artery that runs near the smaller leg bone had two names: the peroneal artery and the fibular artery.\n\nThe term fibula eventually became the standard name for the bone, but many of the related arteries, muscles, and nerves are still called by the Greek derived name peroneal.\n\nThe Terminologia Anatomica, the international standard for anatomical nomenclature, states that both fibula and perone derived names are acceptable, but lists the fibula derived names as the preferred terms.\nLike fibula, the perone (pronounced pair-uh-knee) means pin of a brooch or buckle.\n\n== References ==\n\nhttps://en.wikipedia.org/wiki/Fibular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

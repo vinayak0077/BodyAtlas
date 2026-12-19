@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_mesenteric_artery",
+ "name": "Superior mesenteric artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_mesenteric_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior mesenteric artery",
+ "description": "SUPERIOR MESENTERIC ARTERY\n\nIn human anatomy, the superior mesenteric artery (SMA) arises from the anterior surface of the abdominal aorta, just inferior to the origin of the celiac trunk, and supplies blood to the intestine from the lower part of the duodenum through two-thirds of the transverse colon, as well as the pancreas.",
+ "wiki_text": "== Structure ==\n\nIt arises anterior to lower border of vertebra L1 in an adult.\n\nIt is usually 1 cm lower than the celiac trunk.\n\nIt initially travels in an anterior/inferior direction, passing behind/under the neck of the pancreas and the splenic vein.\n\nLocated under this portion of the superior mesenteric artery, between it and the aorta, are the following:\n\n-left renal vein - travels between the left kidney and the inferior vena cava (can be compressed between the SMA and the abdominal aorta at this location, leading to nutcracker syndrome).\n\n-the third part of the duodenum, a segment of the small intestines (can be compressed by the SMA at this location, leading to superior mesenteric artery syndrome).\n\n-uncinate process of pancreas - this is a small part of the pancreas that hooks around the SMA.\n\nThe SMA typically runs to the left of the similarly named vein, the superior mesenteric vein.\n\nAfter passing the neck of the pancreas it starts giving off its branches.\n\n=== SMA branches ===\n\nThe number of arterial arcades in the ileum is more than the number of arcades in the jejunum.\n\nThe middle, right, and ileocecal branches anastomose with each other to form a marginal artery along the inner border of the colon.\n\nThis artery is completed by branches of the left colic which is a branch of the inferior mesenteric artery.\n\n== Clinical relevance ==\n\nCompared to other vessels of similar size, the SMA is largely spared from the effects of atherosclerosis.\n\nThis may be due to protective haemodynamic conditions.\n\nAcute occlusion of the SMA almost invariably leads to intestinal ischemia and often has devastating consequences, with up to 80% of SMA occlusions leading to death.\n\nThe SMA can compress the left renal vein, leading to nutcracker syndrome; and/or the third (horizontal) part of the duodenum, leading to superior mesenteric artery syndrome.\n\nhttps://en.wikipedia.org/wiki/Superior_mesenteric_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

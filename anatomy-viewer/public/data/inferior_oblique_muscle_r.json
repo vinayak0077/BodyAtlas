@@ -1,0 +1,40 @@
+{
+  "id": "inferior_oblique_muscle_r",
+  "name": "Inferior oblique muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "inferior_oblique_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Inferior oblique muscle",
+  "description": "The inferior oblique muscle or obliquus oculi inferior is a thin, narrow muscle placed near the anterior margin of the floor of the orbit.\n\nThe inferior oblique is one of the extraocular muscles, and is attached to the maxillary bone (origin) and the posterior, inferior, lateral surface of the eye (insertion).",
+  "wiki_text": "The inferior oblique is innervated by the inferior branch of the oculomotor nerve.\n\n== Structure ==\n\nThe inferior oblique arises from the orbital surface of the maxilla, lateral to the lacrimal groove.\n\nUnlike the other extraocular muscles (recti and superior oblique), the inferior oblique muscle does not originate from the common tendinous ring (annulus of Zinn).\n\nPassing lateralward, backward, and upward, between the inferior rectus and the floor of the orbit, and just underneath the lateral rectus muscle, the inferior oblique inserts onto the scleral surface between the inferior rectus and lateral rectus.\n\nIn humans, the muscle is about 35 mm long.\n\n=== Innervation ===\n\nThe inferior oblique is innervated by the inferior division of the oculomotor nerve (cranial nerve III).\n\n== Function ==\n\nIts actions are extorsion, elevation and abduction of the eye.\n\nPrimary action is extorsion (external rotation); secondary action is elevation; tertiary action is abduction (i.e. it extorts the eye and moves it upward and outwards).\n\nThe field of maximal inferior oblique elevation is in the adducted position.\n\nThe inferior oblique muscle is the only muscle that is capable of elevating the eye when it is in a fully adducted position.\n\n== Clinical significance ==\n\nWhile commonly affected by palsies of the inferior division of the oculomotor nerve, isolated palsies of the inferior oblique (without affecting other functions of the oculomotor nerve) are quite rare.\n\n\"Overaction\" of the inferior oblique muscle is a commonly observed component of childhood strabismus, particularly infantile esotropia and exotropia.\n\nBecause true hyperinnervation is not usually present, this phenomenon is better termed \"elevation in adduction\".\n\nSurgical procedures of the inferior oblique include: loosening (also known as recession see Strabismus surgery), myectomy, marginal myotomy, and denervation and extirpation.\n\nIt is also encountered and identified in lower lid blepharoplasty surgeries.\n\nhttps://en.wikipedia.org/wiki/Inferior_oblique_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

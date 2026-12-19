@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_mesenteric_artery",
+ "name": "Inferior mesenteric artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_mesenteric_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior mesenteric artery",
+ "description": "INFERIOR MESENTERIC ARTERY\n\nIn human anatomy, the inferior mesenteric artery, often abbreviated as IMA, is the third main branch of the abdominal aorta and arises at the level of L3, supplying the large intestine from the distal transverse colon to the upper part of the anal canal.",
+ "wiki_text": "The regions supplied by the IMA are the descending colon, the sigmoid colon, and part of the rectum.Proximally, its territory of distribution overlaps (forms a watershed) with the middle colic artery, and therefore the superior mesenteric artery.\n\nThe SMA and IMA anastomose via the marginal artery of the colon (artery of Drummond) and via Riolan's arcade (also called the \"meandering artery\", an arterial connection between the left colic artery and the medial colic artery).\n\nThe territory of distribution of the IMA is more or less equivalent to the embryonic hindgut.\n\n== Branching ==\n\nThe IMA branches off the anterior surface of the abdominal aorta below the renal artery branch points, 3-4 cm above the aortic bifurcation (into the common iliac arteries) at the L3 vertebral level.Along its course, the IMA has the following branches:\nAll these arterial branches further divide into arcades which then supply the colon at regular intervals.\n\n== Associated veins ==\n\nThe IMA is accompanied along its course by a similarly named vein, the inferior mesenteric vein, which drains into the splenic vein.\n\nThe IMV therefore drains to the portal vein and does not fully mirror the course of the IMA.\n\n== Surgery and pathology ==\n\nThe IMA and/or its branches must be resected for a left hemicolectomy.A horseshoe kidney, a common (1 in 500) anomaly of the kidneys, will be positioned below the IMA.\n\nhttps://en.wikipedia.org/wiki/Inferior_mesenteric_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

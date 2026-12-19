@@ -1,0 +1,39 @@
+{
+  "id": "vomer_u",
+  "name": "Vomer",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "vomer_u",
+  "group": null,
+  "hierarchy": [
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Vomer",
+  "description": "The vomer is one of the unpaired facial bones of the skull.\n\nIt is located in the midsagittal line, and articulates with the sphenoid, the ethmoid, the left and right palatine bones, and the left and right maxillary bones.",
+  "wiki_text": "The vomer forms the inferior part of the nasal septum, with the superior part formed by the perpendicular plate of the ethmoid bone.\n\nThe name is derived from the Latin word for a ploughshare and the shape of the bone.\n\n== Structure ==\n\nThe vomer is situated in the median plane, but its anterior portion is frequently bent to one side.\n\nIt is thin, somewhat quadrilateral in shape, and forms the hinder and lower part of the nasal septum; it has two surfaces and four borders.\n\nThe surfaces are marked by small furrows for blood vessels, and on each is the nasopalatine groove, which runs obliquely downward and forward, and lodges the nasopalatine nerve and vessels.\n\n=== Borders ===\n\nThe superior border, the thickest, presents a deep furrow, bounded on either side by a horizontal projecting expansion of bone – called the wing of vomer; the furrow receives the rostrum of the sphenoid, while the margins of the alae articulate with the vaginal processes of the medial pterygoid plates of the sphenoid behind, and with the sphenoidal processes of the palatine bones in front.\n\nThe inferior border articulates with the crest formed by the maxillæ and palatine bones.\n\nThe anterior border is the longest and slopes downward and forward.\n\nIts upper half is fused with the perpendicular plate of the ethmoid; its lower half is grooved for the inferior margin of the septal cartilage of the nose.\n\nThe posterior border is free of bony articulation, having no muscle attachments.\n\nIt is concave, separates the choanae, and is thick and bifid above, thin below.\n\n=== Articulations ===\n\nThe vomer articulates with six bones:\n\ntwo of the cranium, the sphenoid and ethmoid.\n\nfour of the face, two maxillae; and two palatine bones.\n\nIt also articulates with the septal cartilage of the nose.\n\n== Function ==\n\nThe vomeronasal organ, also called Jacobson's organ, is a chemoreceptor organ named for its closeness to the vomer and nasal bones, and is particularly developed in animals such as cats (who adopt a characteristic pose called the Flehmen reaction or flehming when making use of it), and is thought to have to do with the perception of certain pheromones.\n\n== In other animals ==\n\nIn bony fish, the vomers are flattened, paired, bones forming the anterior part of the roof of the mouth, just behind the premaxillary bones.\n\nIn many species, they have teeth, supplementing those in the jaw proper; in some labyrinthodonts (extinct amphibians) the teeth on the vomers were actually larger than the primary set.\n\nIn amphibians and reptiles, the vomers become narrower, due to the presence of the enlarged choanae (the inner part of the nostrils) on either side, and they may extend further back in the jaw.\n\nThey are typically small in birds, where they form the upper hind part of the beak, again being located between the choanae.In mammals, the vomers have become narrower still, and are fused into a single, vertically oriented bone.\n\nThe development of the hard palate beneath the vomer means that the bone is now located in a nasal chamber, separate from the mouth.\n\nhttps://en.wikipedia.org/wiki/Vomer",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

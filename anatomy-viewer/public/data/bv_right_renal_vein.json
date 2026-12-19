@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_renal_vein",
+ "name": "Right renal vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_renal_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right renal vein",
+ "description": "RIGHT RENAL VEIN\n\nThere is one vein per kidney, that divides into 4 divisions upon entering the kidney:",
+ "wiki_text": "-the anterior branch which receives blood from the anterior portion of the kidney and,\n    -the posterior branch which receives blood from the posterior portion.\n\nBecause the inferior vena cava is on the right half of the body, the left renal vein is generally the longer of the two.\n\nBecause the inferior vena cava is not laterally symmetrical, the left renal vein often receives the following veins:\n\n-left inferior phrenic vein\n    -left suprarenal vein\n    -left gonadal vein (left testicular vein in males, left ovarian vein in females)\n    -left 2nd lumbar vein\n\nThis is in contrast to the right side of the body, where these veins drain directly into the IVC.\n\nOften, each renal vein will have a branch that receives blood from the ureter.\n\n==Variation==\n\nIt is usually singular to each kidney, except in the condition \"multiple renal veins\".\n\nIn some people the left renal vein passes behind the abdominal aorta instead of in front of it, this is termed a retroaortic left renal vein, which is also known as \"The Vein of Schnitker.\"\n\nIf there is both a vein passing in front of and one behind the aorta this is called a circumaortic renal vein.\n\nIn the case of a left sided IVC and the right renal vein passes behind the abdominal aorta, this is termed a retroaortic right renal vein, which is also known as “The Reverse Vein of Schnitker”.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

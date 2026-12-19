@@ -1,0 +1,42 @@
+{
+  "id": "capitate_bone_r",
+  "name": "Capitate bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "capitate_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Capitate bone",
+  "description": "The capitate bone is found in the center of the carpal bone region, colloquially known as the wrist, which is at the distal end of the radius and ulna bones.\n\nIt articulates with the third metacarpal bone (the middle finger) and forms the third carpometacarpal joint.",
+  "wiki_text": "The capitate bone is the largest of the carpal bones in the human hand.\n\nIt presents, above, a rounded portion or head, which is received into the concavity formed by the scaphoid and lunate bones; a constricted portion or neck; and below this, the body.\n\nThe bone is also found in many other mammals, and is homologous with the \"third distal carpal\" of reptiles and amphibians.\n\n== Structure ==\n\nThe capitate is the largest carpal bone found within the hand.\n\nThe capitate is found within the distal row of carpal bones.\n\nThe capitate lies directly adjacent to the metacarpal of the ring finger on its distal surface, has the hamate on its ulnar surface and trapezoid on its radial surface, and abuts the lunate and scaphoid proximally.\n\n=== Surfaces ===\n\nThe superior surface is round, smooth, and articulates with the lunate bone.\n\nThe inferior surface is divided by two ridges into three facets, for articulation with the second, third, and fourth metacarpal bones, that for the third being the largest.\n\nThe dorsal surface is broad and rough.The palmar surface is narrow, rounded, and rough, for the attachment of ligaments and a part of the adductor pollicis muscle.\n\nThe lateral surface articulates with the lesser multangular by a small facet at its anterior inferior angle, behind which is a rough depression for the attachment of an interosseous ligament.\n\nAbove this is a deep, rough groove, forming part of the neck, and serving for the attachment of ligaments; it is bounded superiorly by a smooth, convex surface, for articulation with the scaphoid bone.\n\nThe medial surface articulates with the hamate bone by a smooth, concave, oblong facet, which occupies its posterior and superior parts; it is rough in front, for the attachment of an interosseous ligament.\n\n=== Variation ===\n\nThe capitate bone variably articulates with the metacarpal of the index finger.\n\nHowever, its normal articulation is with the middle finger.\n\n=== Development ===\n\nThe ossification of capitate starts at 1 – 5 months.\n\n== Function ==\n\nThe carpal bones function as a unit to provide a bony superstructure for the hand. : 708  They allow movements of the wrist from side to side (medial to lateral) as well as up and down (anterior to posterior).\n\nHarris wrote in the British Medical Journal in 1944 that \"the strength of construction of the hand in a man is concentrated in the radius, thumb, and index and middle fingers.\"\n\nTherefore, the capitate is larger to support the strength and stress that the middle finger undergoes.\n\n== Clinical significance ==\n\nA capitate fracture accounts for 1.3% of all wrist fractures.\n\nIsolated fractures of the capitate comprise only 0.3% and are often non-displace.\n\nThis is since the capitate is at the centre of the carpal region and is therefore quite well protected.\n\nCapitate fractures occur together with fractures of another carpal bone, the scaphoid.\n\nVarious mechanisms for fractures of the capitate have been postulated.\n\nAdler et al. described three mechanisms—the first is direct trauma to the dorsal surface of the bone, the second is fall on the palm with the wrist in forced extension and the third is fall on the forcefully flexed hand; the second being the most frequent and the third rarest.\n\nIn the case of an acute capitate fracture where there is x-ray evidence of excellent alignment of the fracture fragments, the attending doctor will immobilise the wrist in a plaster or lightweight wrist brace.\n\nOnce the cast has been removed the patient begins physiotherapy to regain the range of movement of the wrist joint and strength in the muscles involved.\n\nIf x-rays show that the capitate fracture fragments are out of alignment, surgery is indicated.\n\nA surgeon can use small compression screws or K-wires to unite the two pieces of bone.\n\nThe headless compression screw has advantage over the K-wire as it provides compression across the fracture site and allows early motion.\n\nIt may be the case that the ligament between the сapitate and the scaphoid bone is also injured; if so, this would be repaired at the same time.\n\nBecause the capitate has a poor blood supply there are sometimes complications with the healing process.\n\nThis may manifest itself as a diffuse ache in the wrist upon activity, and can persist for many months.\n\nThis is due to a breakdown of the capitate caused by the lack of blood supply and healing (avascular necrosis).\n\nNonunion has been reported as the most common complication; 19.6% to 56% in isolated capitate fractures.\n\nEarly diagnosis is key to preventing this.\n\n== Etymology ==\n\nThe etymology derives from the Latin Latin: capitātus, \"having a head,\" from Latin: capit-, meaning \"head.\"\n\nhttps://en.wikipedia.org/wiki/Capitate_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "oblique_head_of_adductor_pollicis_r",
+    "transverse_head_of_adductor_pollicis_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

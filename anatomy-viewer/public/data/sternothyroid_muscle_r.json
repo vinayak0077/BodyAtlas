@@ -1,0 +1,40 @@
+{
+  "id": "sternothyroid_muscle_r",
+  "name": "Sternothyroid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "sternothyroid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Infrahyoid muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Sternothyroid muscle",
+  "description": "The sternothyroid muscle, or sternothyroideus, is an infrahyoid muscle in the neck.\n\nIt acts to depress the hyoid bone.",
+  "wiki_text": "It is below the sternohyoid muscle.\n\nIt is shorter and wider than the sternohyoid.\n\n== Structure ==\n\nThe sternothyroid arises from the posterior surface of the manubrium of the sternum, below the origin of the sternohyoid.\n\nIt also arises from the edge of the cartilage of the first rib.\n\nIt is inserted into the oblique line on the lamina of the thyroid cartilage.\n\nIt is in close contact with its fellow at the lower part of the neck, but diverges somewhat as it ascends.\n\nIt is occasionally traversed by a transverse or oblique tendinous inscription.\n\n=== Innervation ===\n\nThe sternothyroid muscle is innervated by the ansa cervicalis.\n\n=== Variations ===\n\nDoubling; absence; accessory slips to the thyrohyoid, inferior pharyngeal constrictor, or to the carotid sheath.\n\n== Function ==\n\nThe sternothyroid muscle depresses the hyoid bone, along with the other infrahyoid muscle.\n\n== Clinical significance ==\n\nThe upward extension of a thyroid swelling (goitre) is prevented by the attachment of the sternothyroid to the thyroid cartilage.\n\nA goitre can therefore only grow to the front, back or middle but no higher.\n\nhttps://en.wikipedia.org/wiki/Sternothyroid_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

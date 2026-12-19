@@ -1,0 +1,32 @@
+{
+ "id": "supraclavicular_nodes_l",
+ "name": "Supraclavicular nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "supraclavicular_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Supraclavicular nodes",
+ "description": "SUPRACLAVICULAR (LYMPH) NODES\n\nSupraclavicular lymph nodes are lymph nodes found above the clavicle, that can be felt in the supraclavicular fossa.",
+ "wiki_text": "The supraclavicular lymph nodes on the left side are called Virchow's nodes.\n\nIt leads to an appreciable mass that can be recognized clinically, called Troisier sign.\n\n== Structure ==\n\nA Virchow's node is a left-sided supraclavicular lymph node.\n\n== Clinical significance ==\n\nMalignancies of the internal organs can reach an advanced stage before giving symptoms.\n\nStomach cancer, for example, can remain asymptomatic while metastasizing.\n\nOne of the first visible spots where these tumors metastasize is one of the left supraclavicular lymph node.\n\nVirchow's nodes take their supply from lymph vessels in the abdominal cavity, and are therefore sentinel lymph nodes of cancer in the abdomen, particularly gastric cancer, ovarian cancer, testicular cancer and kidney cancer, that has spread through the lymph vessels, and Hodgkin's lymphoma.\n\nSuch spread typically results in Troisier's sign, which is the finding of an enlarged, hard Virchow's node.\n\nThe left supraclavicular nodes are the classical Virchow's node because they receive lymphatic drainage of most of the body (from the thoracic duct) and enters the venous circulation via the left subclavian vein.\n\nThe metastasis may block the thoracic duct leading to regurgitation into the surrounding Virchow's nodes.\n\nAnother concept is that one of the supraclavicular nodes corresponds to the end node along the thoracic duct and hence the enlargement.\n\nDifferential diagnosis of an enlarged Virchow's node includes lymphoma, various intra-abdominal malignancies, breast cancer, and infection (e.g. of the arm).\n\nSimilarly, an enlarged right supraclavicular lymph node tends to drain thoracic malignancies such as lung and esophageal cancer, as well as Hodgkin's lymphoma.\n\n== History ==\n\nVirchow's nodes are named after Rudolf Virchow (1821–1902), the German pathologist who first described the nodes and their association with gastric cancer in 1848.\n\nThe French pathologist Charles Emile Troisier noted in 1889 that other abdominal cancers, too, could spread to the nodes.\n\nhttps://en.wikipedia.org/wiki/Supraclavicular_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

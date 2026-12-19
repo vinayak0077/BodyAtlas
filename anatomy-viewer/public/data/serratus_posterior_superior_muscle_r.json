@@ -1,0 +1,54 @@
+{
+  "id": "serratus_posterior_superior_muscle_r",
+  "name": "Serratus posterior superior muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "serratus_posterior_superior_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Hypaxial muscles of back",
+    "Dorsal part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Serratus posterior superior muscle",
+  "description": "The serratus posterior superior muscle is a thin, quadrilateral muscle.\n\nIt is situated at the upper back part of the thorax, deep to the rhomboid muscles.",
+  "wiki_text": "== Structure ==\n\nThe serratus posterior superior muscle arises by an aponeurosis from the lower part of the nuchal ligament, from the spinous processes of C7, T1, T2, and sometimes T3, and from the supraspinal ligament.\n\nIt is inserted, by four fleshy digitations into the upper borders of the second, third, fourth, and fifth ribs past the angle of the rib.\n\n== Function ==\n\nThe serratus posterior superior muscle elevates the second to fifth ribs.\n\nThis aids deep respiration.\n\nhttps://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle",
+  "origin": [],
+  "insertion": [
+    "Fifth rib",
+    "Fourth rib",
+    "Second rib",
+    "Third rib"
+  ],
+  "origin_markers": [],
+  "insertion_markers": [
+    "serratus_posterior_superior_muscle__insertion_r",
+    "serratus_posterior_superior_muscle__insertion1_r",
+    "serratus_posterior_superior_muscle__insertion2_r",
+    "serratus_posterior_superior_muscle__insertion3_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fifth_rib_r",
+    "fourth_rib_r",
+    "second_rib_r",
+    "third_rib_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

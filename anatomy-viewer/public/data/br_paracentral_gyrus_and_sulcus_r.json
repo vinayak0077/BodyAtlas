@@ -1,0 +1,39 @@
+{
+ "id": "br_paracentral_gyrus_and_sulcus_r",
+ "name": "Paracentral gyrus and sulcus*",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_paracentral_gyrus_and_sulcus_r",
+ "group": "Frontal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Frontal lobe"
+ ],
+ "text_from": "Paracentral gyrus and sulcus*",
+ "description": "PARACENTRAL SULCUS\n\nThe paracentral sulcus is a sulcus of the brain.",
+ "wiki_text": "It forms the paracentral lobule's anterior border.\n\nIt is part of the cingulate sulcus.\n\nhttps://en.wikipedia.org/wiki/Paracentral_sulcus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

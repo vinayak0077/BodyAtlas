@@ -1,0 +1,32 @@
+{
+ "id": "interclavicular_ligament_r",
+ "name": "Interclavicular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "interclavicular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Interclavicular ligament",
+ "description": "INTERCLAVICULAR LIGAMENT\n\nThe interclavicular ligament is a flattened band, which varies considerably in form and size in different individuals, it passes in a curved direction from the upper part of the sternal end of one clavicle to that of the other, and is also attached to the upper margin of the sternum.",
+ "wiki_text": "It is in relation, in front, with the integument and Sternocleidomastoid muscles; behind, with the Sternothyreoid muscles.\n\nhttps://en.wikipedia.org/wiki/Interclavicular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

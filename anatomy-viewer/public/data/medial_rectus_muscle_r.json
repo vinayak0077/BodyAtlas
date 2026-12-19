@@ -1,0 +1,40 @@
+{
+  "id": "medial_rectus_muscle_r",
+  "name": "Medial rectus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "medial_rectus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Medial rectus muscle",
+  "description": "The medial rectus muscle is a muscle in the orbit near the eye.\n\nIt is one of the extraocular muscles.",
+  "wiki_text": "It originates from the common tendinous ring, and inserts into the anteromedial surface of the eye.\n\nIt is supplied by the inferior division of the oculomotor nerve (III).\n\nIt rotates the eye medially (adduction).\n\n== Structure ==\n\nThe medial rectus muscle shares an origin with several other extrinsic eye muscles, the common tendinous ring.\n\nIt inserts into the anteromedial surface of the eye.\n\nThis insertion has a width of around 11 mm.\n\n=== Nerve supply ===\n\nThe medial rectus muscle is supplied by the inferior division of the oculomotor nerve (III).\n\nA branch of it enters the muscle around two fifths along its length.\n\nIt usually divides into 2 smaller branches, occasionally 3.\n\nThese further subdivide, becoming smaller down the length of the muscle until they become imperceptible to standard staining around 17 mm from the insertion of the muscle.\n\n=== Relations ===\n\nThe insertion of the medial rectus muscle is around 7.5 mm from the insertion of the superior rectus muscle, and around 6 mm from the inferior rectus muscle.\n\nIt is shorter but stronger than the other orbital recti muscles.\n\nIt rarely changes position significantly when it contracts, unlike the other extraocular muscles.\n\n== Function ==\n\nThe medial rectus muscle rotates the eye medially (adduction).\n\nIt works using a pulley system as it curves around the anterior surface of the eye.\n\n== Clinical significance ==\n\n=== Strabismus ===\n\nStrabismus (lazy eye) may be caused by a medial rectus muscle that is located too high in the orbit of the skull.\n\nEsotropia (convergent strabismus) may also be caused by sixth nerve palsy, which causes weakness or paralysis of the lateral rectus muscle.\n\nSometimes, botulinum toxin may be injected into the medial rectus muscle.\n\nWhilst this reduces the ability to abduct and adduct the eye for tracking, it corrects the esotropia and so generally improves vision.\n\n=== Compression ===\n\nThe medial rectus muscle lies directly adjacent to the orbit of the skull.\n\nThis leaves it vulnerable to being compressed (incarcerated) during skull fractures, which can prevent movement of the eye.\n\nThis usually resolves when skull fractures are fixed.\n\n=== Surgical damage ===\n\nThe medial rectus muscle may be damaged during eye surgery or skull surgery, such as functional endoscopic sinus surgery.\n\nThe damage can be minor, such as bruising, or sever, such as cutting through the muscle partially or completely, and nerve injury.\n\nhttps://en.wikipedia.org/wiki/Medial_rectus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

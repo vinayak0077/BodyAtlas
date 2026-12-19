@@ -1,0 +1,32 @@
+{
+ "id": "bv_hepatic_veins",
+ "name": "Hepatic veins",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_hepatic_veins",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Hepatic veins",
+ "description": "HEPATIC VEINS\n\nThe hepatic veins are the veins that drain de-oxygenated blood from the liver into the inferior vena cava.",
+ "wiki_text": "There are usually three upper hepatic veins draining from the left, middle, and right parts of the liver.\n\nThese are larger than the group of lower hepatic veins that can number from six to twenty.\n\nAll of the hepatic veins drain into the inferior vena cava.They are one of two sets of veins connected to the liver, the others are the portal veins.\nThe large hepatic veins arise from smaller veins found within the liver, and ultimately from numerous central veins of the liver lobules.\n\nNone of the hepatic veins have valves.\n\n== Structure ==\n\nThe hepatic veins are divided into an upper and a lower group.\n\nThe upper three drain the central veins from the right, middle, and left regions of the liver and are larger than the lower group of veins.The lower group of from six to twenty smaller hepatic veins come from the right lobe and the caudate lobe, are in contact with the hepatic tissue, and are valveless.\n\nAll the veins empty into the inferior vena cava at the back of the liver.\n\n== Clinical significance ==\n\nBudd–Chiari syndrome is a condition caused by blockage of the hepatic veins, such as by a blood clot.\n\nIt presents with a \"classical triad\" of abdominal pain, ascites, and liver enlargement.\n\nIt occurs in 1 out of a million individuals.\n\nThe syndrome can be fulminant, acute, chronic, or asymptomatic.\nThe hepatic veins may be connected with the portal veins in a TIPS procedure.\n\nhttps://en.wikipedia.org/wiki/Hepatic_veins",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sigmoid_colon",
+ "name": "Sigmoid colon",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "sigmoid_colon",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Sigmoid colon",
+ "description": "SIGMOID COLON\n\nThe sigmoid colon (or pelvic colon) is the part of the large intestine that is closest to the rectum and anus.",
+ "wiki_text": "It forms a loop that averages about 35–40 centimetres (14–16 in) in length.\n\nThe loop is typically shaped like a Greek letter sigma (ς) or Latin letter S (thus sigma + -oid).\n\nThis part of the colon normally lies within the pelvis, but due to its freedom of movement it is liable to be displaced into the abdominal cavity.\n\n== Structure ==\n\nThe sigmoid colon begins at the superior aperture of the lesser pelvis, where it is continuous with the iliac colon, and passes transversely across the front of the sacrum to the right side of the pelvis.\n\nIt then curves on itself and turns toward the left to reach the middle line at the level of the third piece of the sacrum, where it bends downward and ends in the rectum.\n\nIts function is to expel solid and gaseous waste from the gastrointestinal tract.\n\nThe curving path it takes toward the anus allows it to store gas in the superior arched portion, enabling the colon to expel gas without excreting faeces simultaneously.\n\n=== Coverings ===\n\nThe sigmoid colon is completely surrounded by peritoneum (and thus is not retroperitoneal), which forms a mesentery (sigmoid mesocolon), which diminishes in length from the center toward the ends of the loop, where it disappears, so that the loop is fixed at its junctions with the iliac colon and rectum, but enjoys a considerable range of movement in its central portion.\n\n=== Nerve supply ===\n\nPelvic splanchnic nerves are the primary source for parasympathetic innervation.\n\nLumbar splanchnic nerves provide sympathetic innervation via the inferior mesenteric ganglion.\n\n=== Relations ===\n\nBehind the sigmoid colon are the external iliac vessels, ovary, obturator nerve, the left Piriformis, and left sacral plexus of nerves.\n\nIn front, it is separated from the bladder in the male, and the uterus in the female, by some coils of the small intestine.\n\n== Clinical significance ==\n\nDiverticulosis often occurs in the sigmoid colon in association with increased intraluminal pressure and focal weakness in the colonic wall.\n\nIt is a common cause of hematochezia.\nVolvulus occurs when a portion of the bowel twists around its mesentery, which can lead to obstruction and infarction.\n\nVolvulus in the elderly commonly occurs in the sigmoid colon, whereas in infants and children it is more likely to occur in the midgut.\n\nThis may correct itself spontaneously or the rotation may continue until the blood supply of the gut is cut off completely.\n\nhttps://en.wikipedia.org/wiki/Sigmoid_colon",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

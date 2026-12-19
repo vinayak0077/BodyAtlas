@@ -1,0 +1,32 @@
+{
+ "id": "bv_left_colic_artery",
+ "name": "Left colic artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_left_colic_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Left colic artery",
+ "description": "LEFT COLIC ARTERY\n\nThe left colic artery is a branch of the inferior mesenteric artery.",
+ "wiki_text": "== Structure ==\n\nIt runs to the left behind the peritoneum and in front of the psoas major muscle.\n\nAfter a short, but variable, course, it divides into an ascending and a descending branch.\n\nThe stem of the artery or its branches cross the left ureter and left internal spermatic vessels.\n\nThe ascending branch crosses in front of the left kidney and ends, between the two layers of the transverse mesocolon, by anastomosing with the middle colic artery; the descending branch anastomoses with the highest sigmoid artery.\n\nFrom the arches formed by these anastomoses branches are distributed to the descending colon and the left part of the transverse colon.\n\n== Clinical significance ==\n\nThe left colic artery may be ligated during abdominal surgery to remove colorectal cancer.\n\nThis may have poorer outcomes than preserving the artery.\n\nhttps://en.wikipedia.org/wiki/Left_colic_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

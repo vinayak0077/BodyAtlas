@@ -1,0 +1,32 @@
+{
+ "id": "right_gastric_nodes",
+ "name": "Right gastric nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "right_gastric_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right gastric nodes",
+ "description": "LEFT/RIGHT GASTRIC NODES\n\nOn the lesser curvature of stomach, they follow the path of the left/right gastric arteries.",
+ "wiki_text": "they drain the stomach and evacuate in the coeliac nodes.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

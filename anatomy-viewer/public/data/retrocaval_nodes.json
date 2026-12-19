@@ -1,0 +1,32 @@
+{
+ "id": "retrocaval_nodes",
+ "name": "Retrocaval nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "retrocaval_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Retrocaval nodes",
+ "description": "RETROCAVAL NODES\n\nThe retrocaval nodes are located behind the inferior vena cava.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

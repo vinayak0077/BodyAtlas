@@ -1,0 +1,51 @@
+{
+  "id": "teres_minor_muscle_r",
+  "name": "Teres minor muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system of upper limb",
+  "file": "body_muscles.glb",
+  "node": "teres_minor_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Rotator cuff muscles",
+    "Scapulohumeral muscles",
+    "Muscles of upper limb",
+    "Muscular system of upper limb"
+  ],
+  "text_from": "Teres minor muscle",
+  "description": "The teres minor (Latin teres meaning 'rounded') is a narrow, elongated muscle of the rotator cuff.\n\nThe muscle originates from the lateral border and adjacent posterior surface of the corresponding right or left scapula and inserts at both the greater tubercle of the humerus and the posterior surface of the joint capsule.",
+  "wiki_text": "The primary function of the teres minor is to modulate the action of the deltoid, preventing the humeral head from sliding upward as the arm is abducted.\n\nIt also functions to rotate the humerus laterally.\n\nThe teres minor is innervated by the axillary nerve.\n\n== Structure ==\n\nIt arises from the dorsal surface of the axillary border of the scapula for the upper two-thirds of its extent, and from two aponeurotic laminae, one of which separates it from the infraspinatus muscle, the other from the teres major muscle.\n\nIts fibers run obliquely upwards and laterally; the upper ones end in a tendon which is inserted into the lowest of the three impressions on the greater tubercle of the humerus; the lowest fibers are inserted directly into the humerus immediately below this impression.\n\n=== Relations ===\n\nThe teres minor originates at the lateral border and adjacent posterior surface of the scapula.\n\nIt inserts at the greater tubercle of the humerus.\n\nThe tendon of this muscle passes across, and is united with, the posterior part of the capsule of the shoulder-joint.\n\n=== Innervation ===\n\nThe muscle is innervated by the posterior branch of axillary nerve where it forms a pseudoganglion.\n\nA pseudoganglion has no nerve cells but nerve fibres are present.\n\nDamage to the fibers innervating the teres minor is clinically significant.\n\n=== Variation ===\n\nSometimes a group of muscle fibres from teres minor may be fused with infraspinatus.\n\n== Function ==\n\nThe infraspinatus and teres minor attach to head of the humerus; as part of the rotator cuff they help hold the humeral head in the glenoid cavity of the scapula.\n\nThey work in tandem with the posterior deltoid to externally (laterally) rotate the humerus, as well as adduction.\n\nTeres Minor can produce only very small scapular plane adduction during maximal contraction (Hughes RE, An KN 1996) with adductor moment arm of approximately 0.2 cm at 45° of shoulder internal rotation and approximately 0.1 cm at 45° of shoulder external rotation.\n\n== Clinical significance ==\n\n=== Injury ===\n\nThere are two types of rotator cuff injuries: acute tears and chronic tears.\n\nAcute tears occur as a result of a sudden movement.\n\nThis might include throwing a powerful pitch, holding a fast moving rope during water sports, falling over onto an outstretched hand at speed, or making a sudden thrust with the paddle in kayaking.\n\nA chronic tear develops over a period of time.\n\nThey usually occur at or near the tendon, as a result of the tendon rubbing against the underlying bone.\n\nThe teres minor is typically normal following a rotator cuff tear.\n\n=== Imaging ===\n\nAtrophy of the teres minor muscle is often a consequence of a rotator cuff tear, but common isolated teres minor atrophies have also been found.\n\nA quadrangular space syndrome causes excessive and or chronically compression of the structures which pass through this anatomical tunnel.\n\nThe axillary nerve and the posterior humeral circumflex artery pass through the space.\n\nPeople affected note shoulder pain and paresthesia down the arm first and foremost in abduction, extension, external rotation and overhead activity.\n\nSelective atrophy of the teres minor muscle has been seen and pulled together directly with compression of the corresponding axillary nerve branch or posterior humeral circumflex artery.\n\nFibrous bands, cysts of the glenoid labrum, lipoma or dilated veins can occupy the quadrilateral space pathologically.\n\nSimilar symptoms are common with anterior shoulder dislocation, humeral neck fracture, brachial plexus injury and thoracic outlet and inlet syndrome.\n\nIt is important to include those pathologies for a complete as possible differential diagnosis.\n\nUltrasonography is a tool to detect a fatty degenerative atrophy of the teres minor and shows in affected muscles increased echogenicity and betimes a slight reduction in muscle bulk.\n\nMR imaging helps to consolidate the diagnosis of neurogenic muscle atrophy.\n\nExtracellular edema after traumatic events causing neural damage show an increased signal intensity on T2-weighted MRI sequences and normal intensity on T1-weighted sequences.\n\nPosterior humeral circumflex artery compression and reduced blood flow in stressful arm positions and or maneuvers can be diagnosed by a Doppler ultrasonography.\n\nThe nerve should be detected adjacent to the vessel.\n\nIn an elevated arm position the axillary neurovascular bundle can be seen at the posterior axillary fold just before it perforates the deltoideus, while the posterior course is well visible in the neutral position.\n\nFor a detailed assessment of the artery, a MR angiography is required.\n\nThe major task of an ultrasonographic examination is to rule out any space occupying mass.\n\nAdditional electromyography is helpful to reveal any decelerated nerve conduction velocity, and thus denervation of the concerned muscle.\n\nhttps://en.wikipedia.org/wiki/Teres_minor_muscle",
+  "origin": [
+    "Scapula"
+  ],
+  "insertion": [
+    "Humerus"
+  ],
+  "origin_markers": [
+    "teres_minor_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "teres_minor_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "humerus_r",
+    "scapula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

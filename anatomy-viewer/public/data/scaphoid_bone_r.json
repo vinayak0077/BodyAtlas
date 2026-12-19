@@ -1,0 +1,39 @@
+{
+  "id": "scaphoid_bone_r",
+  "name": "Scaphoid bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "scaphoid_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Scaphoid bone",
+  "description": "The scaphoid bone is one of the carpal bones of the wrist.\n\nIt is situated between the hand and forearm on the thumb side of the wrist (also called the lateral or radial side).",
+  "wiki_text": "It forms the radial border of the carpal tunnel.\n\nThe scaphoid bone is the largest bone of the proximal row of wrist bones, its long axis being from above downward, lateralward, and forward.\n\nIt is approximately the size and shape of a medium cashew.\n\n== Structure ==\n\nThe scaphoid is situated between the proximal and distal rows of carpal bones.\n\nIt is located on the radial side of the wrist, and articulates with the radius, lunate, trapezoid, trapezium and capitate.: 176  Over 80% of the bone is covered in articular cartilage.\n\n=== Bone ===\n\nThe palmar surface of the scaphoid is concave, and forming a tubercle, giving attachment to the transverse carpal ligament.\n\nThe proximal surface is triangular, smooth and convex, and articulates with the radius and adjacent carpal bones, namely the lunate, capitate, trapezium and trapezoid.\n\nThe lateral surface is narrow and gives attachment to the radial collateral ligament.\n\nThe medial surface has two facets, a flattened semi-lunar facet articulating with the lunate bone, and an inferior concave facet, articulating alongside the lunate with the head of the capitate bone.The dorsal surface of the bone is narrow, with a groove running the length of the bone and allowing ligaments to attach, and the surface facing the fingers (anatomically inferior) is smooth and convex, also triangular, and divided into two parts by a slight ridge.\n\n=== Blood supply ===\n\nIt receives its blood supply primarily from lateral and distal branches of the radial artery, via palmar and dorsal branches.\n\nThese provide an \"abundant\" supply to middle and distal portions of the bone, but neglect the proximal portion, which relies on retrograde flow.: 189  The dorsal branch supplies the majority of the middle and distal portions, with the palmar branch supplying only the distal third of the bone.\n\n=== Variation ===\n\nThe dorsal blood supply, particularly of the proximal portion, is highly variable.: 189  Sometimes the fibers of the abductor pollicis brevis emerge from the tubercle.\n\n=== In animals ===\n\nIn reptiles, birds, and amphibians, this bone is instead commonly referred to as the radiale because of its articulation with the radius.\n\n== Function ==\n\nThe carpal bones function as a unit to provide a bony superstructure for the hand.: 708  The scaphoid is also involved in movement of the wrist.: 6  It, along with the lunate, articulates with the radius and ulna to form the major bones involved in movement of the wrist.\n\nThe scaphoid serves as a link between the two rows of carpal bones.\n\nWith wrist movement, the scaphoid may flex from its position in the same plane as the forearm to perpendicular.: 176–177\n\n== Clinical significance ==\n\n=== Fracture ===\n\nFractures of the scaphoid are the most common of the carpal bone injuries, because of its connections with the two rows of carpal bones.: 177 The scaphoid can be slow to heal because of the limited circulation to the bone.\n\nFractures of the scaphoid must be recognized and treated quickly, as prompt treatment by immobilization or surgical fixation increases the likelihood of the bone healing in anatomic alignment, thus avoiding mal-union or non-union.\n\nDelays may compromise healing.\n\nFailure of the fracture to heal (\"non-union\") will lead to post-traumatic osteoarthritis of the carpus.: 189  One reason for this is because of the \"tenuous\" blood supply to the proximal segment.\n\nEven rapidly immobilized fractures may require surgical treatment, including use of a headless compression screw such as the Herbert screw to bind the two halves together.\n\nHealing of the fracture with a non-anatomic deformity (frequently, a volar flexed \"humpback\") can also lead to post-traumatic arthritis.\n\nNon-unions can result in loss of blood supply to the proximal pole, which can result in avascular necrosis of the proximal segment.\n\nScaphoid fractures may be difficult to diagnose via plain x-ray, so repeat x-ray may be used at a later date, or cross-sectional imaging via MRI or CT scan.\n\n=== Other diseases ===\n\nA condition called scapholunate instability can occur when the scapholunate ligament (connecting the scaphoid to the lunate bone) and other surrounding ligaments are disrupted.\n\nIn this state, the distance between the scaphoid and lunate bones is increased.: 180 There is a rare disease of this bone called Preiser's Disease.\n\n=== Palpation ===\n\nThe scaphoid can be palpated at the base of the anatomical snuff box.\n\nIt can also be palpated in the volar (palmar) hand/wrist.\n\nIts position is the intersections of the long axes of the four fingers while in a fist, or the base of the thenar eminence.\n\nWhen palpated in this position, the bone will be felt to slide forward during radial deviation (wrist abduction) and flexion.\n\nClicking of the scaphoid or no anterior translation can indicate scapholunate instability.\n\n== Etymology ==\n\nThe etymology of the scaphoid bone (Greek: σκαφοειδές) is derived from the Greek skaphos, which means \"a boat,\" and the Greek eidos, which means \"kind\".\n\nThe name refers to the shape of the bone, supposedly reminiscent of a boat.\n\nIn older literature about human anatomy, the scaphoid is referred to as the navicular bone of the hand (this time from the Latin word “navis” = boat), since there is also a bone in a similar position in the foot which is called the navicular.\n\nThe medical term for the bone is the scaphoid, as the term \"navicular\" is solely reserved for the bone located in the tarsals of the human body.\n\n== References ==\n\nhttps://en.wikipedia.org/wiki/Scaphoid_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

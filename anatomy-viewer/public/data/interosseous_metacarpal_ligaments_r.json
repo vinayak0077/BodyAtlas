@@ -1,0 +1,32 @@
+{
+ "id": "interosseous_metacarpal_ligaments_r",
+ "name": "Interosseous metacarpal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "interosseous_metacarpal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Interosseous metacarpal ligaments",
+ "description": "INTEROSSEOUS METACARPAL LIGAMENTS\n\nThe interosseous metacarpal ligaments (ligamenta metacarpalia interossea) connect their contiguous surfaces, just distal to their collateral articular facets.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Intermetacarpal_joints",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

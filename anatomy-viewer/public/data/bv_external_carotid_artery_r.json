@@ -1,0 +1,32 @@
+{
+ "id": "bv_external_carotid_artery_r",
+ "name": "External carotid artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_external_carotid_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "External carotid artery",
+ "description": "EXTERNAL CAROTID ARTERY\n\nThe external carotid artery is a major artery of the head and neck.",
+ "wiki_text": "It arises from the common carotid artery when it splits into the external and internal carotid artery.\n\nExternal carotid artery supplies blood to the face and neck.\n\n== Structure ==\n\nThe external carotid artery begins at the upper border of thyroid cartilage, and curves, passing forward and upward, and then inclining backward to the space behind the neck of the mandible, where it divides into the superficial temporal and maxillary artery within the parotid gland.\nIt rapidly diminishes in size as it travels up the neck, owing to the number and large size of its branches.\nAt its origin, this artery is closer to the skin and more medial than the internal carotid, and is situated within the carotid triangle.\n\n=== Development ===\n\nIn children, the external carotid artery is somewhat smaller than the internal carotid; but in the adult, the two vessels are of nearly equal size.\n\n=== Relations ===\n\nThe external carotid artery is covered by the skin, superficial fascia, platysma muscle, deep fascia, and anterior margin of the sternocleidomastoid; it is crossed by the hypoglossal nerve, by the lingual, ranine, common facial, and superior thyroid veins; and by the digastricus and stylohyoideus muscles; higher up it passes deeply into the substance of the parotid gland, where it lies deep to the facial nerve and the junction of the temporal and internal maxillary veins.\nMedial to it are the hyoid bone, the wall of the pharynx, the superior laryngeal nerve, and a portion of the parotid gland.\nLateral to it, in the lower part of its course, is the internal carotid artery.\nPosterior to it, near its origin, is the superior laryngeal nerve; and higher up, it is separated from the internal carotid by the styloglossus and stylopharyngeus muscles, the glossopharyngeal nerve, the pharyngeal branch of the vagus, and part of the parotid gland.\n\n== Function ==\n\nAs the artery travels upwards, it supplies:\n\nIn the carotid triangle:Superior thyroid artery, arising from its anterior aspect\nAscending pharyngeal artery - arising from medial, or deep, aspect\nLingual artery - arising from its anterior aspect\nFacial artery - arise from its anterior aspect\nOccipital artery - arising from its posterior aspect\nPosterior auricular artery - arising from posterior aspectThe external carotid artery terminates as two branches:\n\nMaxillary artery\nSuperficial temporal artery\n\nhttps://en.wikipedia.org/wiki/External_carotid_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

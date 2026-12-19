@@ -1,0 +1,32 @@
+{
+ "id": "median_cricothyroid_ligament",
+ "name": "Median cricothyroid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "mid",
+ "region": null,
+ "file": "body_joints",
+ "node": "median_cricothyroid_ligament",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Median cricothyroid ligament",
+ "description": "(MEDIAN) CRICOTHYROID LIGAMENT\n\nThe cricothyroid ligament (also known as the cricothyroid membrane or cricovocal membrane) is a ligament in the neck.",
+ "wiki_text": "It connects the cricoid cartilage to the thyroid cartilage.\n\nIt prevents these cartilages from moving too far apart.\n\nIt is cut during an emergency cricothyrotomy to treat upper airway obstruction.\n\n== Structure ==\n\nThe cricothyroid ligament is composed of two parts:\n\nthe median cricothyroid ligament along the midline (a thickening of the cricothyroid membrane).\n\nIt is a flat band of white connective tissue that connects the front parts of the contiguous margins of the cricoid and thyroid cartilages.\n\nIt is a thick and strong ligament, narrow above and broad below.\n\nEach lateral ligament is known as the conus elasticus.\n\nthe lateral cricothyroid ligaments on each side (these are also called conus elasticus).\n\nEach is overlapped on either side by laryngeal muscles.\n\nThe conus elasticus (which means elastic cone in Latin) is the lateral portion of the cricothyroid ligament.\n\nThe lateral portions are thinner and lie close under the mucous membrane of the larynx; they extend from the upper border of the cricoid cartilage to the lower margin of the vocal ligaments, with which they are continuous.\n\nThe vocal ligaments may therefore be regarded as the free borders of each conus elasticus.\n\nThey extend from the vocal processes of the arytenoid cartilages to the angle of the thyroid cartilage about midway between its upper and lower borders.\n\n=== Relations ===\n\nThe prelaryngeal lymph node (also known as the Delphian lymph node) sits anterior to the median cricothyroid ligament.\n\n== Function ==\n\nThe cricothyroid ligament prevents the cricoid cartilage and the thyroid cartilage from moving too far apart.\n\n== Clinical significance ==\n\nThe cricothyroid ligament is cut during an emergency cricothyrotomy.\n\nThis kind of surgical intervention is necessary during airway obstruction above the level of vocal folds.\n\n== History ==\n\nThe cricothyroid ligament is named after the two structures it connects: the cricoid cartilage and the thyroid cartilage.\n\nIt is also known as the cricothyroid membrane, and the cricovocal membrane.\n\nThe various parts of the cricothyroid ligament have been named in many different ways, which can cause confusion.\n\n== Other animals ==\n\nThe cricothyroid ligament can be found in many other animals, such as cats, dogs, and horses.\n\nThe trachea can be accessed through the cricothyroid ligament, such as for aspiration.\n\nIt can be an important landmark.\n\nhttps://en.wikipedia.org/wiki/Cricothyroid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

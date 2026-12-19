@@ -1,0 +1,32 @@
+{
+ "id": "obturator_membrane_r",
+ "name": "Obturator membrane",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "obturator_membrane_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Obturator membrane",
+ "description": "OBTURATOR MEMBRANE\n\nThe obturator membrane is a thin fibrous sheet, which almost completely closes the obturator foramen.",
+ "wiki_text": "Its fibers are arranged in interlacing bundles mainly transverse in direction; the uppermost bundle is attached to the obturator tubercles and completes the obturator canal for the passage of the obturator vessels and nerve.\n\nThe membrane is attached to the sharp margin of the obturator foramen except at its lower lateral angle, where it is fixed to the pelvic surface of the inferior ramus of the ischium, i. e., within the margin.\n\nBoth obturator muscles are connected with this membrane.\n\nhttps://en.wikipedia.org/wiki/Obturator_membrane",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,39 @@
+{
+ "id": "br_septum_pellucidum",
+ "name": "Septum pellucidum",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "mid",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_septum_pellucidum",
+ "group": "Walls of lateral ventricle",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Walls of lateral ventricle"
+ ],
+ "text_from": "Septum pellucidum",
+ "description": "SEPTUM PELLUCIDUM\n\nThe septum pellucidum (Latin for \"translucent wall\") is a thin, triangular, vertical double membrane separating the anterior horns of the left and right lateral ventricles of the brain.",
+ "wiki_text": "It runs as a sheet from the corpus callosum down to the fornix.\nThe septum is not present in the syndrome septo-optic dysplasia.\n\n== Structure ==\n\nThe septum pellucidum is located in the septal area in the midline of the brain between the two cerebral hemispheres.\n\nThe septal area is also the location of the septal nuclei.\n\nIt is attached to the lower part of the corpus callosum, the large collection of nerve fibers that connect the two cerebral hemispheres.\n\nIt is attached to the front forward part of the fornix.\n\nThe lateral ventricles sit on either side of the septum.\n\nThe septum pellucidum consists of two layers or laminae of both white and gray matter.\n\nDuring fetal development, there is a space between the two laminae called the cave of septum pellucidum that, in ninety percent of cases, disappears during infancy.\n\nThe cavum was occasionally referred to as the fifth ventricle, but this is no longer used because the space is usually not continuous with the ventricular system.\n\nThe fifth ventricle is recognised as the terminal enlargement of the spinal cord.\n\n== Clinical significance ==\n\nAbsence of the septum pellucidum occurs in septo-optic dysplasia, a rare developmental disorder usually characterized by abnormal development of the optic disk and pituitary deficiencies.\n\nSymptoms of septo-optic dysplasia are highly variable and may include vision difficulties, low muscle tone, hormonal problems, seizures, intellectual problems, and jaundice at birth.\n\nManagement is directed at the symptoms a person is affected with.\n\nhttps://en.wikipedia.org/wiki/Septum_pellucidum",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

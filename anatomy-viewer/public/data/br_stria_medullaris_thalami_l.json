@@ -1,0 +1,39 @@
+{
+ "id": "br_stria_medullaris_thalami_l",
+ "name": "Stria medullaris thalami",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_stria_medullaris_thalami_l",
+ "group": "White matter of diencephalon",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Diencephalon",
+  "White matter of diencephalon"
+ ],
+ "text_from": "Stria medullaris thalami",
+ "description": "STRIA MEDULLARIS THALAMI\n\nThe stria medullaris is a part of the epithalamus.",
+ "wiki_text": "It is a fiber bundle containing afferent fibers from the septal nuclei, lateral preoptico-hypothalamic region, and anterior thalamic nuclei to the habenula.\n\nIt forms a horizontal ridge on the medial surface of the thalamus, and is found on the border between dorsal and medial surfaces of thalamus.\n\nSuperior and lateral to habenular trigone.\nIt projects to the habenular nuclei,\nfrom anterior perforated substance and hypothalamus, to habenular trigone, to habenular commissure, to habenular nucleus.\n\nhttps://en.wikipedia.org/wiki/Stria_medullaris_of_thalamus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

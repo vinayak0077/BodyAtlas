@@ -1,0 +1,39 @@
+{
+ "id": "br_middle_frontal_gyrus_r",
+ "name": "Middle frontal gyrus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_middle_frontal_gyrus_r",
+ "group": "Frontal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Frontal lobe"
+ ],
+ "text_from": "Middle frontal gyrus",
+ "description": "MIDDLE FRONTAL GYRUS\n\nThe middle frontal gyrus makes up about one-third of the frontal lobe of the human brain. (A gyrus is one of the prominent \"bumps\" or \"ridges\" on the surface of the human brain.)",
+ "wiki_text": "The middle frontal gyrus, like the inferior frontal gyrus and the superior frontal gyrus, is more of a region in the frontal gyrus than a true gyrus.\n\nThe borders of the middle frontal gyrus are the inferior frontal sulcus below; the superior frontal sulcus above; and the precentral sulcus behind.\n\nhttps://en.wikipedia.org/wiki/Middle_frontal_gyrus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

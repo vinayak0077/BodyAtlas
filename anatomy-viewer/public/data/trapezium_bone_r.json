@@ -1,0 +1,41 @@
+{
+  "id": "trapezium_bone_r",
+  "name": "Trapezium bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "trapezium_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Trapezium bone",
+  "description": "== Structure ==\n\nThe trapezium is distinguished by a deep groove on its anterior surface.",
+  "wiki_text": "It is situated at the radial side of the carpus, between the scaphoid and the first metacarpal bone (the metacarpal bone of the thumb).\n\nIt is homologous with the first distal carpal of reptiles and amphibians.\n\n=== Surfaces ===\n\nThe trapezium is an irregular-shaped carpal bone found within the hand.\n\nThe trapezium is found within the distal row of carpal bones, and is directly adjacent to the metacarpal bone of the thumb.\n\nOn its ulnar surface are found the trapezoid and scaphoid bones.\n\nThe superior surface is directed upward and medialward; medially it is smooth, and articulates with the scaphoid; laterally it is rough and continuous with the lateral surface.\n\nThe inferior surface is oval, concave from side to side, convex from before backward, so as to form a saddle-shaped surface for articulation with the base of the first metacarpal bone.\n\nThis saddle-shaped articulation is partially responsible for the thumb's opposable motion.\n\nThe dorsal surface is smooth.\n\nThe palmar surface is narrow and rough.\n\nAt its upper part is a deep groove, running from above obliquely downward and medialward; it transmits the tendon of the Flexor carpi radialis, and is bounded laterally by an oblique ridge.\n\nThis surface gives origin to the Opponens pollicis and to the Abductor and Flexor pollicis brevis; it also affords attachment to the transverse carpal ligament.\n\nThe lateral surface is broad and rough, for the attachment of ligaments.\n\nThe medial surface presents two facets; the upper, large and concave, articulates with the trapezoid bone; the lower, small and oval, with the base of the second metacarpal.\n\n=== Tubercle of trapezium ===\n\nThe tubercle of trapezium is a tubercle found on the anterior surface of the bone.\n\nIt is where sometimes abductor pollicis brevis muscle attaches.\n\n== Function ==\n\nThe carpal bones function as a unit to provide a bony superstructure for the hand.\n\nThe trapezium is the most radial of the bones surrounding the carpal tunnel.\n\nIt is important in thumb movement.\n\n== Clinical relevance ==\n\nThe trapezium is susceptible to arthritis at the joint with the metacarpal bone of the thumb, due to overuse.\n\n== History ==\n\nThe etymology derives from the Greek trapezion which means \"a little table\", from trapeza meaning \"table\", itself from (te)tra- \"four\" and pod- \"foot\".\n\nThe bone was first documented in 1840.\n\nhttps://en.wikipedia.org/wiki/Trapezium_(bone)",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "deep_head_of_flexor_pollicis_brevis_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

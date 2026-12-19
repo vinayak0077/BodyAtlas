@@ -1,0 +1,32 @@
+{
+ "id": "stylohyoid_ligament_r",
+ "name": "Stylohyoid ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "stylohyoid_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Stylohyoid ligament",
+ "description": "STYLOHYOID LIGAMENT\n\nThe stylohyoid ligament is a ligament that connects the hyoid bone to the temporal styloid process (of the temporal bone of the skull).",
+ "wiki_text": "== Structure ==\n\nThe stylohyoid ligament connects the lesser horn of hyoid bone to the styloid process of the temporal bone of the skull.\n\n== Clinical significance ==\n\nThe stylohyoid ligament frequently contains a little cartilage in its center, which is sometimes partially ossified in Eagle syndrome.\n\n== Other animals ==\n\nIn many animals, the epihyal is a distinct bone in the centre of the stylohyoid ligament, which is similar to that seen in Eagle syndrome.\n\nhttps://en.wikipedia.org/wiki/Stylohyoid_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,49 @@
+{
+  "id": "oblique_head_of_adductor_pollicis_r",
+  "name": "Oblique head of adductor pollicis",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "oblique_head_of_adductor_pollicis_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of hand",
+    "Muscles of upper limb",
+    "Muscular system of upper limb",
+    "Muscular system"
+  ],
+  "text_from": "Oblique head of adductor pollicis",
+  "description": "ADDUCTOR POLLICIS MUSCLE\n\nIn human anatomy, the adductor pollicis muscle is a muscle in the hand that functions to adduct the thumb.",
+  "wiki_text": "It has two heads: transverse and oblique.\n\nIt is a fleshy, flat, triangular, and fan-shaped muscle deep in the thenar compartment beneath the long flexor tendons and the lumbrical muscles at the center of the palm.\n\nIt overlies the metacarpal bones and the interosseous muscles.\n\n== Structure ==\n\n=== Oblique head ===\n\nThe oblique head (Latin: adductor obliquus pollicis) arises by several slips from the capitate bone, the bases of the second and third metacarpals, the intercarpal ligaments, and the sheath of the tendon of the flexor carpi radialis.\n\nFrom this origin the greater number of fibers pass obliquely downward and converge to a tendon, which, uniting with the tendons of the medial portion of the flexor pollicis brevis and the transverse head of the adductor pollicis, is inserted into the ulnar side of the base of the proximal phalanx of the thumb, a sesamoid bone being present in the tendon.\n\nA considerable fasciculus, however, passes more obliquely beneath the tendon of the flexor pollicis longus to join the lateral portion of the flexor pollicis brevis and the abductor pollicis brevis.\n\n=== Transverse head ===\n\nThe transverse head (Latin: adductor transversus pollicis) is deeply seated.\n\nIt is triangular, arising by a broad base from the lower two-thirds of the palmar surface of the third metacarpal bone; the fibers converge, to be inserted with the medial part of the flexor pollicis brevis and the oblique head into the ulnar side of the base of the proximal phalanx of the thumb.\n\n=== Relations ===\n\nThe radial artery passes between the two heads, travelling from the back of the hand into the palm, where it forms the deep palmar arch.\n\n=== Innervation ===\n\nThe adductor pollicis is innervated by the deep branch of the ulnar nerve (C8–T1).Between the oblique and transverse heads is a thin fibrous arcade which the nerve passes as it traverses the palm laterally.\n\nThe nerve is accompanied by the deep palmar arch.\n\n== Function ==\n\nWhile adduction of the thumb (bringing it back into the plane of the palm of the hand from its previously abducted position) is mainly produced by the adductor pollicis, it can also bring the thumb to the side of the palm and index finger and the flexor pollicis brevis and the opponens pollicis help in thumb adduction.\n\n== Clinical significance ==\n\nFroment's sign is used to test for a compromised adductor pollicis muscle.\n\nIn neuromuscular monitoring, the ulnar nerve is stimulated and the strength of adductor pollicis contraction is measured.\n\n== Other animals ==\n\nThe adductor pollicis evolved from the contrahens I muscle as man's ancestors' thumbs and big toes became opposable.\n\nIt might also contain an element of the thumb's interosseous muscle.\n\nIn the Pan-Homo LCA the oblique head of the adductor pollicis probably had a relatively small physiological cross sectional area (PCSA) and both heads probably acted as extensors and adductors at the carpometacarpal joint.\n\nIn humans the PCSA of the oblique head is relatively enlarged and both heads act as flexors at this joint.\n\nhttps://en.wikipedia.org/wiki/Adductor_pollicis_muscle",
+  "origin": [],
+  "insertion": [
+    "Capitate bone",
+    "Proximal phalanx of first finger of hand"
+  ],
+  "origin_markers": [],
+  "insertion_markers": [
+    "adductor_pollicis__insertion_r",
+    "adductor_pollicis__insertion1_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "capitate_bone_r",
+    "proximal_phalanx_of_first_finger_of_hand_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

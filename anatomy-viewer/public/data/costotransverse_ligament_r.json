@@ -1,0 +1,32 @@
+{
+ "id": "costotransverse_ligament_r",
+ "name": "Costotransverse ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "costotransverse_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Costotransverse ligament",
+ "description": "COSTOTRANSVERSE LIGAMENT\n\nA costotransverse ligament is a short fibrous band that connects a rib with the transverse process of vertebra.",
+ "wiki_text": "They are some of the ligaments that surround the costovertebral joint.\n\n== Types ==\n\nThere are three types of costotransverse ligaments in the human body: costo-transverse ligament (connects the posterior surface of the neck of the rib with the transverse process of the corresponding vertebra); lateral costotransverse ligament (connects the non-articular part of the rib with the tip of transverse process); and superior costotransverse ligament (connects the upper border of the neck of the rib to the inferior border of the transverse process of the vertebra above).\n\nIn addition, some sources also list the inferior costotransverse ligament, and the posterior costotransverse ligament in this grouping.\n\n== Functions ==\n\nSupport and prevent dislocation of ribs and limit the costotransverse joint to perform a gliding movement.\nTheir posterior surfaces provide attachment points for the extensor muscles (deep group) of the back.\n\nhttps://en.wikipedia.org/wiki/Costotransverse_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

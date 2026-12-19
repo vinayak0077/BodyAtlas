@@ -1,0 +1,32 @@
+{
+ "id": "bv_middle_cardiac_vein",
+ "name": "Middle cardiac vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_middle_cardiac_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Middle cardiac vein",
+ "description": "MIDDLE CARDIAC VEIN\n\nThe middle cardiac vein commences at the apex of the heart; ascends in the posterior longitudinal sulcus, and ends in the coronary sinus near its right extremity.",
+ "wiki_text": "== Structure ==\n\n=== Variation ===\n\nThe middle cardiac vein has a constant location on the surface of the ventricles.\n\n== Clinical significance ==\n\nThe middle cardiac vein is useful for epicardial access to the inferior side of the ventricles.\n\nhttps://en.wikipedia.org/wiki/Middle_cardiac_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "inferior_pharyngeal_constrictor_r",
+  "name": "Inferior pharyngeal constrictor",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "inferior_pharyngeal_constrictor_r",
+  "group": null,
+  "hierarchy": [
+    "Pharyngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Inferior pharyngeal constrictor",
+  "description": "INFERIOR PHARYNGEAL CONSTRICTOR (MUSCLE)\n\nThe Inferior pharyngeal constrictor, the thickest of the three constrictors, arises from the sides of the cricoid and thyroid cartilage.",
+  "wiki_text": "Similarly to the superior and middle pharyngeal constrictor muscles, it is innervated by the vagus nerve (cranial nerve X), specifically, by branches from the pharyngeal plexus and by neuronal branches from the recurrent laryngeal nerve.\n\n== Origin and insertion ==\n\nThe muscle is composed of two parts.\n\nThe first (and more superior) arising from the thyroid cartilage (thyropharyngeal part) and the second arising from the cricoid cartilage (cricopharyngeal part).\n\nOn the thyroid cartilage it arises from the oblique line on the side of the lamina, from the surface behind this nearly as far as the posterior border and from the inferior cornu.\n\nFrom the cricoid cartilage it arises in the interval between the Cricothyreoideus in front, and the articular facet for the inferior cornu of the thyroid cartilage behind.\n\nFrom these origins the fibers spread backward and medialward to be inserted with the muscle of the opposite side into the fibrous pharyngeal raphe in the posterior median line of the pharynx.\n\nThe inferior fibers are horizontal and continuous with the circular fibers of the esophagus; the rest ascend, increasing in obliquity, and overlap the Constrictor medius.\n\nThe cricopharyngeal muscle is synonymous with the upper esophageal sphincter (UES), which controls the opening of the cervical esophagus, and is sometimes referred to as the cricopharyngeal inlet.\n\n== Action ==\n\nAs soon as the bolus of food is received in the pharynx, the elevator muscles relax, the pharynx descends, and the constrictors contract upon the bolus, and convey it downward into the esophagus.\n\nDuring deglutition, they contract and cause peristaltic movement in the pharynx.\n\n== Role in human disease ==\n\nUncoordinated contraction, and/or Cricopharyngeal Spasm and/or impaired relaxation of this muscle are currently considered the main factors in development of a Zenker's diverticulum.\n\nZenker's diverticulum develops between the two bellies of the inferior constrictor (Thyropharyngeal and Cricopharyngeal) in a small gap called Killian's dehiscence.\n\nA diverticulum can form where a balloon of mucosa becomes trapped outside the pharyngeal boundaries.\n\nFood or other materials may reside here, which may lead to infection.\n\nMotor incoordination of the cricopharyngeus can cause difficulty swallowing.\n\nIn extreme cases this can be related to Retrograde Cricopharyngeus Dysfunction (R-CPD) which causes the inability to burp, this is in part due to the muscle not being able to relax.\n\nBotox or a Cricopharyngeal myotomy are used to treat the condition.\n\nhttps://en.wikipedia.org/wiki/Inferior_pharyngeal_constrictor_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "lateral_talocalcaneal_ligament_r",
+ "name": "Lateral talocalcaneal ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "lateral_talocalcaneal_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral talocalcaneal ligament",
+ "description": "LATERAL TALOCALCANEAL LIGAMENT\n\nThe lateral talocalcaneal ligament (external calcaneo-astragaloid ligament) is a ligament in the ankle.",
+ "wiki_text": "It is a short, strong fasciculus, passing from the lateral surface of the talus, immediately beneath its fibular facet to the lateral surface of the calcaneus.\nIt is placed in front of, but on a deeper plane than, the calcaneofibular ligament, with the fibers of which it is parallel.\n\nhttps://en.wikipedia.org/wiki/Lateral_talocalcaneal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

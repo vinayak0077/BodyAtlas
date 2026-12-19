@@ -1,0 +1,51 @@
+{
+  "id": "geniohyoid_muscle_r",
+  "name": "Geniohyoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "geniohyoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Suprahyoid muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Geniohyoid muscle",
+  "description": "The geniohyoid muscle is a narrow muscle situated superior to the medial border of the mylohyoid muscle.\n\nIt is named for its passage from the chin (\"genio-\" is a standard prefix for \"chin\") to the hyoid bone.",
+  "wiki_text": "== Structure ==\n\nIt arises from the inferior mental spine, on the back of the mandibular symphysis, and runs backward and slightly downward, to be inserted into the anterior surface of the body of the hyoid bone.\n\nIt lies in contact with its fellow of the opposite side.\n\nIt thus belongs to the suprahyoid muscles.\n\nThe muscle is supplied by branches of the lingual artery.\n\n=== Innervation ===\n\nThe geniohyoid muscle is innervated by fibres from the first cervical nerve travelling alongside the hypoglossal nerve.\n\nAlthough the first three cervical nerves give rise to the ansa cervicalis, the geniohyoid muscle is said to be innervated by the first cervical nerve, as some of its efferent fibers do not contribute to ansa cervicalis.\n\n=== Variations ===\n\nIt may be blended with the one on opposite side or double; slips to greater cornu of hyoid bone and genioglossus occur.\n\n== Function ==\n\nThe geniohyoid muscle brings the hyoid bone forward and upwards.\n\nThis dilates the upper airway, assisting respiration.\n\nDuring the first act of deglutition, when the mass of food is being driven from the mouth into the pharynx, the hyoid bone, and with it the tongue, is carried upward and forward by the anterior bellies of the Digastrici, the Mylohyoidei, and Geniohyoidei.\n\nIt also assists in depressing the mandible\n\n== History ==\n\nThe inclined position of the geniohyoid muscle has been contrasted to the horizontal position in neanderthals.\n\nhttps://en.wikipedia.org/wiki/Geniohyoid_muscle",
+  "origin": [
+    "Mandible"
+  ],
+  "insertion": [
+    "Hyoid bone"
+  ],
+  "origin_markers": [
+    "geniohyoid_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "geniohyoid_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hyoid_bone_u",
+    "mandible_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

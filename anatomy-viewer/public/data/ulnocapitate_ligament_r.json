@@ -1,0 +1,32 @@
+{
+ "id": "ulnocapitate_ligament_r",
+ "name": "Ulnocapitate ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "ulnocapitate_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Ulnocapitate ligament",
+ "description": "ULNOCAPITATE LIGAMENT\n\nTogether with the ulnolunate and ulnotriquetral ligaments, they form the palmar ulnocarpal ligament, which is one of the major ligaments of the radiocarpal joint, with the",
+ "wiki_text": "-dorsal radiocarpal ligament\n-palmar radiocarpal ligament\n-dorsal ulnocarpal ligament\n\nand the\n-ulnar collateral ligament of wrist joint\n-radial collateral ligament of wrist joint.\n\nhttps://en.wikipedia.org/wiki/Palmar_ulnocarpal_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

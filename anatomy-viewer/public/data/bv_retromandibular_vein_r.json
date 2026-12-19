@@ -1,0 +1,32 @@
+{
+ "id": "bv_retromandibular_vein_r",
+ "name": "Retromandibular vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_retromandibular_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Retromandibular vein",
+ "description": "RETROMANDIBULAR VEIN\n\nThe retromandibular vein (temporomaxillary vein, posterior facial vein) is a major vein of the face.",
+ "wiki_text": "== Structure ==\n\nThe retromandibular vein is formed by the union of the superficial temporal and maxillary veins.\n\nIt descends in the substance of the parotid gland, superficial to the external carotid artery (but beneath the facial nerve), between the ramus of the mandible and the sternocleidomastoideus muscle.\nIt divides into two branches:\n\nan anterior, which passes forward and joins anterior facial vein, to form the common facial vein, which then drains into the internal jugular vein.\na posterior, which is joined by the posterior auricular vein and becomes the external jugular vein.\n\n== Function ==\n\nThe retromandibular vein provides venous drainage to the superior cranium, and significant drainage to the ear.\n\n== Clinical significance ==\n\nParrot's sign is a sensation of pain when pressure is applied to the retromandibular region.\n\nhttps://en.wikipedia.org/wiki/Retromandibular_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

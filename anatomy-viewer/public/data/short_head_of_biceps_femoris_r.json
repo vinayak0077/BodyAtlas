@@ -1,0 +1,49 @@
+{
+  "id": "short_head_of_biceps_femoris_r",
+  "name": "Short head of biceps femoris",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "short_head_of_biceps_femoris_r",
+  "group": null,
+  "hierarchy": [
+    "Posterior compartment of thigh",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Short head of biceps femoris",
+  "description": "The short head, arises from the lateral lip of the linea aspera, between the adductor magnus and vastus lateralis extending up almost as high as the insertion of the gluteus maximus, from the lateral prolongation of the linea aspera to within 5 cm. of the lateral condyle; and from the lateral intermuscular septum.",
+  "wiki_text": "",
+  "origin": [],
+  "insertion": [
+    "Femur",
+    "Fibula"
+  ],
+  "origin_markers": [],
+  "insertion_markers": [
+    "short_head_of_biceps_femoris__insertion_r",
+    "biceps_femoris_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r",
+    "fibula_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

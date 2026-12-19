@@ -1,0 +1,32 @@
+{
+ "id": "intercostal_nodes_l",
+ "name": "Intercostal nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "intercostal_nodes_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Intercostal nodes",
+ "description": "INTERCOSTAL NODES\n\nThe intercostal lymph nodes (intercostal glands) occupy the posterior parts of the intercostal spaces, in relation to the intercostal vessels.",
+ "wiki_text": "They receive the deep lymphatics from the postero-lateral aspect of the chest; some of these vessels are interrupted by small lateral intercostal glands.\n\nThe efferents of the glands in the lower four or five spaces unite to form a trunk, which descends and opens either into the cisterna chyli or into the commencement of the thoracic duct.\n\nThe efferents of the glands in the upper spaces of the left side end in the thoracic duct; those of the corresponding right spaces, in the right lymphatic duct.\n\nhttps://en.wikipedia.org/wiki/Intercostal_lymph_nodes",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

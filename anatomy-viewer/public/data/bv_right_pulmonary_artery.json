@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_pulmonary_artery",
+ "name": "Right pulmonary artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_pulmonary_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right pulmonary artery",
+ "description": "RIGHT PULMONARY ARTERY\n\nThe main pulmonary artery splits into the right and the left main pulmonary artery.",
+ "wiki_text": "The right main pulmonary artery follows a longer and more horizontal course as it crosses the mediastinum.\n\nIt passes underneath the aortic arch, behind the ascending aorta, and in front of the descending aorta.\n\nIt courses posterior to the superior vena cava and in front of the right bronchus.\n\nUpon reaching the hilum of the right lung the right main pulmonary artery divides into two branches:\n\n-Truncus anterior — supplies blood to the right upper lobe\n    -Interlobar artery — inferior and larger branch, supplies blood to the middle and inferior lobes of the lung.\n\nhttps://en.wikipedia.org/wiki/Pulmonary_artery#Main_pulmonary_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

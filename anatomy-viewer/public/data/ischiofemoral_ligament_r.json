@@ -1,0 +1,32 @@
+{
+ "id": "ischiofemoral_ligament_r",
+ "name": "Ischiofemoral ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "ischiofemoral_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Ischiofemoral ligament",
+ "description": "ISCHIOFEMORAL LIGAMENT\n\nThe ischiofemoral ligament, (ischiocapsular ligament, ischiocapsular band) consists of a triangular band of strong fibers on the posterior side of the hip joint.",
+ "wiki_text": "Its fibers span from the ischium at a point below and behind the acetabulum to blend with the circular fibers at the posterior end of the joint capsule and attach at the intertrochanteric line of the femur.\nStudies of human cadavers found that this ligament limits internal rotation of the hip, regardless of whether the hip is flexed, extended, or in neutral position.\n\nhttps://en.wikipedia.org/wiki/Ischiofemoral_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

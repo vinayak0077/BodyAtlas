@@ -1,0 +1,42 @@
+{
+  "id": "xiphoid_process_u",
+  "name": "Xiphoid process",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "xiphoid_process_u",
+  "group": null,
+  "hierarchy": [
+    "Sternum",
+    "Bones of thorax",
+    "Thoracic skeleton",
+    "Skeletal system"
+  ],
+  "text_from": "Xiphoid process",
+  "description": "Located at the inferior end of the sternum is the pointed xiphoid process.\n\nImproperly performed chest compressions during cardiopulmonary resuscitation can cause the xiphoid process to snap off, driving it into the liver which can cause a fatal hemorrhage.",
+  "wiki_text": "The sternum is composed of highly vascular tissue, covered by a thin layer of compact bone which is thickest in the manubrium between the articular facets for the clavicles.\n\nThe inferior sternopericardial ligament attaches the pericardium to the posterior xiphoid process.",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "transversus_thoracis_muscle_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

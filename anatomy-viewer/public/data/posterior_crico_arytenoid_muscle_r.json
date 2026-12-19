@@ -1,0 +1,40 @@
+{
+  "id": "posterior_crico_arytenoid_muscle_r",
+  "name": "Posterior crico-arytenoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "posterior_crico_arytenoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Laryngeal muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Posterior crico-arytenoid muscle",
+  "description": "The posterior cricoarytenoid muscles are small, paired intrinsic muscles of the larynx that extend between cricoid cartilage to the arytenoid cartilages in the larynx.\n\nStructure",
+  "wiki_text": "Origin and insertion\n\nThe posterior cricoarytenoid originates from the posterior surface of the posterior quadrate lamina of the cricoid cartilage.\n\nIt inserts onto the muscular process of the arytenoid cartilage.\n\nIts distinct medial and lateral bellies insert onto opposite surfaces of the muscular process.\n\nNerve supply\n\nThe posterior cricoarytenoid muscles are supplied by the anterior division of the recurrent laryngeal nerve, a branch of the vagus nerve (CN X).\n\nSometimes, different parts of the muscle (such as the medial and lateral muscle bellies) are supplied by separate branches.\n\nThis may vary between 1 and 6 branches, usually 2 or 3.\n\nThese may connect within the muscle.\n\nFunction\n\nThe posterior cricoarytenoid muscles are the only muscles to open the vocal cords.\n\nBy rotating the arytenoid cartilages laterally, these muscles abduct the vocal cords.\n\nThis opens the rima glottidis.\n\nThis is important in breathing and speech.\n\nTheir action opposes the lateral cricoarytenoid muscles.\n\nClinical significance\n\nParalysis of the posterior cricoarytenoid muscles may lead to asphyxia, as they are the only laryngeal muscles to open the vocal cords (allowing breathing).\n\nDenervation leads to a slow fibrosis that worsens over many months",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

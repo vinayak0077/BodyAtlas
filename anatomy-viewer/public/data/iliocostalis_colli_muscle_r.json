@@ -1,0 +1,51 @@
+{
+  "id": "iliocostalis_colli_muscle_r",
+  "name": "Iliocostalis colli muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Dorsal part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "iliocostalis_colli_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Iliocostalis muscles",
+    "Erector spinae",
+    "Epaxial muscles",
+    "Dorsal part of muscular system"
+  ],
+  "text_from": "Iliocostalis colli muscle",
+  "description": "ILIOCOSTALIS\n\nIliocostalis muscle is the muscle immediately lateral to the longissimus that is the nearest to the furrow that separates the epaxial muscles from the hypaxial.",
+  "wiki_text": "It lies very deep to the fleshy portion of the serratus posterior muscle.\n\nIt laterally flexes the vertebral column to the same side.\n\n== Structure ==\n\nIliocostalis muscle has a common origin from the iliac crest, the sacrum, the thoracolumbar fascia, and the spinous processes of the vertebrae from T11 to L5.\n\nIliocostalis cervicis (cervicalis ascendens) arises from the angles of the third, fourth, fifth, and sixth ribs, and is inserted into the posterior tubercles of the transverse processes of the fourth, fifth, and sixth cervical vertebrae.\n\nIliocostalis thoracis (musculus accessorius; iliocostalis thoracis) arises by flattened tendons from the upper borders of the angles of the lower six ribs medial to the tendons of insertion of the iliocostalis lumborum; these become muscular, and are inserted into the upper borders of the angles of the upper six ribs and into the back of the transverse process of the seventh cervical vertebra.\n\nIliocostalis lumborum (iliocostalis muscle; sacrolumbalis muscle) is inserted, by flattened tendons, into the inferior borders of the angles of the lower six to nineribs.\n\n=== Nerve supply ===\n\nIliocostalis muscle is supplied by the dorsal rami of spinal nerves.\n\n== Function ==\n\nIliocostalis muscle laterally flexes the vertebral column to the same side.\n\nIt bilaterally extends the vertebral column.\n\nhttps://en.wikipedia.org/wiki/Iliocostalis",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Vertebra C4"
+  ],
+  "origin_markers": [
+    "erector_spinae__origin_r"
+  ],
+  "insertion_markers": [
+    "iliocostalis_colli_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r",
+    "vertebra_c4_u"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

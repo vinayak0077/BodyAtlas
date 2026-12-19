@@ -1,0 +1,32 @@
+{
+ "id": "bv_angular_artery_r",
+ "name": "Angular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_angular_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Angular artery",
+ "description": "ANGULAR ARTERY\n\nThe angular artery is an artery of the face.",
+ "wiki_text": "It is the terminal part of the facial artery.\n\nIt ascends to the medial angle of the eye's orbit.\n\nIt is accompanied by the angular vein.\n\nIt ends by anastomosing with the dorsal nasal branch of the ophthalmic artery.\n\nIt supplies the lacrimal sac, the orbicularis oculi muscle, and the outer side of the nose.\n\n== Structure ==\n\nThe angular artery is the terminal part of the facial artery.\n\nIt ascends to the medial angle of the eye's orbit (the medial canthus).\n\nIt is embedded in the fibers of the angular head of the levator labii superioris muscle.\n\nIt is accompanied by the angular vein.\n\nOn the cheek, it distributes branches which anastomose with the infraorbital artery.\n\nIt ends by anastomosing with the dorsal nasal branch of the ophthalmic artery.\n\n== Function ==\n\nThe angular artery supplies the lacrimal sac, most of the outer side of the nose, part of the lower eyelid, and the orbicularis oculi muscle.\n\n== Clinical significance ==\n\nThe angular artery is important in a nasolabial skin flap for reconstructive surgery.\n\nIt can be put at risk during acupuncture of skin around the inner side of the eye.\n\nhttps://en.wikipedia.org/wiki/Angular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

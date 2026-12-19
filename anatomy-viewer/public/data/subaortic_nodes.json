@@ -1,0 +1,32 @@
+{
+ "id": "subaortic_nodes",
+ "name": "Subaortic nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "subaortic_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Subaortic nodes",
+ "description": "SUBAORTIC NODES\n\nThose of the common iliac nodes located beneath the aortic bifurcation, in front of the 4th lumbar vertebra (Vertebra T4).",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "renal_pelvis_l",
+ "name": "Renal pelvis",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "l",
+ "region": null,
+ "file": "body_organs",
+ "node": "renal_pelvis_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Renal pelvis",
+ "description": "RENAL PELVIS\n\nThe renal pelvis or pelvis of the kidney is the funnel-like dilated part of the ureter in the kidney.",
+ "wiki_text": "In humans, the renal pelvis is the point where the two or three major calyces join.\n\nIt has a mucous membrane and is covered with transitional epithelium and an underlying lamina propria of loose-to-dense connective tissue.\nThe renal pelvis functions as a funnel for urine flowing to the ureter.\nThe renal pelvis is the location of several kinds of kidney cancer and is affected by infection in pyelonephritis.\n\n== Clinical significance ==\n\nThe renal pelvis is the location of several kinds of kidney cancer and is affected by infection in pyelonephritis.\n\nA large \"staghorn\" kidney stone may block all or part of the renal pelvis.\nThe size of the renal pelvis plays a major role in the grading of hydronephrosis.\n\nNormally, the anteroposterior diameter of the renal pelvis is less than 4 mm in fetuses up to 32 weeks of gestational age and 7 mm afterwards.\n\nIn adults, 13% of the normal population have a transverse pelvic diameter of over 10 mm.\n\n== Etymology and pronunciation ==\n\nLike the bony pelvis, the renal pelvis () gets its English name via New Latin from the older Latin word pelvis, \"basin\", as in \"wash basin\".\n\nIn both cases the name reflects the shape of the structure, and in the case of the renal pelvis, it also reflects the function.\n\nThe name reflects that each renal pelvis collects urine from the calyces and funnels it into the ureter like a wash basin collects water and funnels it into a drain pipe.\n\nThe renal pelvis is occasionally called the pyelum (from Greek πύελος pýelos, \"trough\", ‘anything hollow’), and the combining form pyelo- denotes the renal pelvis (pyelo- is not to be confused with pyo-).\n\nThe words infundibulum and choana are other words for funnel-shaped cavities (which medical English got from the Latin and Greek words for \"funnel\", respectively), and the renal pelvis is sometimes called the renal infundibulum.\n\nThe form *renal choana is logical but is not used.\n\nhttps://en.wikipedia.org/wiki/Renal_pelvis",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

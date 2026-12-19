@@ -1,0 +1,32 @@
+{
+ "id": "lateral_caval_nodes",
+ "name": "Lateral caval nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "lateral_caval_nodes",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lateral caval nodes",
+ "description": "LATERAL CAVAL NODES\n\nThe lateral caval nodes are located on the right of the inferior vena cava.",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

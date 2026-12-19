@@ -1,0 +1,32 @@
+{
+ "id": "bv_inferior_mesenteric_vein",
+ "name": "Inferior mesenteric vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_inferior_mesenteric_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Inferior mesenteric vein",
+ "description": "INFERIOR MESENTERIC VEIN\n\nIn human anatomy, the inferior mesenteric vein (IMV) is a blood vessel that drains blood from the large intestine.",
+ "wiki_text": "It usually terminates when reaching the splenic vein, which goes on to form the portal vein with the superior mesenteric vein (SMV).\n\n== Structure ==\n\nThe inferior mesenteric vein merges with the splenic vein, posterior to the middle of the body of the pancreas.\n\nThe splenic vein then merges with the superior mesenteric vein to form the portal vein.\n\n=== Tributaries ===\n\nTributaries of the inferior mesenteric vein drain the large intestine, sigmoid colon and rectum.\n\nThese include:\n\nleft colic vein\nsigmoid veins\nsuperior rectal vein\nrectosigmoid veins\n\n=== Variation ===\n\nAnatomical variations include the inferior mesenteric vein draining into the confluence of the superior mesenteric vein and splenic vein and the inferior mesenteric vein draining in the superior mesenteric vein.\n\n== Clinical significance ==\n\nThe inferior mesenteric vein may be damaged during surgery on the body and tail of the pancreas.\n\nIf a serious laceration occurs, the inferior mesenteric vein may be ligated, as other veins can drain the large intestine.\n\nhttps://en.wikipedia.org/wiki/Inferior_mesenteric_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

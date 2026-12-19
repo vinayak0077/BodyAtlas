@@ -1,0 +1,40 @@
+{
+  "id": "palatopharyngeus_muscle_r",
+  "name": "Palatopharyngeus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "palatopharyngeus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of soft palate",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Palatopharyngeus muscle",
+  "description": "The palatopharyngeus (palatopharyngeal or pharyngopalatinus) muscle is a small muscle in the roof of the mouth.\n\nIt is a long, fleshy fasciculus, narrower in the middle than at either end, forming, with the mucous membrane covering its surface, the palatopharyngeal arch.",
+  "wiki_text": "== Structure ==\n\nIt is separated from the palatoglossus muscle by an angular interval, in which the palatine tonsil is lodged.\n\nIt arises from the soft palate, where it is divided into two fasciculi by the levator veli palatini and musculus uvulae.\n\nThe posterior fasciculus lies in contact with the mucous membrane, and joins with that of the opposite muscle in the middle line.\n\nThe anterior fasciculus, the thicker, lies in the soft palate between the levator and tensor veli palatini muscles, and joins in the middle line the corresponding part of the opposite muscle.\n\nPassing laterally and downward behind the palatine tonsil, the palatopharyngeus joins the stylopharyngeus and is inserted with that muscle into the posterior border of the thyroid cartilage, some of its fibers being lost on the side of the pharynx and others passing across the middle line posteriorly to decussate with the muscle of the opposite side.\n\n=== Innervation ===\n\nMotor innervation of this muscle is provided through the pharyngeal plexus of the CN X (vagal nerve), SVE (special visceral efferent) fibers.\n\n== Function ==\n\nThe palatine velum is slightly raised by the levator veli palatini and made tense by the tensor veli palatini; the palatopharyngeus muscles, by their contraction, pull the pharynx upward over the bolus of food and nearly come together, the uvula filling up the slight interval between them.\n\nBy these means the bolus is prevented from passing into the nasopharynx; at the same time, the palatopharyngeus muscles form an inclined plane, directed obliquely downward and backward, along the under surface of which the bolus descends into the lower part of the pharynx.\n\nhttps://en.wikipedia.org/wiki/Palatopharyngeus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

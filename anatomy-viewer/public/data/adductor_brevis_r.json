@@ -1,0 +1,40 @@
+{
+  "id": "adductor_brevis_r",
+  "name": "Adductor brevis",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "adductor_brevis_r",
+  "group": null,
+  "hierarchy": [
+    "Medial compartment of thigh",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Adductor brevis",
+  "description": "The adductor brevis is a muscle in the thigh situated immediately deep to the pectineus and adductor longus.\n\nIt belongs to the adductor muscle group.",
+  "wiki_text": "The main function of the adductor brevis is to pull the thigh medially.\n\nThe adductor brevis and the rest of the adductor muscle group is also used to stabilize left to right movements of the trunk, when standing on both feet, or to balance when standing on a moving surface.\n\nThe adductor muscle group is used pressing the thighs together to ride a horse, and kicking with the inside of the foot in soccer or swimming.\n\nLast, they contribute to flexion of the thigh when running or against resistance (squats, jumping, etc.).\n\n== Structure ==\n\nIt is somewhat triangular in form, and arises by a narrow origin from the outer surfaces of the body of the pubis and inferior ramus of the pubis, between the gracilis and obturator externus.\n\nThe Adductor brevis muscle widens in triangular fashion to be inserted into the upper part of the linea aspera immediately lateral to the insertion of pectineus and above that of adductor longus.\n\n=== Relations ===\n\nBy its anterior surface, the adductor brevis is in relation with the pectineus, adductor longus, and anterior branches of the obturator artery, the obturator vein, and the obturator nerve.\n\nBy its posterior surface with the adductor magnus and the posterior branches of the obturator artery, the obturator vein, and the obturator nerve.\n\nBy its outer border with the obturator externus, and the iliopsoas.\n\nBy its inner border with the gracilis and adductor magnus.\n\nIt is pierced near its insertion by the middle perforating artery.\n\n=== Innervation ===\n\nThe adductor brevis is innervated dually by the anterior and posterior branches of the obturator nerve.\n\n== Function ==\n\nThe muscle is primarily known as a hip adductor.\n\nIt also functions as a hip flexor.\n\nWhether it acts to rotate the femur laterally or medially is dependent on position.\n\nhttps://en.wikipedia.org/wiki/Adductor_brevis_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

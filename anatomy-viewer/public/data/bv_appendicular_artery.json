@@ -1,0 +1,32 @@
+{
+ "id": "bv_appendicular_artery",
+ "name": "Appendicular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_appendicular_artery",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Appendicular artery",
+ "description": "APPENDICULAR ARTERY\n\nThe appendicular artery, also known as appendiceal artery, commonly arises from the terminal branch of the ileocolic artery, or less commonly from the posterior cecal artery or an ileal artery.",
+ "wiki_text": "It descends behind the termination of the ileum and enters the mesoappendix of the vermiform appendix.\n\nIt runs near the free margin of the mesoappendix and ends in branches which supply the appendix.\n\nhttps://en.wikipedia.org/wiki/Appendicular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

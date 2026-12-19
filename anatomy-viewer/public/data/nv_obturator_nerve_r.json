@@ -1,0 +1,32 @@
+{
+ "id": "nv_obturator_nerve_r",
+ "name": "Obturator nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_obturator_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Obturator nerve",
+ "description": "OBTURATOR NERVE\n\nThe obturator nerve in human anatomy arises from the ventral divisions of the second, third, and fourth lumbar nerves in the lumbar plexus; the branch from the third is the largest, while that from the second is often very small.",
+ "wiki_text": "== Structure ==\n\nThe obturator nerve originates from the anterior divisions of the L2, L3, and L4 spinal nerve roots.\n\nIt descends through the fibers of the psoas major, and emerges from its medial border near the brim of the pelvis.\n\nIt then passes behind the common iliac arteries, and on the lateral side of the internal iliac artery and vein, and runs along the lateral wall of the lesser pelvis, above and in front of the obturator vessels, to the upper part of the obturator foramen.\n\nHere it enters the thigh, through the obturator canal, and divides into an anterior and a posterior branch, which are separated at first by some of the fibers of the obturator externus, and lower down by the adductor brevis.\n\n=== Branches ===\n\nAnterior branch of obturator nerve\nPosterior branch of obturator nerve\nCutaneous branch of the obturator nerve\n\n== Function ==\n\nThe obturator nerve is responsible for the sensory innervation of the skin of the medial aspect of the thigh.\n\nThe nerve is also responsible for the motor innervation of the adductor muscles of the lower limb (external obturator. adductor longus, adductor brevis, adductor magnus, gracilis) and the pectineus (inconstant).\n\nIt is, notably, not responsible for the innervation of the obturator internus, despite the similarity in name.\n\n== Clinical significance ==\n\nAn obturator nerve block may be used during knee surgery and urethral surgery in combination with other anaesthetics.\n\nhttps://en.wikipedia.org/wiki/Obturator_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

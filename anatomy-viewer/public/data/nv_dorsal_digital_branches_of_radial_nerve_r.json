@@ -1,0 +1,32 @@
+{
+ "id": "nv_dorsal_digital_branches_of_radial_nerve_r",
+ "name": "Dorsal digital branches of radial nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_dorsal_digital_branches_of_radial_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal digital branches of radial nerve",
+ "description": "DORSAL DIGITAL NERVES OF RADIAL NERVE\n\nDorsal digital nerves of radial nerve are branches on the dorsum of the hand.",
+ "wiki_text": "They run with the dorsal digital arteries.\n\nhttps://en.wikipedia.org/wiki/Dorsal_digital_nerves_of_radial_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

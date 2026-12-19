@@ -1,0 +1,32 @@
+{
+ "id": "posterior_sternoclavicular_ligament_r",
+ "name": "Posterior sternoclavicular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "posterior_sternoclavicular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior sternoclavicular ligament",
+ "description": "POSTERIOR STERNOCLAVICULAR LIGAMENT\n\nThe posterior sternoclavicular ligament is a band of fibers, covering the posterior surface of the sternoclavicular joint.",
+ "wiki_text": "It is attached above to the upper and back part of the sternal end of the clavicle, and, passing obliquely downward and medialward, is fixed below to the back of the upper part of the manubrium sterni.\n\nIt is in relation, in front, with the articular disk and synovial membranes; behind, with the Sternohyoideus and Sternothyreoideus.\n\nhttps://en.wikipedia.org/wiki/Posterior_sternoclavicular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

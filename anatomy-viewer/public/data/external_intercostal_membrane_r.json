@@ -1,0 +1,32 @@
+{
+ "id": "external_intercostal_membrane_r",
+ "name": "External intercostal membrane",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "external_intercostal_membrane_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "External intercostal membrane",
+ "description": "EXTERNAL INTERCOSTAL MEMBRANE\n\nUnlike the other two intercostal muscles, the external intercostal muscle does not retain its muscular character all the way to the sternum, and so the tissue in this location is called the external intercostal membrane.",
+ "wiki_text": "The fibers of the external intercostal muscles run downward and forward between adjacent ribs.\n\nEach muscle begins posteriorly at the tubercles of the ribs and extends anteriorly to the costochondral junction, the junction between the costal cartilage and the sternal end of the rib.\n\nThe muscle between the costal cartilages is replaced by a membranous layer called the external intercostal membrane.\n\nLinks and References:\n\n-Grant's: 1.15, 1.20\n-Netter: 176\n-Rohen/Yokochi: 193, 194\n\nhttps://en.wikipedia.org/wiki/External_intercostal_membrane",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

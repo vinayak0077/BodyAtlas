@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_labial_artery_r",
+ "name": "Superior labial artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_labial_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior labial artery",
+ "description": "SUPERIOR LABIAL ARTERY\n\nThe superior labial artery (superior labial branch of facial artery) is larger and more egregious than the inferior labial artery.\nIt follows a similar course along the edge of the upper lip, lying between the mucous membrane and the orbicularis oris, and anastomoses with the artery of the opposite side.\nIt supplies the upper lip, and gives off in its course two or three vessels which ascend to the nose; a septal branch ramifies on the nasal septum as far as the point of the nose, and an alar branch supplies the ala of the nose.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Superior_labial_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

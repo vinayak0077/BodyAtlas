@@ -1,0 +1,39 @@
+{
+ "id": "br_middle_temporal_gyrus_r",
+ "name": "Middle temporal gyrus",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "r",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_middle_temporal_gyrus_r",
+ "group": "Temporal lobe",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebrum",
+  "Telencephalon",
+  "Temporal lobe"
+ ],
+ "text_from": "Middle temporal gyrus",
+ "description": "MIDDLE TEMPORAL GYRUS\n\nMiddle temporal gyrus is a gyrus in the brain on the temporal lobe.",
+ "wiki_text": "It is located between the superior temporal gyrus and inferior temporal gyrus.\n\nIt corresponds largely to Brodmann area 21.\nThe middle temporal gyrus is bounded by:\n\nthe superior temporal sulcus above;\nthe inferior temporal sulcus below;\nan imaginary line drawn from the preoccipital notch to the lateral sulcus posteriorly.\n\nIt has been connected with processes as different as contemplating distance, recognition of known faces, audio-visual emotional recognition, and accessing word meaning while reading.\n\nSome studies indicate that lesions of the posterior region of the middle temporal gyrus, in the left cerebral hemisphere, may result in alexia and agraphia for kanji characters (characters of Chinese origin used in Japanese writing).\n\nThe left middle temporal gyrus is also activated during poem composition.\n\nhttps://en.wikipedia.org/wiki/Middle_temporal_gyrus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

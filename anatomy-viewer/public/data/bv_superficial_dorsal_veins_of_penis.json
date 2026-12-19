@@ -1,0 +1,32 @@
+{
+ "id": "bv_superficial_dorsal_veins_of_penis",
+ "name": "Superficial dorsal veins of penis",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superficial_dorsal_veins_of_penis",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superficial dorsal veins of penis",
+ "description": "SUPERFICIAL DORSAL VEINS OF PENIS\n\nThe superficial dorsal veins of the penis drain the prepuce and skin of the penis, and, running backward in the subcutaneous tissue, inclines to the right or left, and opens into the corresponding superficial external pudendal vein, a tributary of the great saphenous vein.",
+ "wiki_text": "In contrast to the deep dorsal vein, it lies outside Buck's fascia.\n\nIt is possible for the vein to rupture, which presents in a manner similar to penile fracture.\n\nhttps://en.wikipedia.org/wiki/Dorsal_veins_of_the_penis",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

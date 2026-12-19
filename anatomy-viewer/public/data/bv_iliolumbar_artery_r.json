@@ -1,0 +1,32 @@
+{
+ "id": "bv_iliolumbar_artery_r",
+ "name": "Iliolumbar artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_iliolumbar_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Iliolumbar artery",
+ "description": "ILIOLUMBAR ARTERY\n\nThe iliolumbar artery is the first branch of the posterior trunk of the internal iliac artery.",
+ "wiki_text": "== Structure ==\n\nThe iliolumbar artery is the first branch of the posterior trunk of the internal iliac artery.\n\nIt turns upward behind the obturator nerve and the external iliac artery and vein, to the medial border of the psoas major muscle, behind which it divides into:\n\nLumbar branch of iliolumbar artery\nIliac branch of iliolumbar artery\n\n=== Anastomoses ===\n\n1. \nLast lumbar→iliolumbar\n\n2. \nLateral sacral↔lateral sacral\n\n3. \nMiddle sacral→lateral sacral\n\n4. \nSuperior hemorrhoidal→middle hemorrhoidal\n\n5. \nMedial femoral circumflex→inferior gluteal\n\n6. \nMedial femoral circumflex↔obturator\n\n7. \nLateral femoral circumflex→superior gluteal\n\n8. \nDeep iliac circumflex→superior gluteal\n\n9. \nDeep iliac circumflex→external iliac\n\n10. \nLast lumbar→superior gluteal\n\n11. \nLast lumbar→deep iliac circumflex\n\n12. \nIliolumbar→deep iliac circumflex.\n\nhttps://en.wikipedia.org/wiki/Iliolumbar_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,43 @@
+{
+  "id": "third_metatarsal_bone_r",
+  "name": "Third metatarsal bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Bones of lower limb",
+  "file": "body_bones.glb",
+  "node": "third_metatarsal_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Metatarsal bones",
+    "Bones of foot",
+    "Bones of free part of lower limb",
+    "Bones of lower limb"
+  ],
+  "text_from": "Third metatarsal bone",
+  "description": "METATARSAL BONES\n\nThe metatarsal bones, or metatarsus are a group of five long bones in the foot, located between the tarsal bones of the hind- and mid-foot and the phalanges of the toes.",
+  "wiki_text": "Lacking individual names, the metatarsal bones are numbered from the medial side (the side of the great toe): the first, second, third, fourth, and fifth metatarsal (often depicted with Roman numerals).\n\nThe metatarsals are analogous to the metacarpal bones of the hand.\n\nThe lengths of the metatarsal bones in humans are, in descending order: second, third, fourth, fifth and first.\n\n== Structure ==\n\nThe five metatarsals are dorsally convex long bones consisting of a shaft or body, a base (proximally), and a head (distally).\n\nThe body is prismoid in form, tapers gradually from the tarsal to the phalangeal extremity, and is curved longitudinally, so as to be concave below, slightly convex above.\n\nThe base or posterior extremity is wedge-shaped, articulating proximally with the tarsal bones, and by its sides with the contiguous metatarsal bones: its dorsal and plantar surfaces are rough for the attachment of ligaments.\n\nThe head or distal extremity presents a convex articular surface, oblong from above downward, and extending farther backward below than above.\n\nIts sides are flattened, and on each is a depression, surmounted by a tubercle, for ligamentous attachment.\n\nIts plantar surface is grooved antero-posteriorly for the passage of the flexor tendons, and marked on either side by an articular eminence continuous with the terminal articular surface.\n\nDuring growth, the growth plates are located distally on the metatarsals, except on the first metatarsal where it is located proximally.\n\nYet it is quite common to have an accessory growth plate on the distal first metatarsal.\n\n=== Articulations ===\n\nThe base of each metatarsal bone articulates with one or more of the tarsal bones at the tarsometatarsal joints, and the head with one of the first row of phalanges at the metatarsophalangeal joints.\n\nTheir bases also articulate with each other at the intermetatarsal joints\n\n-The first metatarsal articulates with the medial cuneiform, and to a small extent to the intermediate cuneiform.\n\n-the second with all three cuneiforms.\n\n-the third with the lateral cuneiform.\n\n-the fourth with the lateral cuneiform and the cuboid.\n\n-The fifth with the cuboid.\n\n== Clinical significance ==\n\n=== Injuries ===\n\nThe metatarsal bones are often broken by association football players.\n\nThese and other recent cases have been attributed to the lightweight design of modern football boots, which provide less protection to the foot.\n\nIn 2010 some soccer players began testing a new sock that incorporated a rubber silicone pad over the foot to provide protection to the top of the foot.\n\nStress fractures are thought to account for 16% of injuries related to sports participation, and the metatarsals are the bones most often involved.\n\nThese fractures are sometimes called march fractures, based on their traditional association with military recruits after long marches.\n\nThe second and third metatarsals are fixed while walking, thus these metatarsals are common sites of injury.\n\nThe fifth metatarsal may be fractured if the foot is oversupinated during locomotion.Protection from injuries can be given by the use of safety footwear which can use built-in or removable metatarsal guards.\n\nhttps://en.wikipedia.org/wiki/Metatarsal_bones",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "plantar_interossei_muscles_r",
+    "transverse_head_of_adductor_hallucis_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_mental_nerve_r",
+ "name": "Mental nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_mental_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Mental nerve",
+ "description": "MENTAL NERVE\n\nMental nerve is a sensory nerve which provides sensation to the front of the chin and lower lip as well as the labial gingivae of the mandibular anterior teeth and the premolars.",
+ "wiki_text": "It is a branch of the posterior trunk of the inferior alveolar nerve, which is itself a branch of the mandibular division of the trigeminal nerve (CN V).\nThe nerve emerges at the mental foramen in the mandible, and divides beneath the Depressor anguli oris muscle into three branches:\n\none descends to the skin of the chin.\ntwo ascend to the skin and mucous membrane of the lower lip.These branches communicate freely with the facial nerve.\n\n== Clinical significance ==\n\nThe mental nerve can be blocked with local anesthesia, a procedure used in surgery of the chin, lower lip and buccal mucosa from midline to the second premolar.\n\nIn this technique, local anesthetic is infiltrated in the soft tissue surrounding the mental foramen.\n\nhttps://en.wikipedia.org/wiki/Mental_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

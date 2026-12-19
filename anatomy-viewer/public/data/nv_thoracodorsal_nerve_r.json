@@ -1,0 +1,32 @@
+{
+ "id": "nv_thoracodorsal_nerve_r",
+ "name": "Thoracodorsal nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_thoracodorsal_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Thoracodorsal nerve",
+ "description": "THORACODORSAL NERVE\n\nThe thoracodorsal nerve is a nerve present in humans and other animals, also known as the middle subscapular nerve or the long subscapular nerve.",
+ "wiki_text": "It supplies the latissimus dorsi muscle.\n\n== Structure ==\n\nThe thoracodorsal nerve arises from the brachial plexus.\n\nIt derives its fibers from the sixth, seventh, and eighth cervical nerves.\n\nIt is derived from their ventral rami, in spite of the fact that the latissimus dorsi is found in the back.\n\nThe thoracodorsal nerve is a branch of the posterior cord of the brachial plexus, and is made up of fibres from the posterior divisions of all three trunks of the brachial plexus.\n\nIt follows the course of the subscapular artery, along the posterior wall of the axilla to the latissimus dorsi muscle, in which it may be traced as far as the lower border of the muscle.\n\n== Function ==\n\nThe thoracodorsal nerve innervates the latissimus dorsi muscle on its deep surface.\n\n== Clinical Significance ==\n\nThe latissimus dorsi is occasionally used for transplantation, and for augmentation of systole in cardiac failure.\n\nIn these cases, the nerve supply is preserved, and transplanted with the muscle (for example, with facial reanimation).\n\nPosterior cord lesions can result in the loss of adduction of the shoulder joint, as innervation to latissimus dorsi is lost.\n\nhttps://en.wikipedia.org/wiki/Thoracodorsal_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

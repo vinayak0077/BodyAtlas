@@ -1,0 +1,38 @@
+{
+  "id": "flexor_retinaculum_of_ankle_r",
+  "name": "Flexor retinaculum of ankle",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Fasciae",
+  "file": "body_muscles.glb",
+  "node": "flexor_retinaculum_of_ankle_r",
+  "group": null,
+  "hierarchy": [
+    "Fasciae of lower limb",
+    "Fasciae"
+  ],
+  "text_from": "Flexor retinaculum of ankle",
+  "description": "The flexor retinaculum of foot (laciniate ligament, internal annular ligament) is a strong fibrous band in the foot.\n\n== Structure ==",
+  "wiki_text": "The flexor retinaculum of the foot extends from the medial malleolus above, to the calcaneus below.\n\nThis converts a series of bony grooves into canals for the passage of the tendons of the flexor muscles and the posterior tibial vessels and tibial nerve into the sole of the foot, known as the tarsal tunnel.\n\nIt is continuous by its upper border with the deep fascia of the leg, and by its lower border with the plantar aponeurosis and the fibers of origin of the abductor hallucis muscle.\n\nEnumerated from the medial side, the four canals which it forms transmit the tendons of the tibialis posterior and flexor digitorum longus muscles; the posterior tibial artery and tibial nerve, which run through a broad space beneath the ligament; and lastly, in a canal formed partly by the talus, the tendon of the flexor hallucis longus.\n\n== Clinical significance ==\n\nTarsal tunnel syndrome can be caused by entrapment of the tibial nerve beneath the flexor retinaculum of the foot.\n\nThis is characterized by pain, numbness, and tingling of the medial plantar surface of the foot.\n\nThis is made worse by standing and walking, and often worse at night.\n\nTinel's sign can be elicited by tapping the part of the flexor retinaculum of the foot over the tibial nerve.\n\nhttps://en.wikipedia.org/wiki/Flexor_retinaculum_of_foot",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

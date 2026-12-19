@@ -1,0 +1,32 @@
+{
+ "id": "nv_dorsal_branch_of_ulnar_nerve_l",
+ "name": "Dorsal branch of ulnar nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_dorsal_branch_of_ulnar_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal branch of ulnar nerve",
+ "description": "DORSAL BRANCH OF ULNAR NERVE\n\nThe dorsal branch of ulnar nerve arises about 5 cm. proximal to the wrist; it passes backward beneath the Flexor carpi ulnaris, perforates the deep fascia, and, running along the ulnar side of the back of the wrist and hand, divides into two dorsal digital branches; one supplies the ulnar side of the little finger; the other, the adjacent sides of the little and ring fingers.",
+ "wiki_text": "It also sends a twig to join that given by the superficial branch of the radial nerve for the adjoining sides of the middle and ring fingers, and assists in supplying them.\n\nA branch is distributed to the metacarpal region of the hand, communicating with a twig of the superficial branch of the radial nerve.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

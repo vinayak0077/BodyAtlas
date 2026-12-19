@@ -1,0 +1,32 @@
+{
+ "id": "bv_intercapitular_veins_of_foot_r",
+ "name": "Intercapitular veins of foot",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_intercapitular_veins_of_foot_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Intercapitular veins of foot",
+ "description": "INTERCAPITULAR VEINS OF FOOT\n\nOn the dorsum of the foot the dorsal digital veins receive, in the clefts between the toes, the intercapitular veins from the plantar venous arch and join to form short common digital veins.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_digital_veins_of_the_foot",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "procerus_muscle_r",
+  "name": "Procerus muscle",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Cranial part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "procerus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Facial muscles",
+    "Superficial muscles of head",
+    "Muscles of head",
+    "Cranial part of muscular system"
+  ],
+  "text_from": "Procerus muscle",
+  "description": "The procerus muscle (or pyramidalis nasi) is a small pyramidal slip of muscle deep to the superior orbital nerve, artery and vein. Procerus is Latin, meaning tall or extended.\n\n== Structure ==",
+  "wiki_text": "The procerus muscle arises by tendinous fibers from the fascia covering the lower part of the nasal bone and upper part of the lateral nasal cartilage. It is inserted into the skin over the lower part of the forehead between the two eyebrows on either side of the midline, its fibers merging with those of the frontalis muscle.\n\n=== Nerve supply ===\n\nThe procerus muscle is supplied by the temporal branch of the facial nerve (VII). It may also be supplied by other branches of the facial nerve, which can be varied.\n\n== Function ==\n\nThe procerus muscle helps to pull that part of the skin between the eyebrows downwards, which assists in flaring the nostrils. It can also contribute to an expression of anger.\n\nProcerus is supplied by temporal and lower zygomatic branches from the facial nerve. A supply from its buccal branch has also been described. Its contraction can produce transverse wrinkles.\n\n== Clinical significance ==\n\n=== Procerus sign ===\n\nDystonia of the procerus muscle is involved in the procerus sign, which is indicative of progressive supranuclear palsy (PSP).\n\n=== Denervation ===\n\nThe procerus muscle may be denervated to reduce furrow lines around the glabella caused by frowning. This may be for cosmetic purposes. Surgery can be used to transect the temporal branch of the facial nerve, although other branches of the facial nerve may also need to be cut.\n\n== References ==\n\nThis article incorporates text in the public domain from page 382 of the 20th edition of Gray's Anatomy (1918)\n\n== Additional Images ==\n\nhttps://en.wikipedia.org/wiki/Procerus_muscle",
+  "origin": [
+    "Frontal bone"
+  ],
+  "insertion": [
+    "Nasal bone"
+  ],
+  "origin_markers": [
+    "procerus_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "procerus_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "frontal_bone_u",
+    "nasal_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_epigastric_artery_l",
+ "name": "Superior epigastric artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_epigastric_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior epigastric artery",
+ "description": "SUPERIOR EPIGASTRIC ARTERY\n\nIn human anatomy, the superior epigastric artery is a blood vessel that carries oxygenated blood to the abdominal wall, and upper rectus abdominis muscle.",
+ "wiki_text": "== Structure ==\n\nThe superior epigastric artery arises from the internal thoracic artery (referred to as the internal mammary artery in the accompanying diagram).\n\nIt anastomoses with the inferior epigastric artery at the umbilicus.\n\nAlong its course, it is accompanied by a similarly named vein, the superior epigastric vein.\n\n== Function ==\n\nWhere it anastomoses, the superior epigastric artery supplies the anterior part of the abdominal wall, upper rectus abdominis muscle, and some of the diaphragm.\n\n== Collateralization in disease ==\n\n=== Vascular disease ===\n\nThe superior epigastric arteries, inferior epigastric arteries, internal thoracic arteries and left subclavian artery and right subclavian artery / brachiocephalic are collateral vessels to the thoracic aorta and abdominal aorta.\n\nIf the abdominal aorta develops a significant stenosis and/or blockage (as may be caused by atherosclerosis), this collateral pathway may develop sufficiently, over time, to supply blood to the lower limbs.\n\n=== Coarctation of the aorta ===\n\nA congenitally narrowed aorta, due to coarctation, is often associated with a significant enlargement of the internal thoracic and epigastric arteries.\n\nhttps://en.wikipedia.org/wiki/Superior_epigastric_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

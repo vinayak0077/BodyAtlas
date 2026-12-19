@@ -1,0 +1,39 @@
+{
+ "id": "br_posterior_nucleus_of_vagus_nerve_l",
+ "name": "Posterior nucleus of vagus nerve",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_posterior_nucleus_of_vagus_nerve_l",
+ "group": "Grey matter of medulla oblongata.",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Brainstem",
+  "Medulla oblongata",
+  "Grey matter of medulla oblongata."
+ ],
+ "text_from": "Posterior nucleus of vagus nerve",
+ "description": "POSTERIOR NUCLEUS OF VAGUS NERVE\n\nThe dorsal nucleus of vagus nerve (or posterior nucleus of vagus nerve or dorsal vagal nucleus or nucleus dorsalis nervi vagi or nucleus posterior nervi vagi) is a cranial nerve nucleus for the vagus nerve in the medulla that lies ventral to the floor of the fourth ventricle.",
+ "wiki_text": "It mostly serves parasympathetic vagal functions in the gastrointestinal tract, lungs, and other thoracic and abdominal vagal innervations.\n\nThese functions include, among others, bronchoconstriction and gland secretion.\n\nThe cell bodies for the preganglionic parasympathetic vagal neurons that innervate the heart reside in the nucleus ambiguus.\n\nAdditional cell bodies are found in the nucleus ambiguus, which give rise to the branchial efferent motor fibers of the vagus nerve (CN X) terminating in the laryngeal, pharyngeal muscles, and musculus uvulae.\n\nSee also\n\n-Vagovagal reflex, gastrointestinal tract reflex circuits where afferent and efferent fibers of the vagus nerve.\n    -Nucleus ambiguus\n\nhttps://en.wikipedia.org/wiki/Dorsal_nucleus_of_vagus_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

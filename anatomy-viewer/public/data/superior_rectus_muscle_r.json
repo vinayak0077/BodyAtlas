@@ -1,0 +1,40 @@
+{
+  "id": "superior_rectus_muscle_r",
+  "name": "Superior rectus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "superior_rectus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Extra-ocular muscles",
+    "Muscles of head",
+    "Cranial part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Superior rectus muscle",
+  "description": "The superior rectus muscle is a muscle in the orbit.\n\nIt is one of the extraocular muscles.",
+  "wiki_text": "It is innervated by the superior division of the oculomotor nerve (III).\n\nIn the primary position (looking straight ahead), its primary function is elevation, although it also contributes to intorsion and adduction.\n\nIt is associated with a number of medical conditions, and may be weak, paralysed, overreactive, or even congenitally absent in some people.\n\n== Structure ==\n\nThe superior rectus muscle originates from the annulus of Zinn.\n\nIt inserts into the anterosuperior surface of the eye.\n\nThis insertion has a width of around 11 mm.\n\nIt is around 8 mm from the corneal limbus.\n\n=== Nerve supply ===\n\nThe superior rectus muscle is supplied by the superior division of the oculomotor nerve (III).\n\n=== Relations ===\n\nThe superior rectus muscle is related to the other extraocular muscles, particularly to the medial rectus muscle and the lateral rectus muscle.\n\nThe insertion of the superior rectus muscle is around 7.5 mm from the insertion of the medial rectus muscle, around 7.1 mm from the insertion of the lateral rectus muscle, and around 7.9 from the corneal limbus.\n\nThere is an intermuscular septum between it and the lateral rectus muscle.\n\n=== Variation ===\n\nVariations of the superior rectus muscle is rare.\n\nIt may rarely have two muscle bellies parallel to each other.\n\nMore rarely, it may be congenitally absent.\n\n== Function ==\n\nThe superior rectus muscle elevates, adducts, and helps intort (rotate medially) the eye.\n\n== Clinical significance ==\n\n=== Testing ===\n\nThe superior rectus muscle is the only muscle that is capable of elevating the eye when it is in a fully abducted position.\n\n=== Exophthalmos ===\n\nMuch of the venous drainage of the orbit and the extraocular muscles passes close to the superior rectus muscle.\n\nObstruction to this venous drainage can cause venous congestion in the eye, which may cause exophthalmos (bulging eye ball).\n\nThis may be shown with CT scans.\n\n=== Weakness and paralysis ===\n\nThe superior rectus muscle may be weakened or paralysed by problems with nerve conduction of the oculomotor nerve (III).\n\nThis may be congenital, often with a familial genetic link, or acquired, most often caused by head injuries.\n\n=== Overreaction ===\n\nLocal anaesthetics used in cataract surgery may weaken the inferior rectus muscle, despite efforts to use minimal anaesthetic and to avoid placing the needle into the muscle.\n\nWeakness of the inferior rectus muscle may strengthen the superior rectus muscle, causing it to be overreactive.\n\nThis may elevate the eye, and prevent its use in normal vision.\n\nTreatment may involve eye surgery that weakens or repositions the superior rectus muscle, which generally has good outcomes.\n\n=== Absence ===\n\nVery rarely, the superior rectus muscle may be congenitally absent.\n\nThis may be caused by Apert syndrome.\n\nThis causes a reduced ability to elevate the eye.\n\nIt may be treated with eye surgery that uses parts of the medial rectus muscle and the lateral rectus muscle to restore the functions normally performed by the superior rectus muscle.\n\nhttps://en.wikipedia.org/wiki/Superior_rectus_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

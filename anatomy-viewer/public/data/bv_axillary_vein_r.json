@@ -1,0 +1,32 @@
+{
+ "id": "bv_axillary_vein_r",
+ "name": "Axillary vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_axillary_vein_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Axillary vein",
+ "description": "AXILLARY VEIN\n\nIn human anatomy, the axillary vein is a large blood vessel that conveys blood from the lateral aspect of the thorax, axilla (armpit) and upper limb toward the heart.",
+ "wiki_text": "There is one axillary vein on each side of the body.\n\n== Structure ==\n\nIts origin is at the lower margin of the teres major muscle and a continuation of the brachial vein.This large vein is formed by the brachial vein and the basilic vein.\n\nAt its terminal part, it is also joined by the cephalic vein.\n\nOther tributaries include the subscapular vein, circumflex humeral vein, lateral thoracic vein and thoraco-acromial vein.\n\nIt terminates at the lateral margin of the first rib, at which it becomes the subclavian vein.It is accompanied along its course by a similarly named artery, the axillary artery, which lies laterally to the axillary vein.\n\nhttps://en.wikipedia.org/wiki/Axillary_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

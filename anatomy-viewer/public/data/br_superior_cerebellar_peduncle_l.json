@@ -1,0 +1,37 @@
+{
+ "id": "br_superior_cerebellar_peduncle_l",
+ "name": "Superior cerebellar peduncle",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_superior_cerebellar_peduncle_l",
+ "group": "Cerebellum",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Cerebellum"
+ ],
+ "text_from": "Superior cerebellar peduncle",
+ "description": "SUPERIOR CEREBELLAR PEDUNCLE\n\nIn the human brain, the superior cerebellar peduncle (brachium conjunctivum) is a paired structure of white matter that connects the cerebellum to the midbrain.",
+ "wiki_text": "It consists mainly of efferent fibers, the cerebellothalamic tract that runs from a cerebellar hemisphere to the contralateral thalamus, and the cerebellorubral tract that runs from a cerebellar hemisphere to the red nucleus.\n\nIt also contains afferent tracts, most prominent of which is the ventral spinocerebellar tract.\n\nOther afferent tracts are the trigeminothalamic fibers, tectocerebellar fibers, and noradrenergic fibers from the locus coeruleus.\n\nThe superior peduncle emerges from the upper and medial parts of the white matter of each hemisphere and is placed under cover of the upper part of the cerebellum.\n\n== Structure ==\n\nSuperior cerebellar peduncles are connected together by the anterior medullary velum, which can be followed upward as far as the inferior colliculi, under which they disappear.\n\nBelow, they form the upper lateral boundaries of the fourth ventricle, but as they ascend they converge on the dorsal aspect of the ventricle and thus assist in forming its roof.\n\n=== Decussation ===\n\nThe decussation of superior cerebellar peduncle is the crossing of fibers of the superior cerebellar peduncle across the midline, and is located at the level of the inferior colliculi.\n\nIt comprises the cerebellothalamic tract, which arises from the dentate nucleus (therefore also known as dentatothalamic tract), as well as the cerebellorubral tract, which arises from the globose and emboliform nuclei and project to the contralateral red nucleus to eventually become the rubrospinal tract.\n\nIt is also known as horseshoe-shaped commissure of Wernekinck.\n\nIt is important as an anatomical landmark, as lesions above it cause contralateral cerebellar signs, while lesions below it cause ipsilateral cerebellar signs.\n\nhttps://en.wikipedia.org/wiki/Superior_cerebellar_peduncle",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "quadrangular_membrane_r",
+ "name": "Quadrangular membrane",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "quadrangular_membrane_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Quadrangular membrane",
+ "description": "QUADRANGULAR MEMBRANE\n\nThe quadrangular membrane is a layer of submucosa.",
+ "wiki_text": "It contains the cuneiform cartilages.\n\nThe membrane runs between the lateral aspects of the epiglottis and arytenoid cartilages on each side.\n\nThe free inferior border of the quadrangular membrane is the vestibular fold which is the vestibular ligament when covered by mucosa.\n\nThe superior border is in the aryepiglottic fold.\n\nhttps://en.wikipedia.org/wiki/Quadrangular_membrane",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

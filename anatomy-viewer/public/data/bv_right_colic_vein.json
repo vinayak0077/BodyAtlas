@@ -1,0 +1,32 @@
+{
+ "id": "bv_right_colic_vein",
+ "name": "Right colic vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_right_colic_vein",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Right colic vein",
+ "description": "RIGHT COLIC VEIN\n\nThe right colic vein drains the ascending colon, and is a tributary of the superior mesenteric vein.",
+ "wiki_text": "It travels with its corresponding artery, the right colic artery.\n\nhttps://en.wikipedia.org/wiki/Right_colic_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

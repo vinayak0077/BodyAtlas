@@ -1,0 +1,32 @@
+{
+ "id": "bv_deep_dorsal_vein_of_penis",
+ "name": "Deep dorsal vein of penis",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "mid",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_deep_dorsal_vein_of_penis",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Deep dorsal vein of penis",
+ "description": "DEEP DORSAL VEIN OF PENIS\n\nThe deep dorsal vein of the penis lies beneath the deep fascia of the penis; it receives the blood from the glans penis and corpora cavernosa penis and courses backward in the middle line between the dorsal arteries; near the root of the penis it passes between the two parts of the suspensory ligament and then through an aperture between the arcuate pubic ligament and the transverse ligament of the pelvis, and divides into two branches, which enter the vesical and prostatic plexuses.",
+ "wiki_text": "The deep vein also communicates below the pubic symphysis with the internal pudendal vein.\n\nhttps://en.wikipedia.org/wiki/Dorsal_veins_of_the_penis",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "intermediate_tendon_of_digastric_muscle_r",
+  "name": "Intermediate tendon of digastric muscle",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Cervical part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "intermediate_tendon_of_digastric_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Digastric muscle",
+    "Suprahyoid muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system"
+  ],
+  "text_from": "Intermediate tendon of digastric muscle",
+  "description": "The two bellies end in an intermediate tendon which perforates the stylohyoideus muscle, and is held in connection with the side of the body and the greater cornu of the hyoid bone by a fibrous loop, which is sometimes lined by a mucous sheath.\n\nhttps://en.wikipedia.org/wiki/Digastric_muscle#Intermediate_tendon",
+  "wiki_text": "",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

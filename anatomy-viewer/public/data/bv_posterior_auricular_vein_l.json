@@ -1,0 +1,32 @@
+{
+ "id": "bv_posterior_auricular_vein_l",
+ "name": "Posterior auricular vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_posterior_auricular_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Posterior auricular vein",
+ "description": "POSTERIOR AURICULAR VEIN\n\nThe posterior auricular vein is a vein of the head.",
+ "wiki_text": "It begins from a plexus with the occipital vein and the superficial temporal vein, descends behind the auricle, and drains into the external jugular vein.\n\n== Structure ==\n\nThe posterior auricular vein begins upon the side of the head, in a plexus which communicates with the tributaries of the occipital vein and the superficial temporal vein.\n\nIt descends behind the auricle.\n\nIt joins the posterior division of the retromandibular vein.\n\nIt drains into the external jugular vein.\n\nIt receive the stylomastoid vein, and some tributaries from the cranial surface of the auricle.\n\n=== Variation ===\n\nThe posterior auricular vein may drain into the internal jugular vein or a posterior jugular vein if there are variations in the external jugular vein.\n\n== Clinical significance ==\n\nSkin from the auriculomastoid region of the head may be grafted as a flap, keeping the posterior auricular vein with it.\n\nhttps://en.wikipedia.org/wiki/Posterior_auricular_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "nv_genital_branch_of_genitofemoral_nerve_r",
+ "name": "Genital branch of genitofemoral nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_genital_branch_of_genitofemoral_nerve_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Genital branch of genitofemoral nerve",
+ "description": "GENITAL BRANCH OF GENITOFEMORAL NERVE\n\nThe genital branch of the genitofemoral nerve, also known as the external spermatic nerve in males, is a nerve in the abdomen that arises from the genitofemoral nerve.",
+ "wiki_text": "The genital branch supplies the cremaster muscle and anterior scrotal skin in males, and the skin of the mons pubis and labia majora in females.\n\n== Structure ==\n\nThe genital branch of the genitofemoral nerve arises from the ventral primary divisions of L1-L2 spinal nerve roots.\n\nIt passes outward on the psoas major muscle, and pierces the fascia transversalis, or passes through the deep inguinal ring.\n\nIt then descends within the spermatic cord.\n\nIn males, it passes through to the scrotum, where it supplies the cremaster, dartos muscle and gives a few filaments to the skin of the scrotum.\n\nIn females, it accompanies the round ligament of the uterus, where it terminates as the nerve supplying skin to the labia majora and mons pubis. : 343\n\n== Function ==\n\nThe genital branch of the genitofemoral nerve is responsible for the motor portion of the cremasteric reflex, which describes contraction of the cremasteric muscle when the skin of the superior medial part of the thigh is touched. : 262\n\nhttps://en.wikipedia.org/wiki/Genital_branch_of_genitofemoral_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

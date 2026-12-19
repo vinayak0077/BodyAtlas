@@ -1,0 +1,66 @@
+{
+  "id": "extensor_digitorum_longus_r",
+  "name": "Extensor digitorum longus",
+  "layer": 2,
+  "layer_name": "Superficial muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "extensor_digitorum_longus_r",
+  "group": null,
+  "hierarchy": [
+    "Anterior compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Extensor digitorum longus",
+  "description": "EXTENSOR DIGITORUM LONGUS (MUSCLE)\n\nThe extensor digitorum longus is a pennate muscle, situated at the lateral part of the front of the leg.",
+  "wiki_text": "== Origin and insertion ==\n\nIt arises from the lateral condyle of the tibia; from the upper three-quarters of the anterior surface of the body of the fibula; from the upper part of the interosseous membrane; from the deep surface of the fascia; and from the intermuscular septa between it and the tibialis anterior on the medial, and the peroneal muscles on the lateral side.\n\nBetween it and the tibialis anterior are the upper portions of the anterior tibial vessels and deep peroneal nerve.\n\nThe muscle passes under the superior and inferior extensor retinaculum of foot in company with the fibularis tertius, and divides into four slips, which run forward on the dorsum of the foot, and are inserted into the second and third phalanges of the four lesser toes.\n\nThe tendons to the second, third, and fourth toes are each joined, opposite the metatarsophalangeal articulations, on the lateral side by a tendon of the extensor digitorum brevis.\n\nThe tendons are inserted in the following manner: each receives a fibrous expansion from the interossei and lumbricals, and then spreads out into a broad aponeurosis, which covers the dorsal surface of the first phalanx: this aponeurosis, at the articulation of the first with the second phalanx, divides into three slips—an intermediate, which is inserted into the base of the second phalanx; and two collateral slips, which, after uniting on the dorsal surface of the second phalanx, are continued onward, to be inserted into the base of the third phalanx.\n\n== Variations ==\n\nThis muscle varies considerably in the modes of origin and the arrangement of its various tendons.\n\nThe tendons to the second and fifth toes may be found doubled, or extra slips are given off from one or more tendons to their corresponding metatarsal bones, or to the short extensor, or to one of the interosseous muscles.\n\nA slip to the great toe from the innermost tendon has been found.\n\n== Additional Images ==\n\nhttps://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle",
+  "origin": [
+    "Fibula",
+    "Tibia"
+  ],
+  "insertion": [
+    "Distal phalanx of fifth finger of foot",
+    "Distal phalanx of fourth finger of foot",
+    "Distal phalanx of second finger of foot",
+    "Distal phalanx of third finger of foot",
+    "Middle phalanx of fifth finger of foot"
+  ],
+  "origin_markers": [
+    "extensor_digitorum_longus__origin1_r",
+    "extensor_digitorum_longus__origin_r"
+  ],
+  "insertion_markers": [
+    "extensor_digitorum_longus__insertion_r",
+    "extensor_digitorum_longus__insertion1_r",
+    "extensor_digitorum_longus__insertion2_r",
+    "extensor_digitorum_longus__insertion3_r",
+    "extensor_digitorum_longus__insertion4_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "distal_phalanx_of_fifth_finger_of_foot_r",
+    "distal_phalanx_of_fourth_finger_of_foot_r",
+    "distal_phalanx_of_second_finger_of_foot_r",
+    "distal_phalanx_of_third_finger_of_foot_r",
+    "fibula_r",
+    "middle_phalanx_of_fifth_finger_of_foot_r",
+    "tibia_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

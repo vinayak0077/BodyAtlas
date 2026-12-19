@@ -1,0 +1,32 @@
+{
+ "id": "bv_occipital_vein_l",
+ "name": "Occipital vein",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_occipital_vein_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Occipital vein",
+ "description": "OCCIPITAL VEIN\n\nThe occipital vein is a vein of the scalp.",
+ "wiki_text": "It originates from a plexus around the external occipital protuberance and superior nuchal line to the back part of the vertex of the skull.\n\nIt usually drains into the internal jugular vein, but may also drain into the posterior auricular vein (which joins the external jugular vein).\n\nIt drains part of the scalp.\n\n== Structure ==\n\nThe occipital vein is part of the scalp.\n\nIt begins as a plexus at the posterior aspect of the scalp from the external occipital protuberance and superior nuchal line to the back part of the vertex of the skull.\n\nIt pierces the cranial attachment of the trapezius and, dipping into the venous plexus of the suboccipital triangle, joins the deep cervical vein and the vertebral vein.\n\nOccasionally it follows the course of the occipital artery, and ends in the internal jugular vein.\n\nAlternatively, it joins the posterior auricular vein, and ends in the external jugular vein.\nThe parietal emissary vein connects it with the superior sagittal sinus.\n\nAs the occipital vein passes across the mastoid portion of the temporal bone, it usually receives the mastoid emissary vein, which connects it with the sigmoid sinus.\n\nThe occipital diploic vein sometimes joins it.\n\n== Function ==\n\nThe occipital vein drains blood from part of the scalp.\n\n== External links ==\n\nhttps://en.wikipedia.org/wiki/Occipital_vein",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

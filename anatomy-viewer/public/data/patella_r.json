@@ -1,0 +1,39 @@
+{
+  "id": "patella_r",
+  "name": "Patella",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "patella_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of lower limb",
+    "Bones of lower limb",
+    "Skeletal system"
+  ],
+  "text_from": "Patella",
+  "description": "The patella, also known as the kneecap, is a flat, rounded triangular bone which articulates with the femur (thigh bone) and covers and protects the anterior articular surface of the knee joint.\n\nThe patella is found in many tetrapods, such as mice, cats, birds and dogs, but not in whales, or most reptiles.",
+  "wiki_text": "In humans, the patella is the largest sesamoid bone in the body.\n\nBabies are born with a patella of soft cartilage which begins to ossify into bone at about four years of age.\n\n== Structure ==\n\nThe patella is a sesamoid bone roughly triangular in shape, with the apex of the patella facing downwards.\n\nThe apex is the most inferior (lowest) part of the patella.\n\nIt is pointed in shape, and gives attachment to the patellar ligament.\n\nThe front and back surfaces are joined by a thin margin and towards centre by a thicker margin.\n\nThe tendon of the quadriceps femoris muscle attaches to the base of the patella., with the vastus intermedius muscle attaching to the base itself, and the vastus lateralis and vastus medialis are attached to outer lateral and medial borders of patella respectively.\n\nThe upper third of the front of the patella is coarse, flattened, and rough, and serves for the attachment of the tendon of the quadriceps and often has exostoses.\n\nThe middle third has numerous vascular canaliculi.\n\nThe lower third culminates in the apex which serves as the origin of the patellar ligament.\n\nThe posterior surface is divided into two parts.\n\nThe upper three-quarters of the patella articulates with the femur and is subdivided into a medial and a lateral facet by a vertical ledge which varies in shape.\n\nIn the adult the articular surface is about 12 cm2 (1.9 sq in) and covered by cartilage, which can reach a maximal thickness of 6 mm (0.24 in) in the centre at about 30 years of age.\n\nOwing to the great stress on the patellofemoral joint during resisted knee flexion, the articular cartilage of the patella is among the thickest in the human body.\n\nThe lower part of the posterior surface has vascular canaliculi filled and is filled by fatty tissue, the infrapatellar fat pad.\n\n=== Variation ===\n\nEmarginations (i.e. patella emarginata, a \"missing piece\") are common laterally on the proximal edge.\n\nBipartite patellas are the result of an ossification of a second cartilaginous layer at the location of an emargination.\n\nPreviously, bipartite patellas were explained as the failure of several ossification centres to fuse, but this idea has been rejected.\n\nPartite patellas occur almost exclusively in men.\n\nTripartite and even multipartite patellas occur.\n\nThe upper three-quarters of the patella articulates with the femur and is subdivided into a medial and a lateral facet by a vertical ledge which varies in shape.\n\nFour main types of articular surface can be distinguished:\n\nMost commonly the medial articular surface is smaller than the lateral.\n\nSometimes both articular surfaces are virtually equal in size.\n\nOccasionally, the medial surface is hypoplastic or\n\nthe central ledge is only indicated.\n\n=== Development ===\n\nIn the patella an ossification centre develops at the age of 3–6 years.\n\nThe patella originates from two centres of ossification which unite when fully formed.\n\n== Function ==\n\nThe primary functional role of the patella is knee extension.\n\nThe patella increases the leverage that the quadriceps tendon can exert on the femur by increasing the angle at which it acts.\n\nThe patella is attached to the tendon of the quadriceps femoris muscle, which contracts to extend/straighten the knee.\n\nThe patella is stabilized by the insertion of the horizontal fibres of vastus medialis and by the prominence of the lateral femoral condyle, which discourages lateral dislocation during flexion.\n\nThe retinacular fibres of the patella also stabilize it during exercise.\n\n== Clinical significance ==\n\n=== Dislocation ===\n\nPatellar dislocations occur with significant regularity, particularly in young female athletes.\n\nIt involves the patella sliding out of its position on the knee, most often laterally, and may be associated with extremely intense pain and swelling.\n\nThe patella can be tracked back into the groove with an extension of the knee, and therefore sometimes returns into the proper position on its own.\n\n=== Vertical alignment ===\n\nA patella alta is a high-riding (superiorly aligned) patella.\n\nAn attenuated patella alta is an unusually small patella that develops out of and above the joint.\n\nA patella baja is a low-riding patella.\n\nA long-standing patella baja may result in extensor dysfunction.\n\nThe Insall-Salvati ratio helps to indicate patella baja on lateral X-rays, and is calculated as the patellar tendon length divided by the patellar bone length.\n\nAn Insall-Salvati ratio of < 0.8 indicates patella baja.\n\n=== Fracture ===\n\nThe kneecap is prone to injury because of its particularly exposed location, and fractures of the patella commonly occur as a consequence of direct trauma onto the knee.\n\nThese fractures usually cause swelling and pain in the region, bleeding into the joint (hemarthrosis), and an inability to extend the knee.\n\nPatella fractures are usually treated with surgery, unless the damage is minimal and the extensor mechanism is intact.\n\n=== Exostosis ===\n\nAn exostosis is the formation of new bone onto a bone, as a result of excess calcium formation.\n\nThis can be the cause of chronic pain when formed on the patella.\n\n== In animals ==\n\nThe patella is found in placental mammals and birds; most marsupials have only rudimentary, non-ossified patellae although a few species possess a bony patella.\n\nA patella is also present in the living monotremes, the platypus and the echidna.\n\nIn more primitive tetrapods, including living amphibians and most reptiles (except some Lepidosaurs), the muscle tendons from the upper leg are attached directly to the tibia, and a patella is not present.\n\nIn 2017 it was discovered that frogs have kneecaps, contrary to what was thought.\n\nThis raises the possibility that the kneecap arose 400 million years ago when tetrapods first appeared, but that it disappeared in some animals.\n\n== Etymology ==\n\nThe word patella originated in the late 17th century from the diminutive form of Latin patina or patena or paten, meaning shallow dish.\n\nhttps://en.wikipedia.org/wiki/Patella",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

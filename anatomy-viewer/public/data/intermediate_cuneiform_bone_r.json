@@ -1,0 +1,40 @@
+{
+  "id": "intermediate_cuneiform_bone_r",
+  "name": "Intermediate cuneiform bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Bones of lower limb",
+  "file": "body_bones.glb",
+  "node": "intermediate_cuneiform_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Tarsal bones",
+    "Bones of foot",
+    "Bones of free part of lower limb",
+    "Bones of lower limb"
+  ],
+  "text_from": "Intermediate cuneiform bone",
+  "description": "There are three cuneiform (\"wedge-shaped\") bones in the human foot:\n\n-the first or medial cuneiform",
+  "wiki_text": "-the second or intermediate cuneiform, also known as the middle cuneiform\n\n-the third or lateral cuneiformThey are located between the navicular bone and the first, second and third metatarsal bones and are medial to the cuboid bone.\n\n== Structure ==\n\nThe intermediate cuneiform is situated between the other two cuneiform bones (the medial and lateral cuneiforms), and articulates with the navicular posteriorly, the second metatarsal anteriorly and with the other cuneiforms on either side.\n\nhttps://en.wikipedia.org/wiki/Cuneiform_bones",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

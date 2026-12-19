@@ -1,0 +1,32 @@
+{
+ "id": "lesser_omentum",
+ "name": "Lesser omentum",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "lesser_omentum",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lesser omentum",
+ "description": "LESSER OMENTUM\n\nThe lesser omentum (small omentum or gastrohepatic omentum) is the double layer of peritoneum that extends from the liver to the lesser curvature of the stomach, and to the first part of the duodenum.",
+ "wiki_text": "The lesser omentum is usually divided into these two connecting parts: the hepatogastric ligament, and the hepatoduodenal ligament.\n\n== Structure ==\n\nThe lesser omentum is extremely thin, and is continuous with the two layers of peritoneum which cover respectively the antero-superior and postero-inferior surfaces of the stomach and first part of the duodenum.\nWhen these two layers reach the lesser curvature of the stomach and the upper border of the duodenum, they join together and ascend as a double fold to the porta hepatis.\nTo the left of the porta, the fold is attached to the bottom of the fossa for the ductus venosus, along which it is carried to the diaphragm, where the two layers separate to embrace the end of the esophagus.\nAt the right border of the lesser omentum, the two layers are continuous, and form a free margin which constitutes the anterior boundary of the omental foramen.\n\n== Divisions ==\n\nAnatomically, the lesser omentum is divided into ligaments, each starting with the prefix \"hepato\" to indicate that it connects to the liver at one end.\nMost sources divide it into two parts:\nhepatogastric ligament: the portion connecting to the lesser curvature of the stomach\nhepatoduodenal ligament: the portion connecting to the duodenumIn some cases, the following ligaments are considered part of the lesser omentum:\n\nhepatophrenic ligament: the portion connecting to the thoracic diaphragm\nhepatoesophageal ligament: the portion connecting to the esophagus\nhepatocolic ligament: the portion connecting to the colon\n\n== Contents ==\n\nBetween the two layers of the lesser omentum, close to the right free margin, are the hepatic artery proper, the common bile duct, the portal vein, lymphatics, and the hepatic plexus of nerves—all these structures being enclosed in a fibrous capsule (Glisson's capsule).\nBetween the layers of the lesser omentum, where they are attached to the stomach, run the right and left gastric arteries, as well as the gastric veins.\n\nhttps://en.wikipedia.org/wiki/Lesser_omentum",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

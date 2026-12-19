@@ -1,0 +1,39 @@
+{
+  "id": "innermost_intercostal_muscles_r",
+  "name": "Innermost intercostal muscles",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "innermost_intercostal_muscles_r",
+  "group": null,
+  "hierarchy": [
+    "Muscles of thorax",
+    "Thoracic part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Innermost intercostal muscles",
+  "description": "INNERMOST INTERCOSTAL MUSCLE(S)\n\nThe innermost intercostal muscle is a layer of intercostal muscles.",
+  "wiki_text": "It may also be called the intima of the internal intercostal muscles.\n\nIt is the deepest muscular layer of the thorax, with muscle fibres running vertically (in parallel with the internal intercostal muscles).\n\nIt is present only in the middle of each intercostal space, and often not present higher up the rib cage.\n\nIt lies deep to the plane that contains the intercostal nerves and intercostal vessels, and the internal intercostal muscles.\n\nThe diaphragm is continuous with the innermost intercostal muscle.\n\nhttps://en.wikipedia.org/wiki/Innermost_intercostal_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

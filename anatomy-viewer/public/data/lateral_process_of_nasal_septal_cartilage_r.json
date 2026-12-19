@@ -1,0 +1,38 @@
+{
+  "id": "lateral_process_of_nasal_septal_cartilage_r",
+  "name": "Lateral process of nasal septal cartilage",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "lateral_process_of_nasal_septal_cartilage_r",
+  "group": null,
+  "hierarchy": [
+    "Nasal cartilages",
+    "Skeletal system"
+  ],
+  "text_from": "Lateral process of nasal septal cartilage",
+  "description": "The lateral cartilage (upper lateral cartilage, lateral process of septal nasal cartilage) is situated below the inferior margin of the nasal bone, and is flattened, and triangular in shape.\n\nIts anterior margin is thicker than the posterior, and is continuous above with the septal nasal cartilage, but separated from it below by a narrow fissure; its superior margin is attached to the nasal bone and the frontal process of the maxilla; its inferior margin is connected by fibrous tissue with the greater alar cartilage.",
+  "wiki_text": "Where the lateral cartilage meets the greater alar cartilage, the lateral cartilage often curls up, to join with an inward curl of the greater alar cartilage.\n\nThat curl of the inferior portion of the lateral cartilage is called its \"scroll.\"\n\nhttps://en.wikipedia.org/wiki/Lateral_nasal_cartilage",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

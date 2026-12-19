@@ -1,0 +1,32 @@
+{
+ "id": "bv_superior_medial_genicular_artery_l",
+ "name": "Superior medial genicular artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_superior_medial_genicular_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Superior medial genicular artery",
+ "description": "SUPERIOR MEDIAL GENICULAR ARTERY\n\nThe medial superior genicular, a branch of the popliteal artery, runs in front of the Semimembranosus and Semitendinosus, above the medial head of the Gastrocnemius, and passes beneath the tendon of the Adductor magnus.",
+ "wiki_text": "It divides into two branches, one of which supplies the vastus medialis, anastomosing with the highest genicular and medial inferior genicular arteries; the other ramifies close to the surface of the femur, supplying it and the knee-joint, and anastomosing with the lateral superior genicular artery.\n\nThe medial superior genicular artery is frequently of small size, a condition, which is associated with an increase in the size of the highest genicular.\n\nhttps://en.wikipedia.org/wiki/Medial_superior_genicular_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

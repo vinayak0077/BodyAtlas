@@ -1,0 +1,32 @@
+{
+ "id": "dorsal_radio_ulnar_ligament_r",
+ "name": "Dorsal radio-ulnar ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "dorsal_radio_ulnar_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Dorsal radio-ulnar ligament",
+ "description": "DORSAL RADIO-ULNAR LIGAMENT\n\nThe dorsal radio-ulnar ligament connets posterior surfaces of the distal extremity the radius and of the head of ulna, taking part in the distal radio-ulnar joint.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Dorsal_radioulnar_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

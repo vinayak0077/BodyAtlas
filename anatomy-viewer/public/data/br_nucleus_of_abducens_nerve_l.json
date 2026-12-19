@@ -1,0 +1,40 @@
+{
+ "id": "br_nucleus_of_abducens_nerve_l",
+ "name": "Nucleus of abducens nerve",
+ "layer": 7,
+ "layer_name": "Brain",
+ "type": "brain",
+ "side": "l",
+ "region": null,
+ "file": "body_brain",
+ "node": "br_nucleus_of_abducens_nerve_l",
+ "group": "Grey matter of pontine tegmentum",
+ "hierarchy": [
+  "Nervous system & Sense organs",
+  "Central nervous system",
+  "Brain",
+  "Brainstem",
+  "Pons",
+  "Tegmentum of pons",
+  "Grey matter of pontine tegmentum"
+ ],
+ "text_from": "Nucleus of abducens nerve",
+ "description": "NUCLEUS OF ABDUCENS NERVE/\nABDUCENS NUCLEUS\n\nThe abducens nucleus is the originating nucleus from which the abducens nerve (VI) emerges—a cranial nerve nucleus.",
+ "wiki_text": "This nucleus is located beneath the fourth ventricle in the caudal portion of the pons, medial to the sulcus limitans.\n\nThe abducens nucleus along with the internal genu of the facial nerve make up the facial colliculus, a hump at the caudal end of the medial eminence on the dorsal aspect of the pons.\n\n== Structure ==\n\nTwo primary neuron types are located in the abducens nucleus: motorneurons and interneurons.\n\nThe former directly drive the contraction of the ipsilateral lateral rectus muscle via the abducens nerve (sixth cranial nerve); contraction of this muscle rotates the eye outward (abduction).\n\nThe latter relay signals from the abducens nucleus to the contralateral oculomotor nucleus, where motoneurons drive the contraction of the ipsilateral medial rectus muscle (hence, contralateral to the abducens nucleus that issues the command) ; contraction of this muscle rotates the eye inward (adduction).\n\n== Function ==\n\nThis \"wiring\" pattern suggests that the main function of the abducens nucleus is to generate coordinated movements of both eyes in the same direction.\n\nIndeed, electrical stimulation of the abducens nucleus has been shown to generate conjugate eye movements (i.e. both eyes rotate in the same direction, and by the same angle).\n\nSuch eye movements occur whenever we look between targets located in the distance.\n\nMoreover, lesions to the axonal tract of interneurons (in the medial longitudinal fasciculus) have been shown to disrupt conjugate eye movements through the paralysis of the contralateral eye.\n\nImportantly, despite the lesions, this muscle remains functional during convergence eye movements.\n\nFinally, experiments where the electrical activity of single neurons in the abducens nucleus has been recorded during slow and fast conjugate eye movements have demonstrated very little differences in the discharge patterns of motoneurons and interneurons.\n\nAltogether, it is now well accepted that the abducens nucleus is a key structure for the conjugated movements of both eyes.\n\n== Clinical significance ==\n\nDamage to the abducens nerve causes monocular ipsilateral lateral ophthalmoparesis: specifically, loss of the ability to move the ipsilateral eye outward (abduction).\n\nIn contrast, damage to the abducens nucleus causes lateral gaze palsy.\n\nThis is due to damage to both the lower motor neurons that innervate the ipsilateral lateral rectus and internuclear neurons that projecting through the contra lateral medial longitudinal fasciculus to the medial rectus subnucleus of the oculomotor nucleus.\n\nNote, however, that the eye contralateral to the lesion can still move in the direction of the lesion during convergence movements.\n\nhttps://en.wikipedia.org/wiki/Abducens_nucleus",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

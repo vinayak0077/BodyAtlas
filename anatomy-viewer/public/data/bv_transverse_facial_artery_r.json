@@ -1,0 +1,32 @@
+{
+ "id": "bv_transverse_facial_artery_r",
+ "name": "Transverse facial artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_transverse_facial_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Transverse facial artery",
+ "description": "TRANSVERSE FACIAL ARTERY\n\nThe transverse facial artery is an artery that branches from the superficial temporal artery and runs across the face.",
+ "wiki_text": "== Course ==\n\nThe transverse facial artery is given off from the superficial temporal artery before that vessel leaves the parotid gland; running forward through the substance of the gland, it passes transversely across the side of the face, between the parotid duct and the lower border of the zygomatic arch, and divides into numerous branches, which supply the parotid gland and parotid duct, the masseter muscle, and the integument, and anastomose with the facial artery, the masseteric artery, the buccinator artery, and the infraorbital artery.\nThis vessel rests on the masseter, and is accompanied by one or two branches of the facial nerve.\n\nhttps://en.wikipedia.org/wiki/Transverse_facial_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

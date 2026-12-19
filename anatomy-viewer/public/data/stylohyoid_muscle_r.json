@@ -1,0 +1,40 @@
+{
+  "id": "stylohyoid_muscle_r",
+  "name": "Stylohyoid muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "stylohyoid_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Suprahyoid muscles",
+    "Muscles of neck",
+    "Cervical part of muscular system",
+    "Muscular system"
+  ],
+  "text_from": "Stylohyoid muscle",
+  "description": "The stylohyoid muscle is a slender muscle, lying anterior and superior of the posterior belly of the digastric muscle.\n\nIt is one of the suprahyoid muscles.",
+  "wiki_text": "It shares this muscle's innervation by the facial nerve, and functions to draw the hyoid bone backwards and elevate the tongue.\n\nIts origin is the styloid process of the temporal bone.\n\nIt inserts on the body of the hyoid.\n\n== Structure ==\n\nThe stylohyoid muscle originates from the posterior and lateral surface of the styloid process of the temporal bone, near the base.\n\nPassing inferior and anterior, it inserts into the body of the hyoid bone, at its junction with the greater cornu, and just superior to the omohyoid muscle.\n\nIt belongs to the group of suprahyoid muscles.It is perforated, near its insertion, by the intermediate tendon of the digastric muscle.\n\nThe stylohyoid muscle has vascular supply from the lingual artery, a branch of the external carotid artery.\n\n=== Nerve supply ===\n\nA branch of the facial nerve (CN VII) innervates the stylohyoid muscle.\n\n=== Variation ===\n\nIt may be absent or doubled, lie beneath the carotid artery, or be inserted into the omohyoid, or mylohyoid muscles.\n\n== Function ==\n\nThe stylohyoid muscle elevates and retracts hyoid bone.\n\nIt initiates a swallowing action by pulling the hyoid bone in a posterior and superior direction.\n\nhttps://en.wikipedia.org/wiki/Stylohyoid_muscle",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

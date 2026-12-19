@@ -1,0 +1,51 @@
+{
+  "id": "gluteus_medius_muscle_r",
+  "name": "Gluteus medius muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "gluteus_medius_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial gluteal muscles",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Gluteus medius muscle",
+  "description": "GLUTEUS MEDIUS (MUSCLE)\n\nThe gluteus medius, one of the three gluteal muscles, is a broad, thick, radiating muscle.",
+  "wiki_text": "It is situated on the outer surface of the pelvis.\n\nIts posterior third is covered by the gluteus maximus, its anterior two-thirds by the gluteal aponeurosis, which separates it from the superficial fascia and integument.\n\n== Structure ==\n\nThe gluteus medius muscle starts, or \"originates\", on the outer surface of the ilium between the iliac crest and the posterior gluteal line above, and the anterior gluteal line below; the gluteus medius also originates from the gluteal aponeurosis that covers its outer surface.\n\nThe fibers of the muscle converge into a strong flattened tendon that inserts on the lateral surface of the greater trochanter.\n\nMore specifically, the muscle's tendon inserts into an oblique ridge that runs downward and forward on the lateral surface of the greater trochanter.\n\n=== Relations ===\n\nA bursa separates the tendon of the muscle from the surface of the trochanter over which it glides.\n\n=== Variations ===\n\nThe posterior border may be more or less closely united to the piriformis, or some of the fibers end on its tendon.\n\nThe posterior fibres of gluteus medius contract to produce hip extension, lateral rotation and abduction.\n\nDuring gait, the posterior fibres help to decelerate internal rotation of the femur at the end of swing phase.\n\n== Function ==\n\n• The anterior part acting alone helps to flex and internally rotate the hip.\n\n• The posterior part acting alone helps to extend and externally rotate the hip.\n\n• The anterior and posterior parts working together abduct the hip and stabilize the pelvis in the coronal plane.\n\n== Clinical significance ==\n\nDysfunction of the gluteus medius or the superior gluteal nerve can potentially be indicated by a positive Trendelenburg's sign.\n\nhttps://en.wikipedia.org/wiki/Gluteus_medius",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [
+    "Femur"
+  ],
+  "origin_markers": [
+    "gluteus_medius_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "gluteus_medius_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "femur_r",
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

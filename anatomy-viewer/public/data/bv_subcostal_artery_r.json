@@ -1,0 +1,32 @@
+{
+ "id": "bv_subcostal_artery_r",
+ "name": "Subcostal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "r",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_subcostal_artery_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Subcostal artery",
+ "description": "SUBCOSTAL ARTERY\n\nThe subcostal arteries, so named because they lie below the last ribs, constitute the lowest pair of branches derived from the thoracic aorta, and are in series with the intercostal arteries.",
+ "wiki_text": "Each passes along the lower border of the twelfth rib behind the kidney and in front of the Quadratus lumborum muscle, and is accompanied by the twelfth thoracic nerve.\n\nIt then pierces the posterior aponeurosis of the Transversus abdominis, and, passing forward between this muscle and the Internal Oblique, anastomoses with the superior epigastric, lower intercostal, and lumbar arteries.\n\nEach subcostal artery gives off a posterior branch which has a similar distribution to the posterior ramus of an intercostal artery.\n\nhttps://en.wikipedia.org/wiki/Subcostal_arteries",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

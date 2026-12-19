@@ -1,0 +1,32 @@
+{
+ "id": "transverse_acetabular_ligament_r",
+ "name": "Transverse acetabular ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "transverse_acetabular_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Transverse acetabular ligament",
+ "description": "TRANSVERSE ACETABULAR LIGAMENT\n\nThe transverse acetabular ligament (transverse ligament) is a portion of the acetabular labrum, though differing from it in having no cartilage cells among its fibers.\nIt consists of strong, flattened fibers, which cross the acetabular notch, and convert it into a foramen through which the nutrient vessels enter the joint.",
+ "wiki_text": "It is an intra-articular structure of the hip.\n\n== Function ==\n\nThe transverse acetabular ligament prevents inferior displacement of head of femur.\n\n== Additional Images ==\n\nhttps://en.wikipedia.org/wiki/Transverse_acetabular_ligament",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

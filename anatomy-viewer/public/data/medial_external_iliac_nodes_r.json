@@ -1,0 +1,32 @@
+{
+ "id": "medial_external_iliac_nodes_r",
+ "name": "Medial external iliac nodes",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "r",
+ "region": null,
+ "file": "body_organs",
+ "node": "medial_external_iliac_nodes_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Medial external iliac nodes",
+ "description": "MEDIAL EXTERNAL ILIAC NODES",
+ "wiki_text": "",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

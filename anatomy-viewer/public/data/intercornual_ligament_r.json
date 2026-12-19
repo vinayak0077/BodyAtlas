@@ -1,0 +1,32 @@
+{
+ "id": "intercornual_ligament_r",
+ "name": "Intercornual ligament",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "intercornual_ligament_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Intercornual ligament",
+ "description": "INTERCORNUAL LIGAMENT\n\nThe intercornual ligament connects the sacral horn to the coccygeal horn on each side.",
+ "wiki_text": "This definition has to be verifies, there is a lack of information about this ligament.",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gluteus_minimus_muscle_r",
+  "name": "Gluteus minimus muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "gluteus_minimus_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Superficial gluteal muscles",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Gluteus minimus muscle",
+  "description": "GLUTEUS MINIMUS\n\nThe gluteus minimus, or glutæus minimus, the smallest of the three gluteal muscles, is situated immediately beneath the gluteus medius.",
+  "wiki_text": "== Origin and insertion ==\n\nIt is fan-shaped, arising from the outer surface of the ilium, between the anterior and inferior gluteal lines, and behind, from the margin of the greater sciatic notch.\n\nThe fibers converge to the deep surface of a radiated aponeurosis, and this ends in a tendon which is inserted into an impression on the anterior border of the greater trochanter, and gives an expansion to the capsule of the hip joint.\n\nIt is also a local stabilizer for the hip.\n\n== Relations ==\n\nA bursa is interposed between the tendon and the greater trochanter.\n\nBetween the gluteus medius and gluteus minimus are the deep branches of the superior gluteal vessels and the superior gluteal nerve.\n\nThe deep surface of the gluteus minimus is in relation with the reflected tendon of the rectus femoris and the capsule of the hip joint.\n\n== Function ==\n\nThe gluteus medius and gluteus minimus abduct the thigh, when the limb is extended, and are principally called into action in supporting the body on one limb, in conjunction with the tensor fasciæ latæ.\n\nTheir anterior fibers also flex the hip, and by drawing the greater trochanter forward, rotate the thigh inward, in which action they are also assisted by the Tensor fasciæ latæ.\n\nAdditionally, with the hip flexed, the gluteus medius and minimus internally rotate the thigh.\n\nWith the hip extended, the gluteus medius and gluteus minimus externally rotate the thigh.\n\nThe attachment to the superior capsule of the hip may also serve to retract the capsule away from the joint during motion.\n\nThis mechanism may prevent capsular impingement similar to the role of the articularis genus in the knee.\n\n== Variations ==\n\nThe muscle may be divided into an anterior and a posterior part, or it may send slips to the piriformis, the superior gemellus or the outer part of the origin of the vastus lateralis.\n\n== Pathology ==\n\nParalysis of this muscle or gluteus medius, such as may be caused by the superior gluteal nerve palsy, can lead to difficulty abducting the leg.\n\nPatients will compensate for their difficulty walking by adopting a Trendelenburg gait.\n\nhttps://en.wikipedia.org/wiki/Gluteus_minimus",
+  "origin": [
+    "Hip bone"
+  ],
+  "insertion": [],
+  "origin_markers": [
+    "gluteus_minimus_muscle__origin_r"
+  ],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "hip_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

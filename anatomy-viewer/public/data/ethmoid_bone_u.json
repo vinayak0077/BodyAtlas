@@ -1,0 +1,39 @@
+{
+  "id": "ethmoid_bone_u",
+  "name": "Ethmoid bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "u",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "ethmoid_bone_u",
+  "group": null,
+  "hierarchy": [
+    "Bones of cranium",
+    "Cranium",
+    "Skeletal system"
+  ],
+  "text_from": "Ethmoid bone",
+  "description": "The ethmoid bone (from Greek ethmos, \"sieve\") is an unpaired bone in the skull that separates the nasal cavity from the brain.\n\nIt is located at the roof of the nose, between the two orbits.",
+  "wiki_text": "The cubical bone is lightweight due to a spongy construction.\n\nThe ethmoid bone is one of the bones that make up the orbit of the eye.\n\n== Structure ==\n\nThe ethmoid bone is an anterior cranial bone located between the eyes.\n\nIt contributes to the medial wall of the orbit, the nasal cavity, and the nasal septum.\n\nThe ethmoid has three parts: cribriform plate, ethmoidal labyrinth, and perpendicular plate.\n\nThe cribriform plate forms the roof of the nasal cavity and also contributes to formation of the anterior cranial fossa, the ethmoidal labyrinth consists of a large mass on either side of the perpendicular plate, and the perpendicular plate forms the superior two-thirds of the nasal septum.\n\nBetween the orbital plate and the nasal conchae are the ethmoidal sinuses or ethmoidal air cells, which are a variable number of small cavities in the lateral mass of the ethmoid.\n\n=== Articulations ===\n\nThe ethmoid articulates with thirteen bones:\n\ntwo bones of the neurocranium—the frontal, and the sphenoid (at the sphenoidal body and at the sphenoidal conchae).\n\neleven bones of the viscerocranium—, two nasal bones, two maxillae, two lacrimals, two palatines, two inferior nasal conchae, and the vomer.\n\n=== Development ===\n\nThe ethmoid is ossified in the cartilage of the nasal capsule by three centers: one for the perpendicular plate, and one for each labyrinth.\n\nThe labyrinths are first developed, ossific granules making their appearance in the region of the lamina papyracea between the fourth and fifth months of fetal life, and extending into the conchæ.\n\nAt birth, the bone consists of the two labyrinths, which are small and ill-developed.\n\nDuring the first year after birth, the perpendicular plate and crista galli begin to ossify from a single center, and are joined to the labyrinths about the beginning of the second year.\n\nThe cribriform plate is ossified partly from the perpendicular plate and partly from the labyrinths.\n\nThe development of the ethmoidal cells begins during fetal life.\n\n== Function ==\n\n=== Role in magnetoception ===\n\nSome birds and other migratory animals have deposits of biological magnetite in their ethmoid bones which allow them to sense the direction of the Earth's magnetic field.\n\nHumans have a similar magnetite deposit (ferric iron), but it is believed to be vestigial.\n\n== Clinical significance ==\n\nFracture of the lamina papyracea, the lateral plate of the ethmoid labyrinth bone, permits communication between the nasal cavity and the orbit on the same side of the body through the inferomedial orbital wall, resulting in orbital emphysema.\n\nIncreased pressure within the nasal cavity, as seen during sneezing, for example, leads to temporary exophthalmos.\n\nThe porous fragile nature of the ethmoid bone makes it particularly susceptible to fractures.\n\nThe ethmoid is usually fractured from an upward force to the nose.\n\nThis could occur by hitting the dashboard in a car crash or landing on the ground after a fall.\n\nThe ethmoid fracture can produce bone fragments that penetrate the cribriform plate.\n\nThis trauma can lead to a leak of cerebrospinal fluid into the nasal cavity.\n\nThese openings let opportunistic bacteria in the nasal cavity enter the sterile environment of the central nervous system (CNS).\n\nThe CNS is usually protected by the blood-brain barrier, but holes in the cribriform plate let bacteria get through the barrier.\n\nThe blood-brain barrier makes it extremely difficult to treat such infections, because only certain drugs can cross into the CNS.\n\nAn ethmoid fracture can also sever the olfactory nerve.\n\nThis injury results in anosmia (loss of smell).\n\nA reduction in the ability to taste is also a side effect because it is based so heavily on smell.\n\nThis injury is not fatal, but can be dangerous, as when a person fails to smell smoke, gas, or spoiled food.\n\nIn fact, people with anosmia were more than four times as likely to die in five years compared to those with a healthy sense of smell.\n\nhttps://en.wikipedia.org/wiki/Ethmoid_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

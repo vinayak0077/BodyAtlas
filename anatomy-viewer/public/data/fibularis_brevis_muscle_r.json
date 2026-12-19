@@ -1,0 +1,51 @@
+{
+  "id": "fibularis_brevis_muscle_r",
+  "name": "Fibularis brevis muscle",
+  "layer": 3,
+  "layer_name": "Deep muscles",
+  "type": "muscle",
+  "side": "r",
+  "region": "Muscular system",
+  "file": "body_muscles.glb",
+  "node": "fibularis_brevis_muscle_r",
+  "group": null,
+  "hierarchy": [
+    "Lateral compartment of leg",
+    "Muscles of lower limb",
+    "Muscular system of lower limb",
+    "Muscular system"
+  ],
+  "text_from": "Fibularis brevis muscle",
+  "description": "FIBULARIS BREVIS\n\nThe Fibularis brevis muscle (or peroneus brevis muscle) lies under cover of the peroneus longus, and is the shorter and smaller of the peroneus muscles.",
+  "wiki_text": "== Structure ==\n\nIt arises from the lower two-thirds of the lateral surface of the body of the fibula, medial to the peroneus longus, and from the intermuscular septa separating it from the adjacent muscles on the front and back of the leg.\n\nThe fibers pass vertically downward, and end in a tendon which runs behind the lateral malleolus along with but in front of that of the preceding muscle, the two tendons being enclosed in the same compartment and lubricated by a common mucous sheath.\n\nIt then runs forward on the lateral side of the calcaneus, above the calcaneal tubercle and the tendon of the peroneus longus, and is inserted into the tuberosity at the base of the fifth metatarsal bone, on its lateral side.\n\nWhen the base of the fifth metatarsal is fractured, the peroneus brevis may pull on and displace the proximal fragment (Jones Fracture).\n\nAn inversion sprain of the foot may pull the tendon such that it avulses the tuberosity at the base of the fifth metatarsal.\n\n=== Nerve supply ===\n\nIt is innervated by the superficial fibular nerve, also known as the superficial peroneal nerve.\n\n== Function ==\n\nThe peroneus brevis muscle is the strongest abductor of the foot.\n\nIt also assists in weak plantarflexion and eversion of the foot.\n\nIt provides lateral stability to the foot and ankle.\n\n== History ==\n\n=== Etymology ===\n\nThe terms \"Peroneal\" (i.e., Artery, Retinaculum) and \"Peroneus\" (i.e., Longus and Brevis) are derived from the Greek word Perone (pronounced Pair-uh-knee) meaning pin of a brooch or a buckle.\n\nIn medical terminology, both terms refer to being of or relating to the fibula or to the outer portion of the leg.\n\nhttps://en.wikipedia.org/wiki/Peroneus_brevis",
+  "origin": [
+    "Fibula"
+  ],
+  "insertion": [
+    "Fifth metatarsal bone"
+  ],
+  "origin_markers": [
+    "fibularis_brevis_muscle__origin_r"
+  ],
+  "insertion_markers": [
+    "fibularis_brevis_muscle__insertion_r"
+  ],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [
+    "fibula_r",
+    "fifth_metatarsal_bone_r"
+  ],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

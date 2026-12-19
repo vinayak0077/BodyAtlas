@@ -1,0 +1,32 @@
+{
+ "id": "nv_anterior_branch_of_obturator_nerve_l",
+ "name": "Anterior branch of obturator nerve",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "nerve",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "nv_anterior_branch_of_obturator_nerve_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Anterior branch of obturator nerve",
+ "description": "ANTERIOR BRANCH OF OBTURATOR NERVE\n\nThe anterior branch of the obturator nerve is a branch of the obturator nerve found in the pelvis and leg.",
+ "wiki_text": "It leaves the pelvis in front of the obturator externus and descends anterior to the adductor brevis, and posterior to the pectineus and adductor longus; at the lower border of the latter muscle it communicates with the anterior cutaneous and saphenous branches of the femoral nerve, forming a kind of plexus.\n\nIt then descends upon the femoral artery, to which it is finally distributed.\n\nNear the obturator foramen the nerve gives off an articular branch to the hip joint.\n\nBehind the pectineus, it distributes branches to the adductor longus and gracilis, and usually to the adductor brevis, and in rare cases to the pectineus; it receives a communicating branch from the accessory obturator nerve when that nerve is present.\n\nhttps://en.wikipedia.org/wiki/Anterior_branch_of_obturator_nerve",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tendinous_arch_of_levator_ani_r",
+  "name": "Tendinous arch of levator ani",
+  "layer": 2,
+  "layer_name": "Muscles",
+  "type": "other",
+  "side": "r",
+  "region": "Pelvic part of muscular system",
+  "file": "body_muscles.glb",
+  "node": "tendinous_arch_of_levator_ani_r",
+  "group": null,
+  "hierarchy": [
+    "Levator ani",
+    "Pelvic diaphragm",
+    "Muscles of pelvis",
+    "Pelvic part of muscular system"
+  ],
+  "text_from": "Tendinous arch of levator ani",
+  "description": "TENDINOUS PART OF LEVATOR ANI\n\nTendinous arch strengthening the obturator fascia, more or less developed.",
+  "wiki_text": "It gives origin to the levator ani.",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

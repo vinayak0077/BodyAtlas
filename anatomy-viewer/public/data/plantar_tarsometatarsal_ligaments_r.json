@@ -1,0 +1,32 @@
+{
+ "id": "plantar_tarsometatarsal_ligaments_r",
+ "name": "Plantar tarsometatarsal ligaments",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "plantar_tarsometatarsal_ligaments_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Plantar tarsometatarsal ligaments",
+ "description": "PLANTAR TARSOMETATARSAL LIGAMENTS\n\nThe plantar tarsometatarsal ligaments consist of longitudinal and oblique bands, disposed with less regularity than the dorsal ligaments.\nThose for the first and second metatarsals are the strongest; the second and third metatarsals are joined by oblique bands to the first cuneiform; the fourth and fifth metatarsals are connected by a few fibers to the cuboid.",
+ "wiki_text": "https://en.wikipedia.org/wiki/Plantar_tarsometatarsal_ligaments",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

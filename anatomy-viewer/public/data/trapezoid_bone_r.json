@@ -1,0 +1,39 @@
+{
+  "id": "trapezoid_bone_r",
+  "name": "Trapezoid bone",
+  "layer": 4,
+  "layer_name": "Skeleton",
+  "type": "bone",
+  "side": "r",
+  "region": "Skeletal system",
+  "file": "body_bones.glb",
+  "node": "trapezoid_bone_r",
+  "group": null,
+  "hierarchy": [
+    "Bones of free part of upper limb",
+    "Bones of upper limb",
+    "Skeletal system"
+  ],
+  "text_from": "Trapezoid bone",
+  "description": "The trapezoid bone (lesser multangular bone) is a carpal bone in tetrapods, including humans.\n\nIt is the smallest bone in the distal row of carpal bones that give structure to the palm of the hand.",
+  "wiki_text": "It may be known by its wedge-shaped form, the broad end of the wedge constituting the dorsal, the narrow end the palmar surface; and by its having four articular facets touching each other, and separated by sharp edges.\n\nIt is homologous with the \"second distal carpal\" of reptiles and amphibians.\n\n== Structure ==\n\nThe trapezoid is a four-sided carpal bone found within the hand.\n\nThe trapezoid is found within the distal row of carpal bones.\n\n=== Surfaces ===\n\nThe superior surface, quadrilateral, smooth, and slightly concave, articulates with the scaphoid.\n\nThe inferior surface articulates with the proximal end of the second metacarpal bone; it is convex from side to side, concave from before backward and subdivided by an elevated ridge into two unequal facets.\n\nThe dorsal and palmar surfaces are rough for the attachment of ligaments, the former being the larger of the two.\n\nThe lateral surface, convex and smooth, articulates with the trapezium.\n\nThe medial surface is concave and smooth in front, for articulation with the capitate; rough behind, for the attachment of an interosseous ligament.\n\n== Function ==\n\nThe carpal bones function as a unit to provide a bony superstructure for the hand.\n\n== Clinical Significance ==\n\nIsolated fractures of the trapezoid are rare, representing 0.4% of the total, thus being the least common of all carpal fractures.\n\nThis is due to the bone being in a fairly protected position.\n\nDistally, it forms a stable, relatively immobile joint with the second metacarpal, radially and proximally it forms strong ligaments with the trapezium and the capitate ulnarly, scaphoid respectively.\n\nHowever, injury can occur through axial force applied to the second metacarpal base.\n\nSubluxations, such as ones caused by delivering a blow, are not uncommon.\n\nDirect trauma to the bone can also cause fracture.\n\nDue to its rarity, standard treatment has not been established.\n\nA wide range of treatments are possible, including rest, surgery and casting.\n\n== History ==\n\nThe etymology derives from the Greek trapezion which means \"irregular quadrilateral,\" from tra- \"four\" and peza \"foot\" or \"edge.\" Literally, \"a little table\" from trapeza meaning \"table\" and -oeides \"shaped.\"\n\nhttps://en.wikipedia.org/wiki/Trapezoid_bone",
+  "origin": [],
+  "insertion": [],
+  "origin_markers": [],
+  "insertion_markers": [],
+  "function": "",
+  "nerve_supply": "",
+  "blood_supply": "",
+  "synergists": [],
+  "antagonists": [],
+  "related": [],
+  "what_you_feel": "",
+  "clinical_notes": "",
+  "sources": [
+    {
+      "name": "Z-Anatomy 3D atlas (CC BY-SA 4.0); definitions from Wikipedia (CC BY-SA 3.0)",
+      "url": "https://www.z-anatomy.com/"
+    }
+  ],
+  "verified": false
+}

@@ -1,0 +1,32 @@
+{
+ "id": "uvula_of_palate",
+ "name": "Uvula of palate",
+ "layer": 5,
+ "layer_name": "Organs",
+ "type": "organ",
+ "side": "mid",
+ "region": null,
+ "file": "body_organs",
+ "node": "uvula_of_palate",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Uvula of palate",
+ "description": "UVULA OF PALATE\n\nThe palatine uvula, usually referred to as simply the uvula, is a conic projection from the back edge of the middle of the soft palate, composed of connective tissue containing a number of racemose glands, and some muscular fibers.",
+ "wiki_text": "It also contains many serous glands, which produce thin saliva.\n\nStructure\nMuscle\n\nThe muscular part of the uvula (Latin: musculus uvulae) shortens and broadens the uvula.\n\nThis changes the contour of the posterior part of the soft palate.\n\nThis change in contour allows the soft palate to adapt closely to the posterior pharyngeal wall to help close the nasopharynx during swallowing.\n\nIts muscles are controlled by the pharyngeal branch of the vagus nerve.\n\n==Function==\n\nDuring swallowing, the soft palate and the uvula move together to close off the nasopharynx, and prevent food from entering the nasal cavity.\n\nIt has also been proposed that the abundant amount of thin saliva produced by the uvula serves to keep the throat well lubricated.\n\nIt has a function in speech as well.\n\nIn many languages, the uvula is used to articulate a range of consonant sounds, known as uvular consonants.\n\nThe voiced uvular trill, written [ʀ] in the International Phonetic Alphabet, is one example; it is used in French, Arabic and Hebrew, among other languages.\n\nDue to the large amount of saliva produced from glands in the uvula that are absent in other mammals, it has been suggested that the uvula is an accessory speech organ.\n\nStimulation of the uvula also causes the gag reflex to initiate.\n\nThis is often a problem for people with uvula piercings, and a common method of inducing vomiting.\n\nhttps://en.wikipedia.org/wiki/Palatine_uvula",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

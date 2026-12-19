@@ -1,0 +1,32 @@
+{
+ "id": "zona_orbicularis_r",
+ "name": "Zona orbicularis",
+ "layer": 4,
+ "layer_name": "Skeleton",
+ "type": "other",
+ "side": "r",
+ "region": null,
+ "file": "body_joints",
+ "node": "zona_orbicularis_r",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Zona orbicularis",
+ "description": "ZONA ORBICULARIS\n\nThe zona orbicularis or annular ligament is a ligament on the neck of the femur formed by the circular fibers of the articular capsule of the hip joint.",
+ "wiki_text": "It is also known as the orbicular zone, ring ligament, and zonular band.\n\n== Structure ==\n\nThe zona orbicularis forms a ring around the neck of the femur.\n\nThe articular capsule is much thicker above and in front of the joint, where the greatest amount of resistance is required, and thin and loose behind and below the joint.\nThe capsule consists of two sets of fibers, circular and longitudinal.\n\nThe circular fibers, the zona orbicularis, are most abundant at the lower and back part of the capsule where they form a sling or collar around the femoral neck.\n\nAnteriorly, they blend with the deep surface of the iliofemoral ligament, and gain an attachment to the anterior inferior iliac spine.\n\n== Function ==\n\nThe zona orbicularis and proximal hip joint capsule are poorly understood.\n\nRecent studies seem to confirm that the proximal to middle part of the articular capsule, including the zona orbicularis, acts biomechanically as a locking ring wrapped around the femoral neck and thus is a key structure for hip stability in distraction.\n\nIt tightens the joint capsule of the hip when iliopsoas muscle contracts.\n\n== Notes ==\n\nThis article incorporates text in the public domain from page 334 of the 20th edition of Gray's Anatomy (1918)\n\nhttps://en.wikipedia.org/wiki/Zona_orbicularis",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}

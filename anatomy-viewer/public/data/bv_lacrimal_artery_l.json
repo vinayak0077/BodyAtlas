@@ -1,0 +1,32 @@
+{
+ "id": "bv_lacrimal_artery_l",
+ "name": "Lacrimal artery",
+ "layer": 6,
+ "layer_name": "Nerves and vessels",
+ "type": "vessel",
+ "side": "l",
+ "region": null,
+ "file": "body_nv",
+ "node": "bv_lacrimal_artery_l",
+ "group": null,
+ "hierarchy": [],
+ "text_from": "Lacrimal artery",
+ "description": "LACRIMAL ARTERY\n\nThe lacrimal artery is an artery of the orbit around the eye.",
+ "wiki_text": "It arises close to the optic foramen, and is a branch of the ophthalmic artery.\n\nIt accompanies the lacrimal nerve along the upper border of the lateral rectus muscle.\n\nIt supplies the lacrimal gland, two rectus muscles of the eye, the eyelids, and the conjunctiva.\n\n== Structure ==\n\nThe lacrimal artery is a branch of the ophthalmic artery.\n\nIt is usually given off after the artery enters the orbit.\n\nIt accompanies the lacrimal nerve along the upper border of the lateral rectus muscle.\n\n=== Branches ===\n\nIts terminal branches after the lacrimal gland are distributed to the eyelids and conjunctiva.\n\nOf those supplying the eyelids, two are of considerable size and are named the lateral palpebral arteries; they run medially in the upper and lower lids respectively and anastomose with the medial palpebral arteries, forming an arterial circle in this situation.\nThe lacrimal artery also give off one or two zygomatic branches.\n\nOne passes through the zygomatico-temporal foramen to reach the temporal fossa, and anastomoses with the deep temporal arteries.\n\nAnother appears on the cheek through the zygomatico-facial foramen, and anastomoses with the transverse facial artery.A recurrent branch passes backward through the lateral part of the superior orbital fissure to the dura mater.\n\nIt anastomoses with a branch of the middle meningeal artery.\n\n=== Variations ===\n\nThe lacrimal artery usually branches from the ophthalmic artery after it enters the orbit.\n\nHowever, it may rarely branch before it enters the orbit.\n\nIt is sometimes derived from one of the anterior branches of the middle meningeal artery.\n\nIt shows some variation in course.\n\n== Function ==\n\nThe lacrimal artery supplies the lacrimal gland.\n\nIt also supplies the eyelids and the conjunctiva.\n\nIt supplies the superior rectus muscle, and the lateral rectus muscle, that move the eye.\n\nhttps://en.wikipedia.org/wiki/Lacrimal_artery",
+ "origin": [],
+ "insertion": [],
+ "origin_markers": [],
+ "insertion_markers": [],
+ "function": "",
+ "nerve_supply": "",
+ "blood_supply": "",
+ "synergists": [],
+ "antagonists": [],
+ "related": [],
+ "what_you_feel": "",
+ "clinical_notes": "",
+ "sources": [
+  "Wikipedia (CC BY-SA 3.0)"
+ ],
+ "verified": false
+}
