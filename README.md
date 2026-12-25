@@ -4,6 +4,8 @@ An interactive 3D human anatomy explorer that runs entirely in the browser. The 
 
 It is a **static website**: no backend, no database. All models and data ship as files and can be hosted for free (GitHub Pages, Netlify, Cloudflare Pages).
 
+**Try it live: [vinayak.stream/body-atlas](https://vinayak.stream/body-atlas/)**
+
 ## Features
 
 - **Layer slider** with fade, plus an **isolate** toggle (show only the current layer, or everything up to it)
